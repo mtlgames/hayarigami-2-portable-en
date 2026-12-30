@@ -9,8 +9,8 @@ NAME: OP01 (movie_captions.py, gfx/captions.tsv), the game's only movie. files()
 for the build. The movie keeps its size, its packs and its sound; beside it stands NAME.sha1, the hash of all it was made
 from, so a second build is instant. The outputs are not in git.
 
-A module gives MOVIES, TSV, TUNE (x264's), wanted(name, a, b): does any of the frames a..b-1 change, and
-Painter(name, movie bytes).frames_of(a, b): these frames as I420 (pmf.decode's form) with the English drawn.
+A module gives MOVIES, TSV, TUNE (x264's), wanted(name, a, b): does any of the frames a..b-1 change, problems(name): what
+is wrong with its table (subtitles too fast to read), and Painter(name, movie bytes).frames_of(a, b): these frames as I420 (pmf.decode's form) with the English drawn.
 (From hayarigami-portable-jpn-psp-caravan-en tools/movies.py.)"""
 import hashlib
 import sys
@@ -119,6 +119,7 @@ def compare(name, old, new):
 def check(names):
     bad = []
     for name, movie in originals(names).items():
+        bad += [f"{name}: {b}" for b in KINDS[name].problems(name)]
         if not current(name, movie):
             bad.append(f"{name}: not built from the present words, fonts and code")
         else:

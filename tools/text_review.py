@@ -3,16 +3,20 @@
     python -X utf8 tools/text_review.py [PART ..] [--jobs 6]    split `batches.py pairs --rest` into parts, review those
                                                                 without a report on their present text
     python -X utf8 tools/text_review.py --fixes OUT.tsv         the corrected English of every Critical/Important
-    python -X utf8 tools/text_review.py --check                 exit 1 while a part lacks a current report or has such a row
+    python -X utf8 tools/text_review.py --minors                every Minor of all rounds that docs/polish.md lacks, added
+    python -X utf8 tools/text_review.py --check                 exit 1 while a part lacks a current report, has such a row,
+                                                                or has a Minor that is not in docs/polish.md
 
 Reports: work/review/reports/PART.md, the hash of the text they are about in PART.sha1. After fixes run it again: a part
-goes out with its earlier reports (beforeN/) and docs/text-rulings.md, the findings we turned down and why.
+goes out with its earlier reports (beforeN/) and docs/text-rulings.md, the findings we turned down and why. Each review
+adds its Minor findings to docs/polish.md, once by id and problem; what is ticked there stays ticked.
 """
 import argparse
 import hashlib
 import re
 import subprocess
 import sys
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -23,6 +27,7 @@ from story_review import PY, ROOT
 
 WORK = ROOT / "work/review"
 REPORTS = WORK / "reports"
+POLISH, LOCK = ROOT / "docs/polish.md", threading.Lock()
 KINDS = ("boot", "chapter", "keyword", "logic", "occult", "sfo")
 SIZE = 90_000                   # characters a part
 
@@ -59,10 +64,43 @@ def current(name, text):
     return (REPORTS / f"{name}.md").exists() and stamp.exists() and stamp.read_text().strip() == digest(text)
 
 
+def noted():
+    """{(id, problem): line} of the findings docs/polish.md holds, open or decided."""
+    lines = POLISH.read_text(encoding="utf-8").splitlines() if POLISH.exists() else []
+    return {(m[1], m[2].casefold()): line for line in lines if (m := re.match(r"- \[.\] (\S+)\t([^\t]*)", line))}
+
+
+def untracked(reports, skip=()):
+    """The Minor findings of these reports that docs/polish.md lacks, each once. skip: ids to leave out."""
+    have, new = set(noted()), []
+    for path in reports:
+        for level, ident, problem, english in story_review.findings(path):
+            if level == "Minor" and ident not in skip and (ident, problem.casefold()) not in have:
+                have.add((ident, problem.casefold()))
+                new.append(f"- [ ] {ident}\t{problem}\t{english}\n")
+    return new
+
+
+def track(reports, skip=()):
+    """Append these to docs/polish.md. Lines that are there stay as they are, so a ticked one stays decided."""
+    with LOCK:
+        if new := untracked(reports, skip):
+            old = POLISH.read_text(encoding="utf-8") if POLISH.exists() else ""
+            with POLISH.open("a", encoding="utf-8", newline="\n") as f:
+                f.write(("\n" if old and not old.endswith("\n") else "") + "".join(new))
+    return len(new)
+
+
+def decided(text):
+    """The ticked findings about lines of this part, for its next reading."""
+    rows = [line[6:] for (ident, _), line in noted().items() if line.startswith("- [x]") and f">> {ident} " in text]
+    return ["# Minor findings that are decided: do not report these again\n" + "\n".join(rows)] if rows else []
+
+
 def prompt(name, text):
     def read(path):
         return (ROOT / path).read_text(encoding="utf-8")
-    old = sorted(REPORTS.glob(f"before*/{name}.md"))
+    old =sorted(REPORTS.glob(f"before*/{name}.md"))
     again = ["# This part was reviewed before and corrected\nThe pairs above are the corrected text. Check that each Critical "
              "and Important row below is solved (the wording may differ from the proposal) and that the corrections read "
              "well. Beyond that, list as Critical or Important only what you are sure a bilingual editor would call an "
@@ -74,7 +112,7 @@ def prompt(name, text):
         "not report line breaks. Logic-board labels have room for 45 bytes.",
         "# docs/synopsis.md\n" + read("docs/synopsis.md"), "# glossary.md\n" + read("glossary.md"),
         f"# Pairs, part {name}\n{text}\n## END",
-        *again, *(f"## Report {i}\n" + p.read_text(encoding="utf-8") for i, p in enumerate(old, 1)),
+        *again, *(f"## Report {i}\n" + p.read_text(encoding="utf-8") for i, p in enumerate(old, 1)), *decided(text),
         "Now write the report in the format of the brief, starting with `## Report`, without code fences."])
 
 
@@ -88,9 +126,11 @@ def review(name, text, agent):
         out.replace(REPORTS / f"before{n}" / out.name)
     p = subprocess.run([*PY, str(Path(SKILL) / "scripts/review_agent.py"), agent, "--out", str(out), "--timeout", "1800"],
                        cwd=ROOT, input=prompt(name, text), text=True, encoding="utf-8", capture_output=True)
-    if not p.returncode:
-        (REPORTS / f"{name}.sha1").write_text(digest(text) + "\n")
-    return f"{name}: {time.time() - start:.0f} s, " + ("written" if not p.returncode else "FAILED " + (p.stderr or p.stdout)[-300:])
+    took = f"{name}: {time.time() - start:.0f} s, "
+    if p.returncode:
+        return took + "FAILED " + (p.stderr or p.stdout)[-300:]
+    (REPORTS / f"{name}.sha1").write_text(digest(text) + "\n")
+    return took + f"written, {track([out])} new Minor"
 
 
 def main():
@@ -100,8 +140,15 @@ def main():
     ap.add_argument("--agent", default="codex")
     ap.add_argument("--fixes")
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--minors", action="store_true")
     a = ap.parse_args()
     story_review.REPORTS = REPORTS
+    if a.minors:                    # latest round first: a line noted in it is not taken from an earlier one again
+        added = [track(sorted(REPORTS.glob("*.md")))]
+        for folder in sorted(REPORTS.glob("before*"), reverse=True):
+            added.append(track(sorted(folder.glob("*.md")), {ident for ident, _ in noted()}))
+        print(f"{sum(added)} Minor added {added}")
+        return 0
     if a.fixes:
         rows = story_review.open_rows()
         Path(a.fixes).write_text("".join("\t".join(r) + "\n" for r in rows), encoding="utf-8", newline="\n")
@@ -114,8 +161,10 @@ def main():
         rows = [r for r in story_review.open_rows() if r[0] in jobs]
         for r in rows:
             print(*r[:4])
-        print(f"{len(jobs)} parts, {len(old)} without a current report {' '.join(old)}, {len(rows)} open findings")
-        return 1 if old or rows else 0
+        loose = untracked([REPORTS / f"{n}.md" for n in jobs if (REPORTS / f"{n}.md").exists()])
+        print(f"{len(jobs)} parts, {len(old)} without a current report {' '.join(old)}, {len(rows)} open findings, "
+              f"{len(loose)} Minor missing from docs/polish.md")
+        return 1 if old or rows or loose else 0
     print(f"{len(jobs)} parts", flush=True)
     bad = 0
     with ThreadPoolExecutor(a.jobs) as pool:

@@ -18,3 +18,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - translation.md (§Review): codex wraps its report in a code fence now and then. The verdict parser took the fence for a finding: ask for no fences and drop such lines.
 - translation.md (§Review): a second story pass raises new matters of taste for ever unless it gets the earlier report and a file of findings turned down, with the reasons.
 - translation.md (§Batches): reviewers judge a keyword alone, but the game draws it inside a sentence. Give them the sentence or they ask for forms that break its grammar.
+- translation.md (§Voiced FMV): subtitles for writing filmed in a shot inherit the shot's length, often under a second. Gate them on 1 s and 15 characters a second, and hold them over the next shots.
+- translation.md (§Review): `qa_gate.py verdict --polish` collects Minor findings for story chapters only. A reviewer pass over other text needs its own step into docs/polish.md, and a gate that fails while one is missing.

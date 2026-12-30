@@ -15332,7 +15332,7 @@
   "label": 30701,
   "msg": "1ba0a0",
   "jp": "「あの人の名前は分かりますか？」[w]「はい、[var:cb12]さんです」[p]",
-  "en": "\"Do you know his name?\"[w]\"Yes, sir. It's [var:cb12].\"[p]",
+  "en": "\"Do you know his name?\"[w]\"Yes, sir. It's [var:cb12]-san.\"[p]",
   "status": "done",
   "notes": ""
  },

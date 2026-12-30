@@ -313,6 +313,10 @@ def problems(entry, en, terms):
     for jp_form, en_form in HONORIFICS.items():
         if jp_form in jp_plain and any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
             out.append(f"honorific {jp_form} needs {en_form}")
+    # a name the game draws itself: [v1=佐伯竜彦]さん -> [v1]-san. Only people's names stand before one there
+    for var, name, jp_form in re.findall(rf"\[(v\d+)=([^\]]*)\]({'|'.join(HONORIFICS)})", jp):
+        if not re.search(rf"\[{var}(=[^\]]*)?\]{HONORIFICS[jp_form]}\b", en):
+            out.append(f"honorific {jp_form} after [{var}={name}] needs [{var}]{HONORIFICS[jp_form]}")
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
         return out + width_problems(entry, en)

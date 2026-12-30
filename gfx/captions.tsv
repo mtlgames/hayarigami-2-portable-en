@@ -47,10 +47,12 @@ OP01	2859	2861	五寸釘	Five-Inch|Nail	0,18,480,254	flash ref=2865 at=20,35,460
 OP01	2862	2862	五寸釘	Five-Inch Nail	0,18,330,170	flash ref=2865 at=10,60,330,140 rot=-10
 OP01	2863	2863	五寸釘	Five-Inch Nail	0,18,370,254	flash ref=2865 all at=10,50,330,150 smear=v:30 alpha=0.6
 OP01	2864	2864	五寸釘	Five-Inch Nail	0,18,370,254	flash ref=2865 all at=10,50,330,150 smear=v:45 alpha=0.2
-OP01	2965	3001	…えなくて苦しい。・・・・死んでもいい？／呪い殺すのって罪にならないの知ってた？	"...it hurts so much. Is it okay if I die?"|"Did you know it's not a crime to curse someone to death?"	-	sub
-OP01	3144	3166	ウワサの都市伝説　NO.24 【さとるくん】　…10円玉を入れて（100円やテレホンカードはダメ）、自分の携帯…	Rumored Urban Legends No. 24: Satoru-kun|"...insert a 10-yen coin, and call your own cell phone..."	-	sub
-OP01	3167	3188	「今、後にいるよ…」この時、さとるくんが答える質問は一つだけ。	"I'm right behind you now..."|Satoru-kun will answer only one question.	-	sub
-OP01	3189	3204	今、うしろにいるよ	"I'm right behind you now."	-	sub
+# sub: at most 15 characters a second, so they run on over the next shots. Left out: what the picture shows in English
+# (NO.24) or flashes by in English right after (Pay Phone, Only One Question), and the second 今、うしろにいるよ.
+OP01	2965	3044	…えなくて苦しい。・・・・死んでもいい？	"It hurts so much. Is it okay if I die?"	-	sub
+OP01	3045	3140	呪い殺すのって罪にならないの知ってた？	"Did you know killing by curse isn't a crime?"	-	sub
+OP01	3141	3188	ウワサの都市伝説　NO.24 【さとるくん】　…10円玉を入れて（100円やテレホンカードはダメ）、自分の携帯…	Urban Legend: Satoru-kun	-	sub
+OP01	3189	3244	「今、後にいるよ…」この時、さとるくんが答える質問は一つだけ。／今、うしろにいるよ	"I'm right behind you now."	-	sub
 OP01	3210	3211	公衆電話	Pay Phone	30,54,280,122	flash ref=3209 at=38,58,268,116 soft=1.4 thr=110
 OP01	3212	3213	公衆電話	Pay Phone	30,54,280,130	flash ref=3215 at=36,62,262,120 soft=1.6 thr=110
 OP01	3214	3214	公衆電話	Pay Phone	30,64,290,136	flash ref=3215 at=44,72,274,130 soft=1.4 thr=110
@@ -64,6 +66,8 @@ OP01	3272	3272	振り向いたら殺す	Turn Around and You *Die*	50,55,440,254	
 OP01	3273	3277	振り向いたら殺す	Turn Around and You *Die*	45,45,410,245	flash at=36,95,400,205 rot=-21 thr=60 grow=11
 OP01	3350	3353	今うしろにいる	I'm Right Behind You	20,190,480,254	flash ref=3349 at=24,200,474,250 grow=21
 OP01	3354	3354	今うしろにいる	I'm Right|Behind You	0,18,480,254	flash ref=3355 at=10,30,470,240 rot=8 grow=21
-OP01	3990	4076	…年の４月２日、足立区…で私を殺した犯人を捜しています。あなたは犯人？もしあなたが…でなければ、このメールを２４時間以内…	"I am looking for whoever killed me in Adachi on April 2.|Are you the killer? If not, within 24 hours, this mail..."	-	sub
+OP01	3990	4047	…年の４月２日、足立区…で私を殺した犯人を捜しています。	"I'm looking for my killer.	-	sub
+OP01	4048	4087	あなたは犯人？	Are you the killer?	-	sub
+OP01	4088	4142	もしあなたが…でなければ、このメールを２４時間以内…	If not, within 24 hours..."	-	sub
 OP01	4147	4181	友達の友達	Friend of a Friend	-	card
 OP01	4183	4231	ともだちのともだち　トモダチノトモダチ	Friend of a Friend	-	card

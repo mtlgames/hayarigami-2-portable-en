@@ -24,6 +24,7 @@ FONT = "OldStandard-Bold.ttf"
 FONTS = (FONT,)                 # movies.py hashes the fonts named in tuples
 W, H = draw.W, draw.H
 BLACK = np.array([draw.BLACK, 128, 128], np.float32)
+FPS, SECONDS, SPEED = 30000 / 1001, 1.0, 15         # a subtitle stands at least so long, for at most so many characters a second
 WHITE, RED = (233, 128, 128), (80, 92, 238)         # Y, U, V
 # sweep: (column of the Japanese, frame) at which half of a letter's light is there, and at which half of it is left
 COME = ((92, 513), (121, 524), (149, 539), (175, 549), (203, 559), (257, 580), (286, 593), (314, 607), (340, 619), (371, 628),
@@ -68,6 +69,21 @@ def table(name):
 
 def wanted(name, a, b):
     return any(r.first < b and r.last >= a for r in table(name))
+
+
+def hurried(subs):
+    """Problems of subtitles nobody can read in time: rows shorter than SECONDS, faster than SPEED, or two at once."""
+    bad, subs = [], sorted(subs, key=lambda r: r.first)
+    for r in subs:
+        text = r.en.replace("|", " ")
+        time = (r.last - r.first + 1) / FPS
+        if time < SECONDS or len(text) > SPEED * time:
+            bad.append(f"subtitle {r.first}-{r.last}: {len(text)} characters in {time:.2f} s ({len(text) / time:.0f} a second)")
+    return bad + [f"subtitles {a.first}-{a.last} and {b.first}-{b.last} overlap" for a, b in zip(subs, subs[1:]) if b.first <= a.last]
+
+
+def problems(name):
+    return hurried([r for r in table(name) if r.kind == "sub"])
 
 
 # ---- pictures
@@ -343,7 +359,7 @@ class Painter:
     def frame(self, n):
         out = self.frames[n].copy()
         active = [r for r in self.rows if r.first <= n <= r.last]
-        for r in active:
+        for r in sorted(active, key=lambda r: r.kind == "sub"):     # subtitles last: a flash would take their letters for its own
             if r.kind == "sub":
                 subtitle(out, r.en)
                 continue

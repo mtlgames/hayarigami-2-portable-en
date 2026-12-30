@@ -30,6 +30,8 @@ ISO = ROOT / "work/iso/PSP_GAME"
 ART = ROOT / "gfx/out"
 KEEP = ROOT / "gfx/keep.tsv"  # key<TAB>reason: Japanese left on purpose
 ROWS = ROOT / "gfx/rows.tsv"  # key<TAB>group<TAB>Japanese<TAB>English: the survey, one line per picture
+# x0, y0, x1, y1 of what is redrawn in a sheet that holds other sprites as well: check() allows no change outside
+AREAS = {"nis_SelecterC": ((0, 36, 128, 224), (78, 0, 128, 32))}        # the class names, "Unread"
 DXT1, DXT5, T4, T8 = 0x0000, 0x0002, 0x0010, 0x0100
 
 
@@ -395,6 +397,12 @@ def check(groups):
             err = np.abs(on_grey(got) - on_grey(want)).max(-1)
             if (want == old).all():
                 raise ValueError("unchanged from the Japanese")
+            if key in AREAS:
+                other = (want != old).any(-1)
+                for x0, y0, x1, y1 in AREAS[key]:
+                    other[y0:y1, x0:x1] = False
+                if other.any():
+                    raise ValueError(f"{other.sum()} pixels changed outside its areas")
             if err.mean() > 6 or (err > 90).mean() > 0.01:
                 raise ValueError(f"comes out different: mean {err.mean():.1f}, {(err > 90).sum()} pixels far off")
         except (ValueError, KeyError) as e:

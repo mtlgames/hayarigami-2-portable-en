@@ -79,18 +79,21 @@ def review(name, agent):
     return f"{name}: {took}, {(v.stdout + v.stderr).strip().splitlines()[-1][:160]}"
 
 
+def findings(path):
+    """(severity, id, problem, English) of every row of a report."""
+    rows, level = [], ""
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.startswith("#"):
+            level = line.strip("# ").split(" ")[0]
+        cells = line.lstrip("-* `").rstrip("`").split("\t")
+        if level in ("Critical", "Important", "Minor") and len(cells) >= 3 and ":" in cells[0]:
+            rows.append((level, cells[0].strip("` >"), cells[1], cells[2]))
+    return rows
+
+
 def open_rows():
     """(chapter, severity, id, problem, English) of the Critical and Important rows in the reports still to fix."""
-    rows = []
-    for path in sorted(REPORTS.glob("*.md")):
-        level = ""
-        for line in path.read_text(encoding="utf-8").splitlines():
-            if line.startswith("#"):
-                level = line.strip("# ").split(" ")[0]
-            cells = line.lstrip("-* `").rstrip("`").split("\t")
-            if level in ("Critical", "Important") and len(cells) >= 3 and ":" in cells[0]:
-                rows.append((path.stem, level, cells[0].strip("` >"), cells[1], cells[2]))
-    return rows
+    return [(path.stem, *row) for path in sorted(REPORTS.glob("*.md")) for row in findings(path) if row[0] != "Minor"]
 
 
 def main():

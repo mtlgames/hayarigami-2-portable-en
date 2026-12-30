@@ -58,11 +58,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - 428 of 432 pictures are redrawn in `gfx/out/`, 4 have nothing readable (`gfx/keep.tsv`). They were compared with the
       originals side by side; none has been seen in the game yet.
     - The opening movie has English captions: `gfx/out/movies/OP01.pmf` (21 MB, not in git: `tools/movies.py build`,
-      2 minutes). The generators `tools/gfx_*.py` read text from `script/`: run `gfx_terms.py` after a database title changes.
+      2 minutes). Its seven subtitles stay at 15 characters a second or less (D21). The generators `tools/gfx_*.py` read text from `script/`: run `gfx_terms.py` after a database title changes.
+    - The harness review of phase 6 (2 Important, 3 Minor) is fixed: subtitle speed, the 65 text findings missing from
+      `docs/polish.md`, two lost "-san", glow outside `nis_SelecterC`'s areas (`gfx.AREAS`: only this sheet is listed; other
+      redraws are not checked for paint outside their words), and the cache race in `tools/stage.py`.
 - **Next:** phase 7. `docs/re/fonts.md` §What the English needs from the build lists the engine work (text size 67 %, longer BOOT
   slots, Sound Room columns x 130 to 158); `gfx.patched()` and `movies.files()` hand the pictures and the movie to the build.
-  `docs/polish.md` holds about 700 Minor wordings from the reviews to judge and tick; a changed line needs its chapter
-  read again (`tools/story_review.py`, `tools/text_review.py`). `docs/re/graphics.md` ends with what to confirm in the game.
+  `docs/polish.md` holds about 760 Minor wordings to judge and tick, from the story chapters and from the menus, keywords,
+  boards and articles; a changed line needs its chapter or part read again (`tools/story_review.py`,
+  `tools/text_review.py`; both add new Minor findings to the list, and ticked ones stay decided). `docs/re/graphics.md` ends with what to confirm in the game.
 - **Open bugs:** no blocking marker failures. Phase 7 needs longer BOOT slots for default names,
   track titles and other labels, and individual credit positioning. See `docs/re/marker.md`.
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`, default settings), because the run is unattended.

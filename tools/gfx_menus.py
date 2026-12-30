@@ -10,6 +10,7 @@ import cv2
 import numpy as np
 
 sys.path.append(str(Path(__file__).resolve().parent))
+import gfx  # noqa: E402
 import gfxkit as kit  # noqa: E402
 
 GROUP = "menus"
@@ -223,8 +224,9 @@ def class_mark(key):
 
 def nis_selecterc():
     a = kit.open("nis_SelecterC")
-    old = a.copy()
-    kit.clear(a, (0, 36, 128, 224))
+    old, areas = a.copy(), gfx.AREAS["nis_SelecterC"]
+    for rect in areas:
+        kit.clear(a, rect)
     for n, (string, middle) in enumerate(zip(CLASSES, (55, 85, 114, 145, 175, 205))):
         al = old[middle - 8:middle + 8, :100, 3]
         part = old[middle - 8:middle + 8, :100, :3]
@@ -235,10 +237,12 @@ def nis_selecterc():
     al = part[..., 3]
     halo = np.median(part[(al > 40) & (al < 160)][:, :3], 0)
     fill = np.percentile(part[al >= 200][:, :3], 92, 0)  # the letters; the median is their glow
-    kit.clear(a, (78, 0, 128, 32))
     wide = kit.measure(UNREAD, SERIF, 12)
     glow_word(a, UNREAD, 12, 99 - wide / 2, 18, halo, fill)
-    return a
+    out = old.copy()                # the glow must not run into the sprites beside these two areas
+    for x0, y0, x1, y1 in areas:
+        out[y0:y1, x0:x1] = a[y0:y1, x0:x1]
+    return out
 
 
 # --- PASS / FAIL --------------------------------------------------------------------------------------------------------

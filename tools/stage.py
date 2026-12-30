@@ -5,6 +5,8 @@ portrait is a hint: usually the speaker or the person the narrator is talking to
 work/stage.json; without the ROM every answer is empty. Picture numbers are the DS version's (tools/stage.py there)."""
 import functools
 import json
+import os
+import tempfile
 
 from paths import ROM, ROOT
 
@@ -52,7 +54,14 @@ def data():
         if not ROM.exists():
             return {"screen": {}, "keywords": {}}
         CACHE.parent.mkdir(parents=True, exist_ok=True)
-        CACHE.write_text(json.dumps(read()), encoding="utf-8")
+        # checks start side by side: each writes its own file, and the cache appears only when it is whole
+        with tempfile.NamedTemporaryFile("w", dir=CACHE.parent, prefix="stage.", suffix=".tmp", delete=False,
+                                         encoding="utf-8") as f:
+            json.dump(read(), f)
+        try:
+            os.replace(f.name, CACHE)
+        except PermissionError:             # Windows: another job is reading the same text it has just put there
+            os.unlink(f.name)
     return json.loads(CACHE.read_text(encoding="utf-8"))
 
 
