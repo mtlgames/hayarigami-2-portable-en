@@ -28,7 +28,7 @@ using `tools/debug/plain_save.ini` (`[SystemParam] EncryptSave = False`).
 | `0x0000` | 4 | `u32` | Reserved / flags (0) |
 | `0x0004` | 4 | `u32` | LCG checksum seed (`PLAYDATA` only; `0..0x7CFF`) |
 | `0x0008` | 4 | `u32` | LCG-sampled checksum of `0x1450..0x223F` (`PLAYDATA` only) |
-| `0x0012` | 44 | CP932 NUL | Display player name (`風海　純也`, written by `0x0884729C`) |
+| `0x0012` | 26 | CP932 NUL | Display player name (`風海　純也`, written by `0x0884729C`; the timestamp follows) |
 | `0x002C` | 12 | `u16,5×u8,u32` | Save timestamp (year, month, day, hour, min, sec, usec; `0x08819C14`) |
 | `0x003E` | 36 | CP932 NUL | Chapter title shown on save/load slot (`0x08847344`) |
 | `0x0062` | 1 | `u8` | Total read percentage (`0..100`, mirrored from `+0x315`) |

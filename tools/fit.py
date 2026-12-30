@@ -24,17 +24,21 @@ METADATA = {"savedata", "xmb_title"}  # drawn by the console
 
 
 # The English draws these smaller than the Japanese, or wider where the screen art is redrawn: {group: (pixels, percent)}.
-# Every draw call passes its size as a step of 7.5% (75, 67, 60, 52, 45), docs/re/fonts.md; the build sets it.
+# Every draw call passes its size as a step of 7.5% (75, 67, 60, 52, 45), docs/re/fonts.md; the build sets it
+# (tools/bootpatch.py SIZES; tests/test_fit.py holds the two together, tools/screens.py looks at the screens).
 MESSAGE = 67
+# A message raises or lowers its own size from [c:00cd:SSxx] (SS: a signed step) to the next [c:00ce]; they nest,
+# and every message starts at step 0. The build draws each step one lower (tools/bootpatch.py smaller()).
+SIZE, SIZE_END = re.compile(r"\[c:00cd:([0-9a-f]{2})[0-9a-f]{2}\]"), "[c:00ce]"
 ENGLISH = {
     "msg": (424, MESSAGE), "choice": (398, MESSAGE), "opening": (424, MESSAGE), "backlog": (444, MESSAGE),
     "preview": (450, MESSAGE), "highlight": (424, MESSAGE), "inline_keyword": (424, MESSAGE),
     "logic_profile": (442, 67), "logic_topic": (442, 60),
-    "keyword": (200, 45),  # each name at the largest step that fits; seven need more than the 148 px of the list row
-    "credit": (200, 52),  # placed card by card with 057B commands
-    "save_dialog": (400, 60), "shortcut": (176, 67), "system": (116, 60), "controls": (176, 67),
-    "name_tab": (44, 60), "menu_item": (140, 67), "name_prompt": (430, 60),
-    "chapter": (208, 52), "menu_confirm": (400, 67), "full_name": (400, 67), "new_music": (290, 67),
+    "keyword": (400, 75),  # the logic board's answer list and slots grow with their widest name
+    "credit": (200, 52),  # placed card by card with 057B commands (tools/english.py credits() moves what is too wide)
+    "save_dialog": (410, 67), "shortcut": (176, 75), "system": (116, 60), "controls": (176, 75),
+    "name_tab": (44, 60), "menu_item": (140, 67), "name_prompt": (430, 75),
+    "chapter": (208, 52), "menu_confirm": (400, 75), "full_name": (400, 75), "new_music": (290, 75),
     "playing": (124, 60), "sound_title": (100, 45), "sound_unlock": (145, 45),  # the columns move with the redrawn background (bg9700)
 }
 
@@ -68,28 +72,57 @@ def width(text, face="A", scale=MESSAGE):
     return sum(advance(c, face, scale) for c in text)
 
 
-SPACE = width(" ")
 LINE, CHOICE = boxes()["msg"][0], boxes()["choice"][0]
-NAME = NAME_CELLS * width("W")
 
 
-def keyword_width(arg, words):
+def percent(step):
+    """What a message's own size step draws at: the build takes one step off it."""
+    step -= 1
+    return 75 * (100 + (20 if step >= 0 else 10) * step) // 100
+
+
+def resize(steps, code):
+    """Apply a size code to the stack of open steps; any other code leaves it."""
+    if m := SIZE.fullmatch(code):
+        step = int(m[1], 16) - (256 if int(m[1], 16) >= 128 else 0)
+        steps.append(step if -10 <= step <= 10 else steps[-1] if steps else 0)
+    elif code == SIZE_END and steps:
+        steps.pop()
+
+
+def open_sizes(text):
+    """The size codes of `text` still open at its end: a new message has to say them again."""
+    open_ = []
+    for code in CODE.findall(text):
+        if SIZE.fullmatch(code):
+            open_.append(code)
+        elif code == SIZE_END and open_:
+            open_.pop()
+    return "".join(open_)
+
+
+def name_width(scale):
+    """The widest name the entry takes: every letter a full cell (kana)."""
+    return NAME_CELLS * (32 * scale // 100)
+
+
+def keyword_width(arg, words, scale=MESSAGE):
     """[var:XXXX] draws keyword XXXX between two fullwidth brackets. words: {argument: English}."""
-    return 2 * advance("〔", "A", MESSAGE) + width(words.get(arg, "        "))
+    return 2 * advance("〔", "A", scale) + width(words.get(arg, "        "), "A", scale)
 
 
-def code_width(code, words):
+def code_width(code, words, scale):
     if code.startswith("[name:"):
-        return NAME
+        return name_width(scale)
     if code.startswith("[var:"):
-        return keyword_width(code[5:-1], words)
+        return keyword_width(code[5:-1], words, scale)
     return 0
 
 
 def atoms(text, words):
-    """Split at spaces: (pixels, text) of each unbreakable piece, a break code alone (None, code), or a space. The
+    """Split at spaces: (pixels, text) of each unbreakable piece or space, or a break code alone (None, code). The
     words before a [kw:N=words] stay on one line: the game marks them by counting back from the code."""
-    held = {}
+    held, steps = {}, []
     for m in re.finditer(r"\[kw:\d+=([^\]]*)\]", text):
         if text[:m.start()].endswith(m[1]):
             held.update(dict.fromkeys(range(m.start() - len(m[1]), m.start())))
@@ -106,16 +139,18 @@ def atoms(text, words):
             flush()
             out.append((None, part))
         elif part.startswith("[") and part.endswith("]"):
+            resize(steps, part)
             piece += part
-            size += code_width(part, words)
+            size += code_width(part, words, percent(steps[-1] if steps else 0))
         else:
+            scale = percent(steps[-1] if steps else 0)
             for i, char in enumerate(part):
                 if char == " " and pos + i not in held:
                     flush()
-                    out.append((0, " "))
+                    out.append((width(" ", "A", scale), " "))
                 else:
                     piece += char
-                    size += width(char)
+                    size += width(char, "A", scale)
         pos += len(part)
     flush()
     return out
@@ -132,7 +167,7 @@ def short_rest(pieces, room):
     for size, piece in pieces:
         if size is None:
             break
-        total += size or SPACE
+        total += size
     return total < room
 
 
@@ -165,20 +200,26 @@ def fit_choice(text, words):
     pages = wrap_message(question, words).split("[np]")
     free = LINES - rows
     if CODE.sub("", question) and pages[-1].count("[n]") + pages[-1].count("[w]") + 1 > free:
-        pages[-1:] = wrap_message(pages[-1].replace("[n]", " "), words, LINE, free).split("[np]")
+        sizes = open_sizes("".join(pages[:-1]))
+        last = wrap_message(sizes + pages[-1].replace("[n]", " "), words, LINE, free)
+        pages[-1:] = last[len(sizes):].split("[np]")
     return "[np]".join(pages) + ("[n]" if CODE.sub("", pages[-1]) or "[name:" in pages[-1] else "") + tail[1] + rest
 
 
 def wrap_message(text, words=None, line=LINE, lines=LINES):
     """Break a message's lines and pages. Spaces that open a line the translator broke stay (they centre it)."""
-    out, x, row, gap = [], 0, 1, 0
+    out, sizes, x, row, gap, spaces = [], [], 0, 1, 0, 0  # sizes: the pixels of each part of out
+
+    def put(part, size=0):
+        out.append(part)
+        sizes.append(size)
 
     def newline(code):
-        nonlocal x, row, gap
-        x, gap = 0, 0
+        nonlocal x, row, gap, spaces
+        x, gap, spaces = 0, 0, 0
         if code in ("[n]", "[w]") and row == lines:
             code = "[np]"
-        out.append(code)
+        put(code)
         row = 1 if code in ("[np]", "[p]", "[e]") else row + 1
 
     def turn(at):
@@ -200,7 +241,7 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
                 turned = i + 1
             if piece in ("[n]", "[w]") and row >= lines and not any(w for w, _ in pieces[i + 1:]):
                 if piece == "[w]":  # only effects follow: they belong to this page, not to an empty one after it
-                    out.append(piece)
+                    put(piece)
             elif piece == "[n]" and row >= lines and ended is not None and \
                     any(w for w, _ in pieces[turned:ended]) and not sentence_end(pieces[i - 1][1]):
                 return turn(ended)
@@ -208,13 +249,13 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
                 newline(piece)
             continue
         if piece == " ":
-            gap += SPACE
+            gap, spaces = gap + size, spaces + 1
             continue
-        if gap == SPACE and x and (piece.startswith("[var:") or shut):
-            gap = 0  # a keyword stands between fullwidth brackets, which bring half a cell of space of their own
+        if spaces == 1 and x and (piece.startswith("[var:") or shut):
+            gap = spaces = 0  # a keyword stands between fullwidth brackets, which bring half a cell of space of their own
         shut = bool(KEYWORD_END.search(piece))
-        if size > line:
-            raise Fit(f"{size} px word in a {line} px line: {piece}")
+        if size + (0 if x else gap) > line:  # a line's first word and the spaces that centre it
+            raise Fit(f"{size + (0 if x else gap)} px word in a {line} px line: {piece}")
         if x and x + gap + size > line:
             if row == lines:  # the page is full: turn it where it reads best
                 at = ended if ended is not None else opened if lines > 2 and short_rest(pieces[i:], line) else None
@@ -224,17 +265,24 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
             newline("[n]")
             opened = i
             turned = i if row == 1 else turned
-        out.append(" " * (gap // SPACE))
-        x, gap = x + gap + size, 0
-        out.append(piece)
+        put(" " * spaces, gap)
+        x, gap, spaces = x + gap + size, 0, 0
+        put(piece, size)
         if row >= 2 and sentence_end(piece) and after == " ":
             ended = i + 1
-    return "".join(company(out, soft, line))
+    out = company(out, sizes, soft, line)
+    total = 0
+    for part, size in zip(out, sizes):  # what is shown, whatever the steps above did
+        total = 0 if part in BREAKS else total + size
+        if total > line:
+            raise Fit(f"a line of {total} px in a {line} px box: {part}")
+    return "".join(out)
 
 
-def company(out, soft, line):
+def company(out, sizes, soft, line):
     """No line of a single word at the end of a paragraph: the last word of the line above comes down to it. out: what
-    wrap_message collected (spaces and pieces in turns); soft: the places of its own [n]."""
+    wrap_message collected (spaces and pieces in turns), sizes: their pixels (moved along); soft: the places of its own
+    [n]."""
     out = list(out)
 
     def has_text(part):
@@ -247,10 +295,11 @@ def company(out, soft, line):
         start = next((i + 1 for i in range(at - 1, -1, -1) if out[i] in BREAKS), 0)
         above = [i for i in range(start, at) if has_text(out[i])]
         below = [i for i in range(at + 1, end) if has_text(out[i])]
-        pair = "".join(out[i] for i in above[-1:] + below)
-        size = width(CODE.sub("", pair)) + 160 * len(re.findall(r"\[(?:name|var):", pair)) + SPACE
-        if len(below) == 1 and len(above) >= 4 and out[above[-1] - 1] == " " and size < line:
-            out[at], out[above[-1] - 1] = " ", "[n]"
+        if len(below) == 1 and len(above) >= 4 and out[above[-1] - 1] == " " \
+                and sizes[above[-1]] + sizes[above[-1] - 1] + sizes[below[0]] < line:
+            space = sizes[above[-1] - 1]
+            out[at], sizes[at] = " ", space
+            out[above[-1] - 1], sizes[above[-1] - 1] = "[n]", 0
     return out
 
 
@@ -263,7 +312,7 @@ def wrap_lines(text, box):
         current, x = [], 0
         for word in paragraph.split(" "):
             marks = sum(word.count(mark) for mark in NAME_MARKS)
-            size = width("".join(c for c in word if c not in NAME_MARKS), face, scale) + NAME * marks
+            size = width("".join(c for c in word if c not in NAME_MARKS), face, scale) + name_width(scale) * marks
             if size > line:
                 raise Fit(f"{size} px word in a {line} px line: {word}")
             if current and x + space + size > line:

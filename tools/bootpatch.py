@@ -17,7 +17,8 @@ KS = Ks(KS_ARCH_MIPS, KS_MODE_MIPS32 | KS_MODE_LITTLE_ENDIAN)
 CS = capstone.Cs(capstone.CS_ARCH_MIPS, capstone.CS_MODE_MIPS32 | capstone.CS_MODE_LITTLE_ENDIAN)
 
 
-REGISTERS = {"$v1": 3, "$t0": 8, "$t1": 9, "$t2": 10, "$t3": 11, "$t4": 12, "$t5": 13}
+REGISTERS = {"$v1": 3, "$t0": 8, "$t1": 9, "$t2": 10, "$t3": 11, "$t4": 12, "$t5": 13, "$t6": 14}
+SLOT_NAME = 25  # bytes: the save header's name field ends where the timestamp begins (0x12 + 26)
 
 
 def assemble(lines, at):
@@ -162,6 +163,56 @@ def smaller():
     return ["addiu $a0, $a0, -1", "lui $v1, 0x895", "jr $ra", "sb $a0, 0x3db9($v1)"]
 
 
+def slot_name():
+    """In place of the save slot's sprintf($a0 name field, "%s %s", $a2 given name, $a3 surname). The names are typed
+    as two-byte letters (tools/insert.py LETTERS): each goes back to one ASCII byte. Two long kana names still do not
+    fit the field: then it holds the given name alone."""
+    return [
+        "move $t0, $a0",
+        "move $t1, $a2",
+        "addiu $t5, $zero, 2",
+        "next:",
+        "lbu $t2, 0($t1)",
+        "beqz $t2, ended",
+        "nop",
+        "lbu $t3, 1($t1)",
+        "addiu $t1, $t1, 2",
+        "xori $t4, $t2, 0x85",
+        "bnez $t4, kana",
+        "nop",
+        "sltiu $t4, $t3, 0x80",  # trail 0x40 + i, one more past 0x7F: the letter is 0x20 + i
+        "addiu $t3, $t3, -33",
+        "addu $t3, $t3, $t4",
+        "sb $t3, 0($t0)",
+        "b next",
+        "addiu $t0, $t0, 1",
+        "kana:",
+        "sb $t2, 0($t0)",
+        "sb $t3, 1($t0)",
+        "b next",
+        "addiu $t0, $t0, 2",
+        "ended:",
+        "addiu $t5, $t5, -1",
+        "beqz $t5, done",
+        "nop",
+        "move $t6, $t0",  # where the given name ends
+        "addiu $t2, $zero, 0x20",
+        "sb $t2, 0($t0)",
+        "addiu $t0, $t0, 1",
+        "b next",
+        "move $t1, $a3",
+        "done:",
+        "subu $t2, $t0, $a0",
+        f"sltiu $t2, $t2, {SLOT_NAME + 1}",
+        "bnez $t2, store",
+        "nop",
+        "move $t0, $t6",
+        "store:",
+        "jr $ra",
+        "sb $zero, 0($t0)",
+    ]
+
+
 # Size steps and columns of single menu strings whose English is too wide at the game's size
 # (docs/boxes.tsv; tools/fit.py boxes() lists the size each box gets). Step 0 is 75%, each -1 takes 7.5% off.
 STEPS = [
@@ -175,11 +226,23 @@ STEPS = [
     (0x08836408, "move $t1, $zero", -1),        # save dialog lines
     (0x08847E3C, "move $t1, $zero", -2),        # the free-space warning's two lines, in a fixed panel
     (0x08847E68, "move $t1, $zero", -2),
+    (0x08844158, "move $t1, $zero", -2),        # Reasoning Logic: the chosen topic's strip
+    (0x08844080, "move $t1, $zero", -1),        # and a profile's lines
 ]
 WIDTHS = [  # the measurements that centre or size the strings above: (address, old, new)
     (0x08877640, "addiu $a1, $zero, -2", "addiu $a1, $zero, -4"),
     (0x0887730C, "move $a1, $s1", "addiu $a1, $zero, -2"),
     (0x088362C8, "move $a1, $zero", "addiu $a1, $zero, -1"),
+    # The full name's confirmation: given name first (decision D1), and the question is the dialog's second line
+    # ($t0 of 08833DD8) instead of being appended to the name
+    (0x08848AE8, "move $a0, $zero", "addiu $a0, $zero, 1"),
+    (0x08848B10, "addiu $a0, $zero, 1", "move $a0, $zero"),
+    (0x08848B30, "jal 0x886bb34", "nop"),
+    (0x08848B34, "addiu $a1, $a1, 0x767c", "addiu $t0, $a1, 0x767c"),
+    (0x08848B4C, "move $t0, $zero", "nop"),
+    # ... and the save slot's "%s %s" the same way round
+    (0x08847298, "addiu $a2, $sp, 0x110", "addiu $a2, $sp, 0x10"),
+    (0x088472A0, "addiu $a3, $sp, 0x10", "addiu $a3, $sp, 0x110"),
     # Sound Archive (D15): the title column grows from 77 px to 102, the unlock column moves from x131 to x158
     (0x08877644, "slti $at, $v0, 0x4d", "slti $at, $v0, 0x66"),
     (0x08877650, "addiu $v1, $zero, 0x4d", "addiu $v1, $zero, 0x66"),
@@ -210,13 +273,14 @@ def engine(elf):
     for at, old, new in WIDTHS:
         patch(elf, at, old, new)
     at, placed = CODE_CAVE, []
-    for source in (WIDEN, measured(), article(), smaller()):
+    for source in (WIDEN, measured(), article(), smaller(), slot_name()):
         code = assemble(source, at)
         elf[at-BASE:at-BASE+len(code)] = code
         placed.append(at)
         at += len(code)
     require(at <= CODE_CAVE + CODE_SIZE and 4*QUEUE + 4 <= SCRATCH_SIZE, "cave overflow")
-    _, measure, lines, size = placed
+    _, measure, lines, size, name = placed
+    patch(elf, 0x0884729C, "jal 0x886b8d8", f"jal {name:#x}")
     patch(elf, 0x0884CB90, "sw $a3, 0x38($sp)", f"jal {lines:#x}")
     patch(elf, 0x0882AC80, "lui $v1, 0x895", f"j {size:#x}")
     patch(elf, 0x0882AC84, "jr $ra", "nop")

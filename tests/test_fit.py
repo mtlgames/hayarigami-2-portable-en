@@ -1,0 +1,58 @@
+"""The fitter (tools/fit.py): the sizes it assumes are the ones the build sets, and what it lets through fits."""
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import bootpatch  # noqa: E402
+import fit  # noqa: E402
+
+# the call that draws each box whose size the build changes (tools/bootpatch.py STEPS)
+DRAWS = {
+    "logic_topic": 0x08844158, "logic_profile": 0x08844080, "save_dialog": 0x08836408, "chapter": 0x0884C8D4,
+    "name_tab": 0x0884604C, "playing": 0x08877340, "sound_title": 0x08877680, "sound_unlock": 0x088776A4,
+    "system": 0x08847E3C, "menu_item": 0x08848E84,
+}
+MESSAGES = {"msg", "choice", "opening", "backlog", "preview", "highlight", "inline_keyword"}  # bootpatch.smaller()
+
+
+def japanese_percent(group):
+    for line in (ROOT / "docs/boxes.tsv").read_text(encoding="utf-8").splitlines():
+        if line.split("\t")[0] == group:
+            return int(line.split("\t")[4].split()[0][1:])
+    raise KeyError(group)
+
+
+def test_every_assumed_size_is_one_the_build_draws():
+    steps = {at: step for at, _, step in bootpatch.STEPS}
+    for group, (_, percent) in fit.ENGLISH.items():
+        if group in MESSAGES:
+            assert percent == fit.percent(0), group
+        elif group in DRAWS:
+            assert percent == 75 * (100 + 10 * steps[DRAWS[group]]) // 100, group
+        elif group != "credit":  # the staff roll's commands carry their own size
+            assert percent == japanese_percent(group), f"{group}: no patch draws it at {percent}%"
+
+
+def test_a_message_is_measured_at_the_size_its_code_asks_for():
+    assert [fit.percent(step) for step in (-1, 0, 1, 2, 3, 5)] == [60, 67, 75, 90, 105, 135]
+    words = "Somewhere out there a dog is waiting for its owner to come home"
+    assert "[n]" not in fit.wrap_message(words[:40])
+    assert "[n]" in fit.wrap_message("[c:00cd:02ff]" + words[:40] + "[c:00ce]")
+    assert fit.open_sizes("[c:00cd:01ff]a[c:00ce][c:00cd:02ff]b") == "[c:00cd:02ff]"
+
+
+def test_the_spaces_that_centre_a_line_count():
+    title = "'The Human-Faced Dog'[kw:1='The Human-Faced Dog']"
+    fit.wrap_message("[c:00cd:01ff]" + " " * 10 + title)
+    with pytest.raises(fit.Fit):
+        fit.wrap_message("[c:00cd:01ff]" + " " * 26 + title)
+
+
+def test_a_name_takes_eight_full_width_cells():
+    assert fit.name_width(67) == 8 * 21 and fit.name_width(75) == 8 * 24
+    line = "[name:0] [name:1], wait"
+    assert fit.wrap_message(line).count("[n]") == 0
+    assert fit.wrap_message("Now then, " + line + " a moment.").count("[n]") == 1

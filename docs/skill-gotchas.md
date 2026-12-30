@@ -18,6 +18,8 @@ One line each: the skill reference file it belongs in, then the fact.
 - translation.md (§Review): codex wraps its report in a code fence now and then. The verdict parser took the fence for a finding: ask for no fences and drop such lines.
 - translation.md (§Review): a second story pass raises new matters of taste for ever unless it gets the earlier report and a file of findings turned down, with the reasons.
 - translation.md (§Batches): reviewers judge a keyword alone, but the game draws it inside a sentence. Give them the sentence or they ask for forms that break its grammar.
+- pipeline.md (§Width gate): a fitter's "drawn at N%" is a claim until a glyph list shows it. Six boxes had no patch setting their size, and messages had their own size codes; assert size and screen edge in the emulator.
+- translation.md: a longer name entry also needs every composed name buffer checked (a save header cut two 8-letter two-byte names at 25 bytes).
 - translation.md (§Voiced FMV): subtitles for writing filmed in a shot inherit the shot's length, often under a second. Gate them on 1 s and 15 characters a second, and hold them over the next shots.
 - pipeline.md (§Checks) — Relocating strings into freed space: place the ones whose `lui` is shared first (only one 64 KB range reaches them), or a later wording change leaves no room for one.
 - translation.md (§Review): ticking `polish.md` never converges, since each edit's re-read adds new Minor lines. Apply errors only on the second round and decline the last round without edits.

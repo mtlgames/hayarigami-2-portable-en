@@ -66,9 +66,11 @@ def page_turn(row, source):
 
 def message(row, source):
     out = bytearray()
-    for number, page in enumerate(row["en"].split("[np]")):
+    pages = row["en"].split("[np]")
+    for number, page in enumerate(pages):
         if number:
             out += page_turn(row, source)
+            page = fit.open_sizes("".join(pages[:number])) + page  # the new message starts at the usual size
         out += story.encode_message(page, inverted)
     return bytes(out)
 
@@ -147,6 +149,16 @@ def references_to(elf, at, sites, address):
     return True
 
 
+def check_references(elf, at, sites):
+    """Every site still holds the address of the string at `at`, before any of them is rewritten."""
+    for site in sites:
+        kind, _, where = site.partition(":")
+        if kind == "ptr":
+            require(u32(elf, int(where, 16)) == BASE + at, f"{site} does not point at {at:x}")
+        elif kind in ("pair", "low"):
+            require(u16(elf, int(where.split("/")[-1], 16)) == BASE + at & 0xFFFF, f"{site} does not hold {at:x}")
+
+
 def boot(elf, rows):
     """The BOOT.BIN strings: in their slots, else in what shorter strings leave over."""
     bank = system_text.boot(bytes(elf))
@@ -157,7 +169,8 @@ def boot(elf, rows):
     for e in entries:
         row = by_start[e.start]
         require(re.findall("%[sd]", row["jp"]) == re.findall("%[sd]", row["en"]), row["id"])
-        text = row["en"].replace("[lf]", "\n").replace("[n]", " ")
+        # a leading [n] is a line of its own already (tools/bootpatch.py, the name's confirmation)
+        text = row["en"].removeprefix("[n]").replace("[lf]", "\n").replace("[n]", " ")
         if e.box == "default_name":  # the two-byte letters the name entry types
             data = insert.latin(text)
         else:
@@ -191,6 +204,7 @@ def boot(elf, rows):
         return pair[0].start not in held, -len(pair[1])
 
     for e, data in sorted(homeless, key=order):
+        check_references(elf, e.start, sites[e.start])
         size = align(len(data) + 1)
         for gap in sorted((g for g in merged if g[1] - g[0] >= size), key=lambda g: g[1] - g[0]):
             if references_to(elf, e.start, sites[e.start], BASE + gap[0]):
@@ -223,21 +237,44 @@ def pictures(entries, members):
             members[member].data = data
 
 
+def writes(clean, before, after, by):
+    """One line for each run of bytes a step changed: offset, the original disc's bytes there, the new ones, the step
+    (the form of tools/romdiff.py --writes; tools/scope.py checks the image against them)."""
+    out, at = [], 0
+    while at < len(after):
+        if before[at] == after[at]:
+            at += 1
+            continue
+        end = at
+        while end < len(after) and before[end] != after[end]:
+            end += 1
+        out.append(f"{at:X} {clean[at:end].hex()} {after[at:end].hex()} {by}\n")
+        at = end
+    return out
+
+
 def image(output):
     check_rom.check()
     rows = banks()
     files = build.unpack_iso(extract.ROM)
     source = extract.originals()[2]
-    elf = bytearray(files[build.BOOT])
+    clean, log = files[build.BOOT], []
+    elf = bytearray(clean)
+
+    def step(by, run):
+        before = bytes(elf)
+        run(elf)
+        log.extend(writes(clean, before, elf, by))
+
     sfo = bytearray(files["/PSP_GAME/PARAM.SFO"])
     entries = archives.unpack_data(elf, files.pop(build.DATA))
     members = {m.name: m for m in archives.unpack_nis(entries[archives.NIS_INDEX])}
 
     pictures(entries, members)
     insert.aliases(members)
-    bootpatch.engine(elf)
-    boot(elf, rows["boot"])
-    grid(elf)  # after the strings: parsing them reads the Japanese grids
+    step("engine", bootpatch.engine)
+    step("strings", lambda e: boot(e, rows["boot"]))
+    step("name-grid", grid)  # after the strings: parsing them reads the Japanese grids
     insert.system(elf, sfo, rows["sfo"])
 
     select = bytearray(members["Selecter.dat"].data)
@@ -257,7 +294,11 @@ def image(output):
         lambda row, src: message(row, src) if row["box"] in ("msg", "choice") else special(row, src))
 
     entries[archives.NIS_INDEX] = insert.pack_resident(members)
+    before = bytes(elf)
     elf, data = archives.pack_data(elf, entries)
+    log += writes(clean, before, elf, "data-index")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    (output.parent / "boot_writes.txt").write_text("".join(log), encoding="utf-8")
     replaced = {build.BOOT: elf, build.DATA: data, "/PSP_GAME/PARAM.SFO": sfo}
     replaced.update({path: movie.read_bytes() for path, movie in movies.files().items()})
     insert.write(output, elf, replaced)

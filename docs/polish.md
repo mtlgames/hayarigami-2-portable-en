@@ -1143,3 +1143,4 @@
 - [x] story:449724	Same repeated phone action before 74052	In that case... I needed somebody I could count on. The second I made up my mind, I looked down at the phone I'd been clutching. I'd call [name:1]-kun.[p]
 - [x] story:452a40	Same repeated phone action before 74052	The second I made up my mind, I looked down at the phone I'd been clutching. I'd call [name:1]-kun.[p]
 - [x] story:452d0c	Same repeated phone action before 74052	The second I made up my mind, I looked down at the phone I'd been clutching. I'd call [name:1]-kun.[p]
+- [x] story:414f7c	Yuuka's reply undersells Suimei's next rebuke	'And the ward office?[w]The building is right next to Kabukicho, you know.'[w]'Wow, really?'[p]
