@@ -289,6 +289,9 @@ version only are at the end.
 | 音物保管室 | Sound Archive | | the sound room | |
 | 逢魔が刻 | hour of demons | | dusk | |
 | 神隠し | spirited away / spiriting away / spiriting-away / spirits away | | | |
+| サイコメトラー | psychometrist | | Tomoko Hara | |
+| 念動力者 | telekinetic | | | |
+| 丑の刻参り | Curse of the Ox Hour / curse of the ox hour | | | |
 
 ## Phrasing (from play)
 

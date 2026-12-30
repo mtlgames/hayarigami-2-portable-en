@@ -5247,7 +5247,7 @@
   "label": 10601,
   "msg": "015fc8",
   "jp": "「そ、そうかな……？」[w]「うん、カッコイイよ。[n]でも㊤㊥㊦やっぱり[name:0]くん、[n]変わってないね」[p]",
-  "en": "\"R-Really...?\"[w]\"Yes. It looks good on you. But... you haven't changed after all, [name:0]-kun.\"[p]",
+  "en": "\"R-Really...?\"[w]\"Yes. You're pretty cool. But... you haven't changed after all, [name:0]-kun.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -7414,7 +7414,7 @@
   "label": 11101,
   "msg": "01e030",
   "jp": "やれやれ。[w]こればっかりは仕方ない。[w]小暮さんときたら、ヤクザもかくやという[n]外見のくせに大の怖がりなのだ。[p]",
-  "en": "Oh, brother.[w]There was no helping it, though.[w]Kogure-san may look every inch a yakuza, but he's a terrible coward.[p]",
+  "en": "Oh, brother.[w]There was no helping it, though.[w]Kogure-san may look every inch a yakuza, but he's the biggest scaredy-cat I know.[p]",
   "status": "done",
   "notes": ""
  },
@@ -7711,7 +7711,7 @@
   "label": 11101,
   "msg": "01ef38",
   "jp": "本当は用事など何もないのだが、[n]ぼくは曖昧ながら彼女の言葉を否定はしなかった。[n]なんというか……このままぼく一人で[n]彼女の部屋に留まることに抵抗があったのだ。[p]",
-  "en": "The truth was that I had nothing to do at all, but I kept it vague and didn't deny it. How should I put it... I felt reluctant to stay on in her home like this, all by myself.[p]",
+  "en": "The truth was that I had no pressing business, but I kept my answer vague and didn't deny it. How should I put it... I felt uncomfortable staying here alone with her.[p]",
   "status": "done",
   "notes": ""
  },
@@ -15345,7 +15345,7 @@
   "label": 12801,
   "msg": "03b504",
   "jp": "「何が救いかは、その人によって違うもんや。[w]そこんとこ、勘違いせんとな」[w]「あの……警部……」[p]",
-  "en": "\"What it takes to save somebody ain't the same for everyone.[w]Just don't go gettin' that part wrong.\"[w]\"Um... Inspector...?\"[p]",
+  "en": "\"What it means to be saved ain't the same for everyone.[w]Don't go gettin' that part wrong.\"[w]\"Um... Inspector...?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -17347,7 +17347,7 @@
   "label": 13201,
   "msg": "041588",
   "jp": "真後ろの台所からは、お味噌汁の香りと、[n]器用に片腕でネギを刻む包丁の音が響く。[w][c:0387][c:0388:11000100][c:0389:00008000]久しく遠ざかっていた、家庭の夕飯の光景だ。[p]",
-  "en": "From the kitchen right behind me came the smell of miso soup, and the sound of a knife skillfully chopping green onions with just one arm.[w][c:0387][c:0388:11000100][c:0389:00008000]It was a scene from a family dinner, something I hadn't known in a long time.[p]",
+  "en": "From the kitchen right behind me came the smell of miso soup and the sound of Yukino-san deftly chopping green onions with just one arm.[w][c:0387][c:0388:11000100][c:0389:00008000]It had been a long time since I'd known the warmth of a family dinner like this.[p]",
   "status": "done",
   "notes": ""
  },
@@ -18898,7 +18898,7 @@
   "label": 13501,
   "msg": "0463d4",
   "jp": "データベースにアクセスし、雪乃さんから[n][c:0397][c:0398:870350000000]預かった郵便物の宛名で検索をかけた。[p]",
-  "en": "I accessed the database and ran a search on the names on the mail that Yukino-san [c:0397][c:0398:870350000000]had entrusted to me.[p]",
+  "en": "I accessed the database and searched for the name on one of the pieces of mail Yukino-san [c:0397][c:0398:870350000000]had entrusted to me.[p]",
   "status": "done",
   "notes": ""
  },
@@ -21296,7 +21296,7 @@
   "label": 13861,
   "msg": "04dce8",
   "jp": "「電柱の陰から女の人がこちらを見てたんですよ。[w]とても恨めしそうな顔で、じぃっと……目を逸らさずに」[p]",
-  "en": "\"A woman was looking at me from behind a utility pole.[w]With such a bitter look on her face, just staring... She never once took her eyes away.\"[p]",
+  "en": "\"A woman was looking this way from behind a utility pole.[w]With such a bitter look on her face, just staring... She never once looked away.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -23210,7 +23210,7 @@
   "label": 14201,
   "msg": "053b68",
   "jp": "「いいわ。じゃあ今度は、[n]帰宅してからのことを話してちょうだい。[w]ドアに鍵は？」[p]",
-  "en": "\"Very well. Now tell me what happened after you got home.[w]Was the door locked?\"[p]",
+  "en": "\"Fine. Now tell me what happened when you got home.[w]Was the door locked?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -23430,7 +23430,7 @@
   "label": 14201,
   "msg": "054630",
   "jp": "「あなたの分は？[w]だって、あなたは本来は昼過ぎに[n]帰宅するんでしょ？」[p]",
-  "en": "\"What about yours?[w]After all, you would normally come home just past noon, wouldn't you?\"[p]",
+  "en": "\"What about yours?[w]You normally come home in the early afternoon, don't you?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -26367,7 +26367,7 @@
   "label": 14801,
   "msg": "05d154",
   "jp": "「レパートリーだけは腹立たしいほど[n]豊富なのでありますが、[n][c:0387][c:0388:16000100][c:0389:00008000][c:038d:3d008000]『もう逃がさない』だとか『早く言え』だとか……」[p]",
-  "en": "\"The repertoire, at least, is so rich that it makes me angry, sir. [c:0387][c:0388:16000100][c:0389:00008000][c:038d:3d008000]'No getting away now,' or 'Hurry up and say it'...\"[p]",
+  "en": "\"They have quite a repertoire, sir. A maddeningly extensive one. [c:0387][c:0388:16000100][c:0389:00008000][c:038d:3d008000]'No getting away now,' or 'Hurry up and say it'...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -32208,7 +32208,7 @@
   "label": 16001,
   "msg": "072604",
   "jp": "「いいえ……じっとこっちを見ているわ……[n]だって、次はお前の番だって……。[w]ほら、そう言ってるじゃない」[p]",
-  "en": "\"No... She's staring right at us... She says it's my turn next...[w]Listen, she's saying it now.\"[p]",
+  "en": "\"No... She's staring right at us... She keeps saying, 'You're next'...[w]Listen, she's saying it now.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -33605,7 +33605,7 @@
   "label": 16051,
   "msg": "0775c8",
   "jp": "「なにぶん夢なので、[n]はっきりとは覚えていないんですが、[n]真っ黒な女の人が自分の枕元で、なにかこう、[n]しきりとぶつぶつ言ってるのであります」[p]",
-  "en": "\"They are only dreams, so I do not remember them clearly, but there is a pitch-black woman beside my pillow, and she keeps on muttering something, ma'am.\"[p]",
+  "en": "\"They are only dreams, so I do not remember them clearly, but there is a woman all in black standing by my bedside, and she keeps muttering something, ma'am.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -33616,7 +33616,7 @@
   "label": 16051,
   "msg": "07768c",
   "jp": "「真っ黒な女㊤㊥㊦！？」[p]",
-  "en": "\"A pitch-black woman--!?\"[p]",
+  "en": "\"A woman all in black--!?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -33759,7 +33759,7 @@
   "label": 16051,
   "msg": "077ce0",
   "jp": "それにしても……ぼくと小暮さんが見た、そっくりな夢。[w]これはただの偶然なのか、[n]それとも何者かが用意した必然なのか㊤㊥㊦。[p]",
-  "en": "Still... Kogure-san and I had seen dreams that were as alike as two peas.[w]Was it mere coincidence, or an inevitability that someone had arranged--?[p]",
+  "en": "Still... Kogure-san and I had had almost exactly the same dream.[w]Was it mere coincidence, or had someone made it inevitable--?[p]",
   "status": "done",
   "notes": ""
  },

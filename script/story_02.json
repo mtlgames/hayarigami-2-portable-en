@@ -182,7 +182,7 @@
   "label": 22902,
   "msg": "100844",
   "jp": "「どちらもある手順を踏まなければ助からない、[n]という強い思い込みが、一種の脅迫に変わる」[p]",
-  "en": "\"In both of them, you're firmly convinced that nothing can save you unless you follow certain steps. That conviction turns into a kind of threat.\"[p]",
+  "en": "\"Both stories leave you obsessed with the idea that there's only one way to save yourself. And that obsession becomes a threat in its own right. Do as you're told, or else.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -2052,7 +2052,7 @@
   "label": 23229,
   "msg": "1074c4",
   "jp": "だがその人物が、ある時舞さんのことを知る。[w]過去に失われたものとは言え、[n]彼女が見るのは本物の予知夢だ。[p]",
-  "en": "Then one day, this person hears about Mai-san.[w]She may have lost the gift at some point in the past, but the dreams she has are genuine precognitive dreams.[p]",
+  "en": "Then one day, this person hears about Mai-san.[w]She may have lost her gift, but the dreams she used to have were genuine precognitive dreams.[p]",
   "status": "done",
   "notes": ""
  },
@@ -2118,7 +2118,7 @@
   "label": 23235,
   "msg": "1079cc",
   "jp": "だが、そんな犯人にも一つだけ大きな誤算があった。[n]悲鳴を上げてしまったと、彼女も証言していた。[p]",
-  "en": "But even this culprit had made one great miscalculation. She, too, had testified that she'd let out a scream.[p]",
+  "en": "But even this culprit had made one great miscalculation.[p]",
   "status": "done",
   "notes": ""
  },
@@ -4406,7 +4406,7 @@
   "label": 23501,
   "msg": "110cf8",
   "jp": "「Ｄｏｅｓ ｙｏｕｒ ｇｉｒｌ ｆｒｉｅｎｄ [n]ｋｎｏｗ ｔｈａｔ ｙｏｕ’ｒｅ ｈｅｒｅ ｔｏｄａｙ？」[w]（今日あなたが来ることは、彼女も知ってるの？）[p]",
-  "en": "\"Does your friend know that you're here today?\"[w](Is she aware that you were coming today?)[p]",
+  "en": "\"Your friend...[w]does she know you're here today?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -4428,7 +4428,7 @@
   "label": 23501,
   "msg": "110e5c",
   "jp": "「Ｎｏ Ｉ ｈａｖｅｎ’ｔ ｃｏｎｔａｃｔｅｄ ｈｅｒ」[w][wait:20]（いえ、連絡はしてないので……）[p]",
-  "en": "\"No, I haven't contacted her.\"[w][wait:20](No, I haven't been in touch, so...)[p]",
+  "en": "\"No,[w][wait:20]I haven't been in touch with her.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -4549,7 +4549,7 @@
   "label": 23501,
   "msg": "11145c",
   "jp": "あの強情で偏屈そうな父親のことだ。[w]幼馴染みといえども、突然現れた男性に対して[n]娘の居場所を簡単に教えてくれるとは思えない。[w]おおかた門前払いでも喰らったのだろう。[p]",
-  "en": "That would be her father, all right, stubborn and cantankerous as he seemed.[w]Childhood friend or not, I couldn't see him readily telling a man who'd appeared out of the blue where to find his daughter.[w]Most likely Kusakabe-san had been turned away at the door.[p]",
+  "en": "That would be her father, all right, stubborn and cantankerous as he seemed.[w]Childhood friend or not, I couldn't see him readily telling a man who'd appeared out of the blue where to find his daughter.[w]Most likely he'd given Kusakabe-san the brush-off.[p]",
   "status": "done",
   "notes": ""
  },
@@ -5517,7 +5517,7 @@
   "label": 23701,
   "msg": "114d30",
   "jp": "「あの時、私怒っちゃって、[n]たーくんと喧嘩しちゃったのよね」[p]",
-  "en": "\"I got angry, and we ended up having a fight.\"[p]",
+  "en": "\"I got so mad at you that day, Ta-kun. We ended up having a fight, remember?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -6804,7 +6804,7 @@
   "label": 23802,
   "msg": "1189e4",
   "jp": "「ということは、以前仰っていた占いを[n]続ける理由って……」[p]",
-  "en": "\"Then the reason you still tell fortunes, the one you spoke of before...\"[p]",
+  "en": "\"Then about that question I asked you before... Why do you still tell fortunes?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -10027,7 +10027,7 @@
   "label": 24374,
   "msg": "1253b8",
   "jp": "全てを失い、これ以上捜査を続けても無意味と[n]悟った時、彼は人生そのものを投げ出して[n]しまったのだろう。[p]",
-  "en": "When he had lost everything, and realized that there was no point in investigating any further, he must have thrown away life itself.[p]",
+  "en": "Once he'd lost everything and realized there was no point in pursuing the case any further, he must have given up on life altogether.[p]",
   "status": "done",
   "notes": ""
  },
@@ -10434,7 +10434,7 @@
   "label": 24301,
   "msg": "126cfc",
   "jp": "「深夜の犯行が無いことから、[n]妻子、あるいはそれ以外の家族と[n]同居してるんでしょうね」[p]",
-  "en": "\"Since none of the crimes were committed in the dead of night, I would say he lives with a wife and children, or else with some other family.\"[p]",
+  "en": "\"Since none of the crimes were committed in the dead of night, I would say he lives with his wife and children, or perhaps with other relatives.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -10984,7 +10984,7 @@
   "label": 24380,
   "msg": "129050",
   "jp": "その空白の時間はまるで、[n]自分が追い詰められているようで、[n]生きた心地などしなかったはずだ。[p]",
-  "en": "Those empty hours must have made him feel as though he were the one being hunted down. He can hardly have felt alive.[p]",
+  "en": "All that time spent getting nowhere must have made him feel as though he were the one being hunted. He must have been beside himself with dread.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11908,7 +11908,7 @@
   "label": 24503,
   "msg": "12c5b4",
   "jp": "「そうなんですか……。[n]あの、どうして野上さんは辞職したんでしょう？」[w]『野上は野上なりに、[n]あの事件に入れこんでましたからね』[p]",
-  "en": "\"Is that so...? Um, why did Nogami-san resign, do you know?\"[w]'In his own way, Nogami was really wrapped up in that case, you see.'[p]",
+  "en": "\"I see... Um, you said that was what led to Nogami-san's resignation. What made him take it that far?\"[w]'In his own way, Nogami was really wrapped up in that case, you see.'[p]",
   "status": "done",
   "notes": ""
  },
@@ -12645,7 +12645,7 @@
   "label": 24621,
   "msg": "12ef50",
   "jp": "ぼくは、感じたことを口にしてみた。[n][c:0066][choice:cc0d0000]「まるで、魔よけみたいですね」[/choice][choice:cd0d0000]「まるで神社みたいですね」[/choice][choice:ce0d0100]「まるで誰かを呪っているみたいですね」[/choice][c:0067]",
-  "en": "I put what I felt into words.[n][c:0066][choice:cc0d0000]\"It's like a ward against evil.\"[/choice][choice:cd0d0000]\"It's like a shrine.\"[/choice][choice:ce0d0100]\"It's like someone's being cursed.\"[/choice][c:0067]",
+  "en": "I put what I felt into words.[n][c:0066][choice:cc0d0000]\"It's like a ward against evil.\"[/choice][choice:cd0d0000]\"It's like a shrine.\"[/choice][choice:ce0d0100]\"As if he were cursing someone.\"[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -12810,7 +12810,7 @@
   "label": 24702,
   "msg": "12fa10",
   "jp": "何故ならば、野上さんが被害者に恐れられる[n]云われはない。[w]もし彼が犯人ならば話は別だが、[n]こうして息絶えているのだ。[p]",
-  "en": "After all, Nogami-san had no reason to fear the victims.[w]It would be another matter if he were the culprit, but here he was, dead himself.[p]",
+  "en": "After all, what reason would the victims have had to fear Nogami-san?[w]It would be another matter if he'd been the killer, but here he was, dead himself.[p]",
   "status": "done",
   "notes": ""
  },
@@ -13063,7 +13063,7 @@
   "label": 24930,
   "msg": "130d08",
   "jp": "目を閉じ、耳を塞げ㊤㊥㊥[n][wait:20]過去の亡霊を目覚めさせるな㊤㊥㊥[n][wait:20]いつもおまえを見張っている㊤㊥㊥[n][wait:20]夢と違うことをするな㊤㊥㊥[p]",
-  "en": "Close your eyes, cover your ears... [wait:20]Don't awaken the ghosts of the past... [wait:20]I'm always watching you... [wait:20]Don't stray from the dream...[p]",
+  "en": "Close your eyes, cover your ears... [wait:20]Don't awaken the ghosts of the past... [wait:20]I'm always watching you... [wait:20]Don't stray from the dream![p]",
   "status": "done",
   "notes": ""
  },
@@ -14559,7 +14559,7 @@
   "label": 24937,
   "msg": "138204",
   "jp": "一見筋が通っているように思えるが、それならば[n]野上さんがＪＯＦ事件の犯人にしたかった復讐[n]とはなんなのだろう？[p]",
-  "en": "It seemed logical enough at first glance. But in that case, what would Nogami-san have wanted revenge on the culprit in the JOF case for?[p]",
+  "en": "It seemed logical enough at first glance. But in that case, what sort of revenge had Nogami-san wanted to take on the culprit in the JOF case?[p]",
   "status": "done",
   "notes": ""
  },
@@ -14735,7 +14735,7 @@
   "label": 24944,
   "msg": "1390a0",
   "jp": "かつて起こったＪＯＦ事件㊤㊥㊥[n]その被害に遭った者は、一様にくり抜かれた[n]目に花が生けてあった。[p]",
-  "en": "In the JOF case all those years ago, every one of the victims had been found with a flower arranged in a gouged-out eye.[p]",
+  "en": "In the JOF case all those years ago, the killer's signature had been a single flower arranged in a gouged-out eye.[p]",
   "status": "done",
   "notes": ""
  },
@@ -17837,7 +17837,7 @@
   "label": 25501,
   "msg": "143bb8",
   "jp": "「ベッドに……[wait:30]ベッドに……」[n]小暮さんの大きな声が、[n]一種の気付けになったのだろう。[p]",
-  "en": "\"In the bed... [wait:30]The bed...\"[n]Kogure-san's booming voice must have worked like smelling salts.[p]",
+  "en": "\"The bed... [wait:30]The bed...\"[n]Kogure-san's booming voice must have worked like smelling salts.[p]",
   "status": "done",
   "notes": ""
  },
@@ -18057,7 +18057,7 @@
   "label": 25602,
   "msg": "14478c",
   "jp": "ぼくも、迂闊にも寝かけてしまったが、それだって[n]僅かな時間だ。[p]",
-  "en": "I had carelessly nearly fallen asleep myself, but even that was only for a short time.[p]",
+  "en": "I had carelessly let myself doze off, but only for a moment.[p]",
   "status": "done",
   "notes": ""
  },
@@ -18244,7 +18244,7 @@
   "label": 25603,
   "msg": "14513c",
   "jp": "元はといえば寝かけてしまったぼくが悪いのだが、[n]あの僅かな時間に犯行に及べるのだろうか？[w][wait:30]それに舞さんの部屋には鍵がかかっていたはずだ。[p]",
-  "en": "It was my own fault in the first place for nearly falling asleep, but could anyone have carried this out in so short a time?[w][wait:30]Besides, Mai-san's apartment should have been locked.[p]",
+  "en": "It was my own fault for dozing off in the first place, but could anyone have carried this out in so short a time?[w][wait:30]Besides, Mai-san's apartment should have been locked.[p]",
   "status": "done",
   "notes": ""
  },
@@ -18530,7 +18530,7 @@
   "label": 25701,
   "msg": "146194",
   "jp": "残ったぼくは、室内をもう一度[n]見てまわることにした。[w][c:0192:0300][c:0193:0000000000000300][c:0193:8080808078000300][wait:120][c:0193:8080800000000200]どの部屋も、小鳥の死骸以外は部屋が荒らされた[n]痕跡も無いし、誰かが侵入した形跡も無い。[p]",
-  "en": "Left behind, I decided to go over the apartment once more.[w][c:0192:0300][c:0193:0000000000000300][c:0193:8080808078000300][wait:120][c:0193:8080800000000200]Apart from the dead bird, there was no trace in any of the rooms of anything having been disturbed, nor of anyone having broken in.[p]",
+  "en": "Left alone, I decided to go over the apartment once more.[w][c:0192:0300][c:0193:0000000000000300][c:0193:8080808078000300][wait:120][c:0193:8080800000000200]Apart from the dead bird, I found no sign that anything in any of the rooms had been disturbed again, or that anyone had broken in.[p]",
   "status": "done",
   "notes": ""
  },
@@ -18838,7 +18838,7 @@
   "label": 25801,
   "msg": "14722c",
   "jp": "「それが……[w][c:0392:f60180800000]『まだ見つからないの？』[w]って聞くんです……」[p]",
-  "en": "\"She...[w][c:0392:f60180800000]She asked me,[w]'Haven't you found it yet?'...\"[p]",
+  "en": "\"Well...[w][c:0392:f60180800000]'Haven't you found it yet?'[w]That's what she asked me...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -19190,7 +19190,7 @@
   "label": 25801,
   "msg": "148518",
   "jp": "ベッドの下の不審者……。[w]鍵を抉じ開けられた様子もなかったし、[n]部屋も荒らされてない。[p]",
-  "en": "The intruder under the bed...[w]There was no sign that the lock had been forced, and the apartment hadn't been ransacked.[p]",
+  "en": "The intruder under the bed...[w]There was no sign that the lock had been forced, and the apartment hadn't been ransacked again.[p]",
   "status": "done",
   "notes": ""
  },
@@ -20906,7 +20906,7 @@
   "label": 26311,
   "msg": "14ee0c",
   "jp": "見ると、ぼくの腕から血が流れている。[w]夢中になっていて気付かなかったが、[n]先程体当たりをした際に切られた傷だろう。[p]",
-  "en": "I looked, and saw blood running down my arm.[w]I'd been too caught up in things to notice, but I must have been cut when I threw myself at the attacker.[p]",
+  "en": "I looked down and saw blood running down my arm.[w]I must have been cut during the attack. I'd been too caught up in it to notice.[p]",
   "status": "done",
   "notes": ""
  },
@@ -21885,7 +21885,7 @@
   "label": 26601,
   "msg": "152a64",
   "jp": "さっきした話の中でも、ぼくが切られたことは[n]伏せておいた。[p]",
-  "en": "Nor had I mentioned, in the account just now, that I'd been cut.[p]",
+  "en": "When we told her about the attack just now, we'd left out the fact that I'd been cut.[p]",
   "status": "done",
   "notes": ""
  },
@@ -22083,7 +22083,7 @@
   "label": 26601,
   "msg": "153240",
   "jp": "だが㊤㊥㊥[w]だとすれば襲撃犯は草壁さんだという[n]ことになってしまう。[p]",
-  "en": "But--[w]if so, that would mean our attacker had been Kusakabe-san.[p]",
+  "en": "But--[w]if she'd been right about that too, it would mean Kusakabe-san was our attacker.[p]",
   "status": "done",
   "notes": ""
  },
@@ -23183,7 +23183,7 @@
   "label": 26901,
   "msg": "15706c",
   "jp": "「じゃないと、安心して、告白出来ません……」[w]意を決したように、自分の思いを口にした。[w]どうやら草壁さんは、[n]舞さんに好意を持っていたらしい。[p]",
-  "en": "\"If you don't, I can't tell her how I feel with an easy mind...\"[w]He'd evidently made up his mind to put his feelings into words.[w]So Kusakabe-san was fond of Mai-san.[p]",
+  "en": "\"If you don't, I'll be too worried about her to tell her how I feel...\"[w]He'd finally worked up the courage to say it.[w]So Kusakabe-san had feelings for Mai-san.[p]",
   "status": "done",
   "notes": ""
  },
@@ -23722,7 +23722,7 @@
   "label": 27001,
   "msg": "1593a4",
   "jp": "「若菜……[w]お願い、もう許して……！」[w]涙声で、懇願するように呟く。[p]",
-  "en": "\"Wakana...[w]Please, forgive me already...!\"[w]she murmured, pleading, her voice thick with tears.[p]",
+  "en": "\"Wakana...[w]Please... please forgive me...!\"[w]she pleaded in a whisper, her voice thick with tears.[p]",
   "status": "done",
   "notes": ""
  },
@@ -23755,7 +23755,7 @@
   "label": 27001,
   "msg": "1594f4",
   "jp": "ピーという発信音に続いて聞こえてきたのは、[n]宮本さんの声だった。[w]舞さんが恐る恐る顔を上げる。[p]",
-  "en": "After the beep came the voice of Miyamoto-san, her father.[w]Mai-san timidly raised her head.[p]",
+  "en": "After the beep came Miyamoto-san's voice.[w]Mai-san timidly raised her head.[p]",
   "status": "done",
   "notes": ""
  },
@@ -24052,7 +24052,7 @@
   "label": 27001,
   "msg": "15a4bc",
   "jp": "[c:00cd:01ff]「私、たーくんを疑わせるような夢を[n][c:00ce][c:00cd:01ff]見たんですよ！」[p]",
-  "en": "[c:00cd:01ff]\"I had a dream [c:00ce][c:00cd:01ff]that made me suspect Ta-kun!\"[p]",
+  "en": "[c:00cd:01ff]\"But I had a dream [c:00ce][c:00cd:01ff]that made Ta-kun look guilty!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -25218,7 +25218,7 @@
   "label": 27201,
   "msg": "15ed08",
   "jp": "「ねえ、夢占いしてよ」[w][c:089c:8080800000000500][c:0899:ce000500]ぼくの背後にぺたんと座り、少女が言った。[n]おぶられるように背中にのしかかってくる。[p]",
-  "en": "\"Hey, do some dream divination for me.\"[w][c:089c:8080800000000500][c:0899:ce000500]The girl plopped down behind me as she said it, and leaned her weight onto my back as if she wanted a piggyback ride.[p]",
+  "en": "\"Hey, read my dream for me.\"[w][c:089c:8080800000000500][c:0899:ce000500]The girl plopped down behind me as she said it, and leaned her weight onto my back as if she wanted a piggyback ride.[p]",
   "status": "done",
   "notes": ""
  },
@@ -25229,7 +25229,7 @@
   "label": 27201,
   "msg": "15edac",
   "jp": "「夢占いしてよ」[w]少女がまた言った。[p]",
-  "en": "\"Do some dream divination for me,\"[w]the girl said again.[p]",
+  "en": "\"Read my dream for me,\"[w]the girl said again.[p]",
   "status": "done",
   "notes": ""
  },
@@ -26659,7 +26659,7 @@
   "label": 27151,
   "msg": "1644dc",
   "jp": "「貴様、どこまでも……！　[n]もう許せん！！」[w]「抑えて下さい、小暮さん！」[p]",
-  "en": "\"You, how far will you...! That does it! I've had enough of you!!\"[w]\"Control yourself, Kogure-san!\"[p]",
+  "en": "\"You just never know when to quit...! That does it! I have had enough of you!!\"[w]\"Control yourself, Kogure-san!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -27000,7 +27000,7 @@
   "label": 27401,
   "msg": "165730",
   "jp": "「状況だけ聞くと、[var:9612]の疑いが[n]強いわね」[w]「演技性人格障害[kw:60=演技性人格障害]……？」[p]",
-  "en": "\"Going purely by what you've told me, I'd strongly suspect [var:9612].\"[w]\"Histrionic personality[kw:60=Histrionic personality]...?\"[p]",
+  "en": "\"Going purely by what you've told me, I'd strongly suspect [var:9612].\"[w]\"Histrionic personality disorder[kw:60=Histrionic personality disorder]...?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -27143,7 +27143,7 @@
   "label": 27401,
   "msg": "165e84",
   "jp": "「そうね……[n]過度にかかった心のストレス。[w]例えば、強迫観念があるとか、慢性的に愛情が[n]不足しているとかが一般的ね」[p]",
-  "en": "\"Let me see... Excessive emotional stress.[w]Obsessive fears, for example, or a chronic lack of affection. Those are the usual ones.\"[p]",
+  "en": "\"Let me see... Excessive emotional stress.[w]An obsession, for example, or a chronic lack of affection. Those are the usual ones.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -27165,7 +27165,7 @@
   "label": 27401,
   "msg": "165f70",
   "jp": "心のストレス。[w]脅迫観念。[w]愛情の不足……[n]舞さんは条件にピッタリ当てはまる。[p]",
-  "en": "Emotional stress.[w]Obsessive fears.[w]A lack of affection... Mai-san fit the conditions perfectly.[p]",
+  "en": "Emotional stress.[w]An obsession with the threats.[w]A lack of affection... Mai-san fit the conditions perfectly.[p]",
   "status": "done",
   "notes": ""
  },
@@ -31653,7 +31653,7 @@
   "label": 29451,
   "msg": "176c20",
   "jp": "「確かに……状況から見れば……舞さん以外[n]には考えにくいです。[pause:00000000]ですが、ぼく達は[n]舞さんが殺した瞬間を見たわけではありません」[p]",
-  "en": "\"It's true that... from the circumstances... it's hard to think of anyone but Mai-san. [pause:00000000]But we didn't see the moment Mai-san killed it.\"[p]",
+  "en": "\"It's true that... given the circumstances... it's hard to imagine anyone but Mai-san doing it. [pause:00000000]But we didn't actually see Mai-san kill it.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -33457,7 +33457,7 @@
   "label": 20171,
   "msg": "17d8b0",
   "jp": "これまで遺体の目をくり抜くという、決まった[n]サインをしていた犯人が若菜さんに限っては[n]それをせずに逃走している。[p]",
-  "en": "Until then, the culprit had always left the same signature: gouging out the victim's eyes. Only in Wakana-san's case did they flee without doing it.[p]",
+  "en": "Until then, the culprit had always left the same signature, gouging out one of each victim's eyes. Only in Wakana-san's case did they flee without doing it.[p]",
   "status": "done",
   "notes": ""
  },

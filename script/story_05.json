@@ -5044,7 +5044,7 @@
   "label": 41901,
   "msg": "291524",
   "jp": "「男はびっくりしてお金を渡して[n]立ち去ろうとすると、蕎麦屋がお金を……[w]いちまぁぁぁい。[wait:60]にまぁぁぁい。[wait:60]さんまぁぁぁい……。[w]男はすかさず、今、[rb:なんどき]何時[/rb]だい？」[p]",
-  "en": "\"The man was shocked, and he handed over his money and tried to leave, but the soba seller began to count the money...[w]Ooone... [wait:60]Twooo... [wait:60]Threeee...[w]And quick as a flash the man said, 'What time is it now?'\"[p]",
+  "en": "\"The man was so startled he handed over his money and made to leave. Then the soba seller began counting it out...[w]One plaaate... [wait:60]Two plaaates... [wait:60]Three plaaates...[w]Quick as a flash, the man asked, 'What time is it now?'\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -5561,7 +5561,7 @@
   "label": 41901,
   "msg": "293010",
   "jp": "「命を狙われることになるからね……」[p]",
-  "en": "\"Your life will be in danger...\"[p]",
+  "en": "\"Someone will be out to kill you...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -5616,7 +5616,7 @@
   "label": 41901,
   "msg": "293330",
   "jp": "「そうですよ。喋ります、喋りまくります。[n]だって、私だけじゃなくって、[n]全世界の皆がこの話を知ったら、[n]私だけが命を狙われたりはしないでしょ？」[p]",
-  "en": "\"She's right! I'll blab, I'll totally blab to everybody! I mean, if it's not just me, if everyone in the whole world knows about it, then I won't be the only one in danger, right?\"[p]",
+  "en": "\"She's right! I'll blab, I'll totally blab to everybody! I mean, if the whole world knows about it instead of just me, they won't come after me alone, right?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -7068,7 +7068,7 @@
   "label": 42301,
   "msg": "298a6c",
   "jp": "だがそこで、ゆうかさんは[n]神隠しを改めて目の当たりにしてしまったのだ。[p]",
-  "en": "And there, Yuuka-san had seen someone spirited away all over again, before her very eyes.[p]",
+  "en": "But there, before Yuuka-san's very eyes, the story had repeated itself. Someone had been spirited away.[p]",
   "status": "done",
   "notes": ""
  },
@@ -7420,7 +7420,7 @@
   "label": 42302,
   "msg": "299b14",
   "jp": "「今は遊びの恋愛なんて、してる場合じゃない……[n]って思ったからかな」[p]",
-  "en": "\"I guess I just thought... this isn't the time for playing around at love.\"[p]",
+  "en": "\"I guess I just figured... I don't have time for a fling right now.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -7431,7 +7431,7 @@
   "label": 42302,
   "msg": "299b78",
   "jp": "「遊びの恋愛……」[w]言葉の真意をはかり兼ね、[n]ぼくが小声でそう繰り返すと、[n]何故か慌てたようにゆうかさんが付け足した。[p]",
-  "en": "\"Playing around at love...\"[w]Unable to gauge what she really meant, I repeated the words under my breath, and for some reason Yuuka-san hurriedly added,[p]",
+  "en": "\"A fling...\"[w]Unable to gauge what she really meant, I repeated the words under my breath, and for some reason Yuuka-san hurriedly added,[p]",
   "status": "done",
   "notes": ""
  },
@@ -9235,7 +9235,7 @@
   "label": 42601,
   "msg": "29f60c",
   "jp": "「医務室です。[pause:00000000]……お客様、どうされましたか？」[p]",
-  "en": "\"This is the infirmary. [pause:00000000]...What seems to be the matter, sir?\"[p]",
+  "en": "\"This is the infirmary. [pause:00000000]...Can you tell me what's wrong?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -9510,7 +9510,7 @@
   "label": 42801,
   "msg": "2a0a50",
   "jp": "扉の小窓に目をやったが、[n]血膿で汚れたはずの磨りガラスは染み一つない。[w]やはり、ぼくの夢か幻だったようだ。[p]",
-  "en": "I looked at the little window in the door. The frosted glass should have been smeared with bloody pus, but there wasn't a spot on it.[w]So it had been a dream after all, or a phantom.[p]",
+  "en": "I looked at the little window in the door. The frosted glass should have been smeared with bloody pus, but there wasn't a spot on it.[w]So it seemed I'd dreamed the whole thing after all, or hallucinated it.[p]",
   "status": "done",
   "notes": ""
  },
@@ -9994,7 +9994,7 @@
   "label": 43201,
   "msg": "2a2d4c",
   "jp": "[c:00cd:03ff]「はっ！㌻[pause:00000000][c:00ce]そのとおりで…………は？[w]ほ、本当でありましたか！？[n]これは失礼を…………はい！」[p]",
-  "en": "[c:00cd:03ff]\"Yes, sir! [pause:00000000][c:00ce]That's exactly right, si-- ...Huh?[w]I-it was true!? My sincere apologies, sir... Yes, sir!\"[p]",
+  "en": "[c:00cd:03ff]\"Yes! [pause:00000000][c:00ce]That's exactly right-- ...Huh?[w]I-it was true!? My sincere apologies... Yes!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -10005,7 +10005,7 @@
   "label": 43201,
   "msg": "2a2dec",
   "jp": "[c:00cd:03ff]「はっ！㌻[pause:00000000][c:00ce]そのように致します！㌻[pause:00000000][c:00cd:03ff]はっ！㌻[n][c:00ce]では失礼致します！！」[p]",
-  "en": "[c:00cd:03ff]\"Yes, sir! [pause:00000000][c:00ce]I'll do just that, sir! [pause:00000000][c:00cd:03ff]Yes, sir![c:00ce] Goodbye, sir!!\"[p]",
+  "en": "[c:00cd:03ff]\"Understood! [pause:00000000][c:00ce]I'll do just that! [pause:00000000][c:00cd:03ff]Yes![c:00ce] Thank you for your time!!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -10951,7 +10951,7 @@
   "label": 43301,
   "msg": "2a5ed0",
   "jp": "「人と部屋で飲んでいたはずが、[n]何故かバスタブに入れられている。[w]体は氷漬けにされていて……それに酷く腹が痛む。[w]㊤㊥㊦血が出ているようだ」[p]",
-  "en": "\"I was supposed to be drinking with someone in my room, but for some reason I've been put in the bathtub.[w]My body's been packed in ice... and my stomach hurts terribly.[w]--I seem to be bleeding.\"[p]",
+  "en": "\"I remember drinking with someone in my room, but somehow I've ended up in the bathtub.[w]I'm packed in ice... and my stomach hurts terribly.[w]--I seem to be bleeding.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -11127,7 +11127,7 @@
   "label": 43301,
   "msg": "2a67a8",
   "jp": "「その電話では『人と飲んでいた』と[n]言ったんですよね？誰と飲んでいたんでしょう？」[w]ぼくも疑問をぶつけてみた。[p]",
-  "en": "\"On the phone he said he'd been 'drinking with someone,' didn't he? Who would that have been?\"[w]I threw in a question of my own.[p]",
+  "en": "\"The caller said they'd been 'drinking with someone,' right? Who would that have been?\"[w]I threw in a question of my own.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11281,7 +11281,7 @@
   "label": 43301,
   "msg": "2a6ed0",
   "jp": "「だったら警察官なんて辞めて、[n]町役場の観光課にでも再就職なさい。[w]こんな猟奇的な事件を野放しにしておくなんて、[n]日本の治安を守る警察庁の威信に関わる問題よ」[p]",
-  "en": "\"Then quit the police and find yourself a new post in the tourism section at the town hall.[w]Leaving a grotesque case like this to run its course is a matter that touches the prestige of the National Police Agency, which protects public order in Japan.\"[p]",
+  "en": "\"Then quit the police and get yourself a job in the tourism section at the town hall.[w]The National Police Agency is responsible for keeping this country safe. Letting a series of grotesque crimes like this go unchecked is a disgrace to its name!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -15109,7 +15109,7 @@
   "label": 44502,
   "msg": "2b593c",
   "jp": "だが、現在、賀茂泉警部補はぼくと同じ階級で[n]編纂室などという部署にいる以上、[n]まっとうな手段でまっとうな出世は望めないだろう。[p]",
-  "en": "But as things stood, Lieutenant Kamoizumi held the same rank as I did, and belonged to a department like the Compilation Office. No decent promotion could be hoped for from her by any decent means.[p]",
+  "en": "But Lieutenant Kamoizumi was the same rank as I was, and stuck in a department like the Compilation Office. Her own chances of getting anywhere by respectable means were slim.[p]",
   "status": "done",
   "notes": ""
  },
@@ -16341,7 +16341,7 @@
   "label": 44701,
   "msg": "2b9e84",
   "jp": "「はいっ！　[n]これまでの事件に関する資料をご用意しました！」[w]「仕事が早いわね。見直したわ」[p]",
-  "en": "\"Yes, ma'am! I've prepared the material on the case up to now, ma'am!\"[w]\"You work quickly. I think better of you.\"[p]",
+  "en": "\"Yes, ma'am! I've brought the material on the previous cases, ma'am!\"[w]\"You work quickly. You've gone up in my estimation.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -17452,7 +17452,7 @@
   "label": 44901,
   "msg": "2bdd5c",
   "jp": "そこには、[n]今までに起きた４件の事件のことが記されている。[n]最初の事件は今より４ヶ月ほど前。[p]",
-  "en": "It described the four incidents that had occurred so far. The first had been about four months ago.[p]",
+  "en": "It described the four previous incidents. The first had been about four months ago.[p]",
   "status": "done",
   "notes": ""
  },
@@ -17562,7 +17562,7 @@
   "label": 45002,
   "msg": "2be530",
   "jp": "どのケースも発見時の状況は似ている。[n]夜中、あるいは明け方、医務室に[n]男の声で内線電話がかかってきているのだ。[p]",
-  "en": "The circumstances of discovery were similar in every case. In the middle of the night, or toward dawn, a man called the infirmary on the house phone.[p]",
+  "en": "The circumstances of discovery were similar in every case. In the middle of the night or toward dawn, the infirmary received a call on the house phone. The voice on the other end was a man's.[p]",
   "status": "done",
   "notes": ""
  },
@@ -17969,7 +17969,7 @@
   "label": 45101,
   "msg": "2c01c0",
   "jp": "高度な医学的知識と技術が求められる作業だ。[n]それはすなわち、犯人が高レベルの知識や[n]学歴を持ち、またそれだけの知識を納めるある種の[n]「真っ当さ」を有していることを示している。[p]",
-  "en": "It was a task that called for advanced medical knowledge and skill. In other words, it indicated that the culprit had a high level of knowledge and education, and also possessed a certain kind of \"decency,\" enough to have acquired that much learning.[p]",
+  "en": "The task required advanced medical knowledge and skill. That meant the culprit was highly educated and possessed a certain degree of \"normality\" to have mastered so much in the first place.[p]",
   "status": "done",
   "notes": ""
  },
@@ -22567,7 +22567,7 @@
   "label": 46401,
   "msg": "2cfca0",
   "jp": "「なんとかは風邪を引かないって言うけれど、[n]あれは、やっぱり迷信なのね」[p]",
-  "en": "\"They say that a certain kind of person never catches cold. So it was only a superstition after all.\"[p]",
+  "en": "\"They say fools never catch colds. Apparently that's just a superstition after all.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -23546,7 +23546,7 @@
   "label": 46603,
   "msg": "2d2d54",
   "jp": "「誰かおられるのでありますか？」[w][c:089c:8080800014000000][wait:20][c:089c:8080800000000000][c:0899:02000000]歩み寄った小暮さんが、[n]恐る恐るその小窓から覗き込む。[p]",
-  "en": "\"Is there somebody in there, sir?\"[w][c:089c:8080800014000000][wait:20][c:089c:8080800000000000][c:0899:02000000]Kogure-san went up to the little window and timidly peered inside.[p]",
+  "en": "\"Excuse me! Is anyone in there?\"[w][c:089c:8080800014000000][wait:20][c:089c:8080800000000000][c:0899:02000000]Kogure-san went up to the little window and timidly peered inside.[p]",
   "status": "done",
   "notes": ""
  },
@@ -23733,7 +23733,7 @@
   "label": 47432,
   "msg": "2d3d18",
   "jp": "そうだ。[pause:00000000]冷静に考えてみれば傷口の縫合など、[n]知識のない素人に出来る芸当ではない。[w]それこそ、人間が死なぬように臓器を摘出するなど、[n]医学に精通していなければ到底不可能なことだ。[p]",
-  "en": "That was it. [pause:00000000]Thinking about it calmly, stitching up a wound was no trick for an amateur without any training.[w]And removing an organ without killing the patient would be downright impossible for anyone not thoroughly versed in medicine.[p]",
+  "en": "That was it. [pause:00000000]When I stopped to think about it, no untrained amateur could have stitched up a wound like that.[w]And removing an organ without killing the patient would be downright impossible for anyone not thoroughly versed in medicine.[p]",
   "status": "done",
   "notes": ""
  },
@@ -24008,7 +24008,7 @@
   "label": 47433,
   "msg": "2d5154",
   "jp": "そうだ。[pause:00000000]冷静に考えてみれば傷口の縫合など、[n]知識のない素人に出来る芸当ではない。[w]それこそ、人間が死なぬように臓器を摘出するなど、[n]医学に精通していなければ到底不可能なことだ。[p]",
-  "en": "That was it. [pause:00000000]Thinking about it calmly, stitching up a wound was no trick for an amateur without any training.[w]And removing an organ without killing the patient would be downright impossible for anyone not thoroughly versed in medicine.[p]",
+  "en": "That was it. [pause:00000000]When I stopped to think about it, no untrained amateur could have stitched up a wound like that.[w]And removing an organ without killing the patient would be downright impossible for anyone not thoroughly versed in medicine.[p]",
   "status": "done",
   "notes": ""
  },
@@ -24382,7 +24382,7 @@
   "label": 47425,
   "msg": "2d67bc",
   "jp": "一度摘出した臓器には目もくれず、[n]次々と別の箇所の臓器を奪い去っていく。[p]",
-  "en": "Never sparing a glance for an organ already removed, they went on to snatch away a different one each time.[p]",
+  "en": "Once they'd taken a particular organ, they showed no interest in taking another like it. Each time, they went after a different one.[p]",
   "status": "done",
   "notes": ""
  },
@@ -24800,7 +24800,7 @@
   "label": 46901,
   "msg": "2d7e48",
   "jp": "「じゃあ、このシャンパンもでありますか？」[w]「ええ、そうみたいね」[p]",
-  "en": "\"Then this champagne is his as well, ma'am?\"[w]\"Yes, so it appears.\"[p]",
+  "en": "\"Then did he order the champagne as well, ma'am?\"[w]\"Yes, so it appears.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -25438,7 +25438,7 @@
   "label": 47001,
   "msg": "2da8b0",
   "jp": "「はい。[pause:00000000]今回も私は室内までは入っておりません」[p]",
-  "en": "\"No, ma'am. [pause:00000000]This time too, I did not go inside the room.\"[p]",
+  "en": "\"No, ma'am. [pause:00000000]I did not go all the way into the room this time, either.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -25823,7 +25823,7 @@
   "label": 47001,
   "msg": "2dbb78",
   "jp": "「こんなネタで私達が教えると思うの？　[n]警察も安く見られたもんね」[w]賀茂泉警部補が吐き捨てるように言った。[p]",
-  "en": "\"Did you think we'd tell you anything in return for this? You must hold the police very cheap indeed.\"[w]Lieutenant Kamoizumi all but spat the words.[p]",
+  "en": "\"Do you really think we'd give you information for such flimsy stuff? How cheaply do you think you can buy the police?\"[w]Lieutenant Kamoizumi all but spat the words.[p]",
   "status": "done",
   "notes": ""
  },
@@ -26131,7 +26131,7 @@
   "label": 47001,
   "msg": "2dcd88",
   "jp": "「そのことを証明出来る人は？」[w][c:089c:8080800014000000][wait:20][c:089c:8080800000000000][c:089a][c:08a1:0000c8320100][c:089c:8080808014000100][wait:20]「……いませんが？」[p]",
-  "en": "\"Is there anyone who can confirm that?\"[w][c:089c:8080800014000000][wait:20][c:089c:8080800000000000][c:089a][c:08a1:0000c8320100][c:089c:8080808014000100][wait:20]\"...No. Is that a problem?\"[p]",
+  "en": "\"Is there anyone who can confirm that?\"[w][c:089c:8080800014000000][wait:20][c:089c:8080800000000000][c:089a][c:08a1:0000c8320100][c:089c:8080808014000100][wait:20]\"...No, I'm afraid not. Why do you ask?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -27836,7 +27836,7 @@
   "label": 47501,
   "msg": "2e2ffc",
   "jp": "あの青山さんが院長㊤㊥㊦と言えば聞こえがいいが、[n]そこは小さな島のこと、他に医者がいるわけではない。[w]入院患者用のベッドはあるものの、[n]自宅を兼ねた小さな個人病院だ。[p]",
-  "en": "Aoyama-san was its director -- which sounds impressive enough, but this was a tiny island, and there were no other doctors.[w]It did have beds for inpatients, but it was a small private practice that doubled as his home.[p]",
+  "en": "Aoyama-san was its director -- which sounded impressive enough, but on a tiny island like this, he was the clinic's only doctor.[w]It did have beds for inpatients, but it was a small private practice that doubled as his home.[p]",
   "status": "done",
   "notes": ""
  },
@@ -28683,7 +28683,7 @@
   "label": 47501,
   "msg": "2e5bec",
   "jp": "「その若者だって悪意があったわけじゃない。[w]ただ最愛の肉親を助けたい。[n]真摯にそう思ってただけなんだ。[w]なのに、あんなことになってしまって……」[p]",
-  "en": "\"That young man meant no harm, either.[w]He only wanted to save the family he loved more than anything. That was all he had in his heart.[w]And then, for it to end like that...\"[p]",
+  "en": "\"That young man meant no harm, either.[w]He just wanted to save someone in his family, someone dearer to him than anyone in the world. That was all he wanted.[w]And then, for it to end like that...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -29332,7 +29332,7 @@
   "label": 47801,
   "msg": "2e8208",
   "jp": "「怖くないと言えば嘘になる。[w]でも……だからって現実から目を逸らして、[n]あるはずの真実を見逃すほうが、[n]ぼくには恐ろしいことだよ」[p]",
-  "en": "\"I'd be lying if I said it didn't.[w]But... what frightens me more is looking away from reality, and missing a truth that should have been there.\"[p]",
+  "en": "\"I'd be lying if I said it didn't.[w]But... what frightens me more is turning away from reality and missing the truth I know is there.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -32291,7 +32291,7 @@
   "label": 49129,
   "msg": "2f28ec",
   "jp": "あの出で立ちは、まさに墓から蘇った死者。[n]……という表現が相応しいだろうか？[p]",
-  "en": "The way he looked, he was a dead man risen from the grave. ...Would that be the fitting way to put it?[p]",
+  "en": "A corpse risen from the grave... Was that the right way to describe what I'd seen?[p]",
   "status": "done",
   "notes": ""
  },
@@ -33215,7 +33215,7 @@
   "label": 48902,
   "msg": "2f6000",
   "jp": "もう一人の男も気になるが、[n]やはり顔を隠した不審人物を[n]野放しにするわけにはいかない。[p]",
-  "en": "The other man was on my mind, too, but I couldn't very well let a suspicious figure with a hidden face run loose.[p]",
+  "en": "The man on the stairs was on my mind, too, but I couldn't very well let the masked intruder get away.[p]",
   "status": "done",
   "notes": ""
  },
@@ -34920,7 +34920,7 @@
   "label": 49421,
   "msg": "2fc500",
   "jp": "そしてそれは、[n]ホテルで起きた事件と密接にリンクしている。[w]つまり、事件で奪われた臓器と全く同じものなのだ。[p]",
-  "en": "And it was closely linked to what had happened at the hotel.[w]That is, they were the very same organs that had been stolen in the case.[p]",
+  "en": "And the parallel went beyond the numbers.[w]Every one of the six organs taken at the hotel was on that list.[p]",
   "status": "done",
   "notes": ""
  },
@@ -35503,7 +35503,7 @@
   "label": 40156,
   "msg": "2fe768",
   "jp": "事件と直接の関わりがあるにせよ、ないにせよ、[n]彼が今どんな状況に置かれているのか、[n]確かめない手はないだろう。[p]",
-  "en": "Whether or not he was directly involved in the case, we could hardly fail to find out what sort of state he was in now.[p]",
+  "en": "Whether or not he was directly involved in the case, we owed it to him to find out what had become of him.[p]",
   "status": "done",
   "notes": ""
  },

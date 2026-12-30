@@ -252,7 +252,7 @@
   "box": "screen",
   "max": 31,
   "jp": "この枠が画面内に収まるように",
-  "en": "Move this frame so that it fits",
+  "en": "Keep the entire frame on screen.",
   "status": "done",
   "notes": "",
   "refs": [
@@ -2780,7 +2780,7 @@
   "box": "coordinates",
   "max": 3,
   "jp": "±",
-  "en": "0",
+  "en": "+/-",
   "status": "done",
   "notes": "",
   "refs": [
@@ -4224,7 +4224,7 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第零話㌻Ｄランク以上",
-  "en": "Episode 0: Rank D+",
+  "en": "Episode 0: D and up",
   "status": "done",
   "notes": "",
   "refs": [
@@ -4237,7 +4237,7 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第零話㌻Ｂランク以上",
-  "en": "Episode 0: Rank B+",
+  "en": "Episode 0: B and up",
   "status": "done",
   "notes": "",
   "refs": [
@@ -4250,7 +4250,7 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第零話㌻Ａランク以上",
-  "en": "Episode 0: Rank A+",
+  "en": "Episode 0: A and up",
   "status": "done",
   "notes": "",
   "refs": [
@@ -4289,7 +4289,7 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第一話㌻Ｄランク以上",
-  "en": "Episode 1: Rank D+",
+  "en": "Episode 1: D and up",
   "status": "done",
   "notes": "",
   "refs": [
@@ -4302,7 +4302,7 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第一話㌻Ｂランク以上",
-  "en": "Episode 1: Rank B+",
+  "en": "Episode 1: B and up",
   "status": "done",
   "notes": "",
   "refs": [
@@ -4315,7 +4315,7 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第一話㌻Ａランク以上",
-  "en": "Episode 1: Rank A+",
+  "en": "Episode 1: A and up",
   "status": "done",
   "notes": "",
   "refs": [
@@ -4354,7 +4354,7 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第二話㌻Ｄランク以上",
-  "en": "Episode 2: Rank D+",
+  "en": "Episode 2: D and up",
   "status": "done",
   "notes": "",
   "refs": [
@@ -4367,7 +4367,7 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第二話㌻Ｂランク以上",
-  "en": "Episode 2: Rank B+",
+  "en": "Episode 2: B and up",
   "status": "done",
   "notes": "",
   "refs": [
@@ -4380,7 +4380,7 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第二話㌻Ａランク以上",
-  "en": "Episode 2: Rank A+",
+  "en": "Episode 2: A and up",
   "status": "done",
   "notes": "",
   "refs": [
@@ -4419,7 +4419,7 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "最終話㌻Ｄランク以上",
-  "en": "Final Episode: Rank D+",
+  "en": "Final Episode: D and up",
   "status": "done",
   "notes": "",
   "refs": [
@@ -4432,7 +4432,7 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "最終話㌻Ｂランク以上",
-  "en": "Final Episode: Rank B+",
+  "en": "Final Episode: B and up",
   "status": "done",
   "notes": "",
   "refs": [
@@ -4445,7 +4445,7 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "最終話㌻Ａランク以上",
-  "en": "Final Episode: Rank A+",
+  "en": "Final Episode: A and up",
   "status": "done",
   "notes": "",
   "refs": [

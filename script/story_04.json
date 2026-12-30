@@ -600,7 +600,7 @@
   "label": 34301,
   "msg": "2024a4",
   "jp": "「あっ！㌻押忍、先輩！㌻[pause:00000000]お疲れさまであります！」[w]「ああ、小暮さん。[pause:00000000]もう戻られてたんですね」[p]",
-  "en": "\"Ah! Osu, Senpai![pause:00000000] Thank you for your hard work, sir!\"[w]\"Oh, Kogure-san.[pause:00000000] You're back already.\"[p]",
+  "en": "\"Ah! Osu, Senpai![pause:00000000] You must be tired after all your hard work, sir!\"[w]\"Oh, Kogure-san.[pause:00000000] You're back already.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -699,7 +699,7 @@
   "label": 34301,
   "msg": "20294c",
   "jp": "これではまるで被害者の供述を取って[n]いるみたいではないか。[p]",
-  "en": "She sounded for all the world as if she were taking a suspect's confession.[p]",
+  "en": "You'd think she was taking a statement from the victim.[p]",
   "status": "done",
   "notes": ""
  },
@@ -798,7 +798,7 @@
   "label": 34301,
   "msg": "202df8",
   "jp": "しかし……誰のものかは分からないが、[n]あからさまに怪しい血痕と毛髪のついた[n]ヘアブラシを持っていかれてしまったの[n]は悔やまれる。[p]",
-  "en": "All the same... Whoever it belonged to, it was a shame to have lost a hairbrush with such blatantly suspicious hair and bloodstains on it.[p]",
+  "en": "All the same... We didn't know whose blood or hair it was, but I hated losing that hairbrush with such obviously suspicious traces of both on it.[p]",
   "status": "done",
   "notes": ""
  },
@@ -1689,7 +1689,7 @@
   "label": 34601,
   "msg": "2074f8",
   "jp": "「てっきり舞台の上で酒でもあおってたのかと[n]思って、怒鳴りつけてやったんだ」[p]",
-  "en": "\"So I figured he'd been boozing it up right there on the stage, and I let him have it.\"[p]",
+  "en": "\"So I figured he'd been boozing it up right there on the stage, and I yelled at him.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -4879,7 +4879,7 @@
   "label": 35201,
   "msg": "213710",
   "jp": "「とにかく今回の公演はなんとしても初日の幕を[n]あげてみせる。[pause:00000000]五十嵐と瀬戸の死は痛手だが、[n]それを乗り越えて完璧な舞台を作り上げてこそ、[n]亡くなった二人の為にもなるだろう」[p]",
-  "en": "\"In any event, I will see the curtain rise on opening night, whatever it takes.[pause:00000000] The deaths of Igarashi and Seto are a heavy blow. But to overcome that and create a perfect stage is precisely what we can do for the two who are gone.\"[p]",
+  "en": "\"In any event, I will see the curtain rise on opening night, whatever it takes.[pause:00000000] The deaths of Igarashi and Seto are a heavy blow. The finest tribute we can pay them is to overcome that loss and give a flawless performance.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -4967,7 +4967,7 @@
   "label": 35201,
   "msg": "213b8c",
   "jp": "「この言葉を信じられる者と、最高の舞台を[n]作り上げる。[pause:00000000]その為の、劇団千年紀だ」[p]",
-  "en": "\"With those who can believe these words, I will create the finest stage there is.[pause:00000000] That is what the Sennenki Theater Company is for.\"[p]",
+  "en": "\"With those who believe me, I will put on the finest production this company has ever seen.[pause:00000000] That is what the Sennenki Theater Company is for.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -5341,7 +5341,7 @@
   "label": 35301,
   "msg": "215490",
   "jp": "「答えはひとつだ。[pause:00000000]誰もが納得し、[n]異を唱えることの出来ない舞台を[n]完成させ見せることだけが、我々に[n]出来る唯一のことなのだ」[p]",
-  "en": "\"There is only one answer.[pause:00000000] To complete a stage that satisfies everyone, one to which no one can object, and to show it to them. That is the one and only thing we can do.\"[p]",
+  "en": "\"There is only one answer.[pause:00000000] We must give them a performance that wins everyone over, one that no one can find fault with. That is the only thing we can do.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -5363,7 +5363,7 @@
   "label": 35301,
   "msg": "2155f8",
   "jp": "安藤さんの瞳は光を失っているはずだというのに、[n]サングラス越しに強い決意の眼差しを錯覚して[n]しまうほどだ。[p]",
-  "en": "Ando-san's eyes were supposed to have lost their light, and yet I could almost have sworn I saw a look of fierce determination behind his sunglasses.[p]",
+  "en": "Ando-san's eyes had lost their light, and yet I could almost have sworn I saw a look of fierce determination behind his sunglasses.[p]",
   "status": "done",
   "notes": ""
  },
@@ -6441,7 +6441,7 @@
   "label": 39611,
   "msg": "21a2d0",
   "jp": "嫌な言葉だが、確かにあの遺体の有様は、[n]見せしめのように思えなくもない。[p]",
-  "en": "It's an unpleasant phrase, but the state of those bodies could indeed be taken as a warning to others.[p]",
+  "en": "It's an unpleasant phrase, but given the state of the body, I could certainly see how it might have been meant as a warning to others.[p]",
   "status": "done",
   "notes": ""
  },
@@ -6474,7 +6474,7 @@
   "label": 39614,
   "msg": "21a554",
   "jp": "それは、犯人が㊤㊥㊥[n][c:0066][choice:5f0f0000]劇団になんらかの思い入れがあるのだ[c:00d9:0800][/choice][choice:600f0000]劇団とは無関係に事件を起こしたのだ[c:00d9:0800][/choice][c:0067]",
-  "en": "Namely, that the culprit...[n][c:0066][choice:5f0f0000]Has strong feelings about the company[c:00d9:0800][/choice][choice:600f0000]Has nothing to do with the company[c:00d9:0800][/choice][c:0067]",
+  "en": "Namely, that the culprit...[n][c:0066][choice:5f0f0000]Has strong feelings about the company[c:00d9:0800][/choice][choice:600f0000]Committed the crimes for reasons unrelated to the company[c:00d9:0800][/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -9719,7 +9719,7 @@
   "label": 39903,
   "msg": "228298",
   "jp": "これまでに起こったことは、宛先が変わって[n]いた辻さんからのメール。[p]",
-  "en": "Here is what had happened so far. A mail from Tsuji-san, sent from a different address.[p]",
+  "en": "What had happened so far? First, there were the mails from Tsuji-san, coming from a different address.[p]",
   "status": "done",
   "notes": ""
  },
@@ -9730,7 +9730,7 @@
   "label": 39903,
   "msg": "2282f8",
   "jp": "やたらとズボンの裾を気にする小暮さんと、[n]染みのついた裾……。[p]",
-  "en": "Kogure-san, fussing endlessly over his trouser cuffs, and the stains on them...[p]",
+  "en": "Kogure-san's peculiar interest in everyone's trouser cuffs, and the stains on them...[p]",
   "status": "done",
   "notes": ""
  },
@@ -11413,7 +11413,7 @@
   "label": 36301,
   "msg": "22e010",
   "jp": "「す、裾の染みでありますか？　[w]それなら自分が……」[p]",
-  "en": "\"Th-the stained cuffs, sir?[w]If it is those, then allow me to...\"[p]",
+  "en": "\"Th-the stained cuffs, sir?[w]In that case, allow me to get those stains out...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -12117,7 +12117,7 @@
   "label": 36312,
   "msg": "230610",
   "jp": "本当の原因はよそ見というより、女性を避けての[n]ことなのだが……[p]",
-  "en": "The real cause was less that he'd had his eyes off the road than that he'd been avoiding a woman, but...[p]",
+  "en": "There was more to it than simply taking his eyes off the road. There was the matter of that woman, but...[p]",
   "status": "done",
   "notes": ""
  },
@@ -13052,7 +13052,7 @@
   "label": 37401,
   "msg": "234a10",
   "jp": "スイッチを入れてすぐにセリは上がっていって[n]しまうのに、スイッチからセリまで距離がある……[n]これでは、とても一人でセリを上げることは出来ない。[n]よって、時間差トリックなども不可能なはずだ。[p]",
-  "en": "The lift starts to rise the moment the switch is thrown, and yet there is some distance between the switch and the lift... That made it quite impossible to raise the lift on one's own. By the same token, any trick with a time delay should be out of the question too.[p]",
+  "en": "The lift started rising the moment you threw the switch, and the switch was some distance from the lift... There was no way Seto-san could have thrown the switch and gotten himself into position in time. That ruled out any trick involving a time delay, too.[p]",
   "status": "done",
   "notes": ""
  },
@@ -13954,7 +13954,7 @@
   "label": 37102,
   "msg": "239518",
   "jp": "単純な事故死……[n]不可解な死に方からそう捕らえていたが、[n]振り返ってみてその可能性はないだろうか？[p]",
-  "en": "A simple accidental death... The strange way she died had led me to think otherwise, but looking back on it now, was there really no chance of it?[p]",
+  "en": "A simple accident... The strange circumstances of her death had led me to put it down to just that. Looking back, could I have been right?[p]",
   "status": "done",
   "notes": ""
  },
@@ -14174,7 +14174,7 @@
   "label": 37402,
   "msg": "23a560",
   "jp": "瀬戸さんはすぐに酔う体質であり、[n]１人で泥酔していたのかもしれない。[w]ただし、舞台のセリを１人で操作[n]することは出来ない。[p]",
-  "en": "Seto-san got drunk easily, so he might have been drinking himself senseless alone.[w]However, no one can operate the stage lift on their own.[p]",
+  "en": "Seto-san got drunk easily, so he might have been drinking himself senseless alone.[w]But he couldn't have raised the stage lift himself from where he was found.[p]",
   "status": "done",
   "notes": ""
  },
@@ -15153,7 +15153,7 @@
   "label": 37651,
   "msg": "23e7d0",
   "jp": "「それはそうでありますが……」[p]",
-  "en": "\"That may be true, sir, but...\"[p]",
+  "en": "\"That may be true, ma'am, but...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -16154,7 +16154,7 @@
   "label": 36611,
   "msg": "242c44",
   "jp": "初芝さんの怯え方はとても演技には見えないし、[n]佐伯さんも岩永さんも付き合いは長いが、[n]こんな無意味な復讐劇に肩入れするとも思えない。[p]",
-  "en": "Hatsushiba-san's terror didn't look like an act at all. And though Saeki-san and Iwanaga-san had both known him for years, I couldn't imagine either of them lending a hand in such a pointless drama of revenge.[p]",
+  "en": "Hatsushiba-san's terror didn't look like an act at all. And though Saeki-san and Iwanaga-san had both known her for years, I couldn't imagine either of them lending a hand in such a pointless drama of revenge.[p]",
   "status": "done",
   "notes": ""
  },
@@ -16605,7 +16605,7 @@
   "label": 36652,
   "msg": "244680",
   "jp": "初芝さんの怯え方はとても演技には見えないし、[n]佐伯さんも岩永さんも付き合いは長いが、こんな[n]無意味な復讐劇に肩入れするとも思えない。[p]",
-  "en": "Hatsushiba-san's terror didn't look like an act at all. And though Saeki-san and Iwanaga-san had both known him for years, I couldn't imagine either of them lending a hand in such a pointless drama of revenge.[p]",
+  "en": "Hatsushiba-san's terror didn't look like an act at all. And though Saeki-san and Iwanaga-san had both known her for years, I couldn't imagine either of them lending a hand in such a pointless drama of revenge.[p]",
   "status": "done",
   "notes": ""
  },
@@ -18673,7 +18673,7 @@
   "label": 36713,
   "msg": "24bae0",
   "jp": "「えっ……う、そ………[w]奈落が勝手に動くなんて……[w]これじゃ、あの子が話してたのと同じ………」[p]",
-  "en": "\"Huh...? N-No...[w]The naraku, moving all by itself...[w]This is just like what that girl said...\"[p]",
+  "en": "\"Huh...? N-No...[w]The stage lift went up all by itself...[w]This is just like what that girl said...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -19938,7 +19938,7 @@
   "label": 38004,
   "msg": "24fb38",
   "jp": "「[name:0]さん……[w]こんなこと頼むのはどうかしてると[n]思うんですけど、代表の想い………[w]遂げさせてあげて下さい」[p]",
-  "en": "\"[name:0]-san...[w]I know it's crazy of me to ask this, but the Chief's feelings...[w]Please, let him see them through.\"[p]",
+  "en": "\"[name:0]-san...[w]I know I must be crazy to ask, but this is what the Chief wants...[w]Please... let him see it through.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -20994,7 +20994,7 @@
   "label": 38001,
   "msg": "25320c",
   "jp": "「目が見えないあなたに、[n]数字錠が開けられるはずがない。[w]これこそ、あなたの目が見えるという[n]決定的な証拠です」[p]",
-  "en": "\"A man who can't see could never open a combination lock.[w]This is the decisive proof that you can.\"[p]",
+  "en": "\"A man who can't see could never open a combination lock.[w]This proves beyond a doubt that you can see.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -21555,7 +21555,7 @@
   "label": 38001,
   "msg": "254e40",
   "jp": "「君の想像どおりだ。[w]文字どおりやつは五十嵐を主演にする為に、[n]さやかを傷つけていたのだ…………[n]この私が知らぬところでな！」[p]",
-  "en": "\"It is just as you imagine.[w]He hurt Sayaka, in the most literal sense, to make Igarashi the lead... And he did it where I knew nothing of it!\"[p]",
+  "en": "\"It is just as you imagine.[w]He hurt Sayaka, in the most literal sense, to make Igarashi the lead... And all the while, I knew nothing of it!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -22072,7 +22072,7 @@
   "label": 38002,
   "msg": "256c74",
   "jp": "「……アーモンド臭がする。[w]内部にこびりついているのは、[n]恐らくシアン化カリウムね」[w]「シアン化……カリウム？」[p]",
-  "en": "\"...It smells of almonds.[w]The residue inside is most likely KCN.\"[w]\"K... CN?\"[p]",
+  "en": "\"...It smells of almonds.[w]The residue inside is most likely potassium cyanide.\"[w]\"Potassium... cyanide?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -22083,7 +22083,7 @@
   "label": 38002,
   "msg": "256d14",
   "jp": "「俗に言う青酸カリ[kw:135=青酸カリ]よ。[w]見たところ致死量を超えているようだし……[n]残念だけど」[p]",
-  "en": "\"Commonly known as potassium cyanide[kw:135=potassium cyanide].[w]From the look of it, he took more than a lethal dose... I am sorry.\"[p]",
+  "en": "\"Better known simply as cyanide[kw:135=cyanide].[w]From the look of it, he took more than a lethal dose... I am sorry.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -23740,7 +23740,7 @@
   "label": 36911,
   "msg": "25bfc8",
   "jp": "なんとかしなくては……。[n][c:0066][choice:110f0000]隣室から侵入出来ないか？[/choice][choice:120f0000]警備員室から鍵を持ってくる[/choice][choice:130f0100]ドアを蹴破る[/choice][c:0067]",
-  "en": "I had to do something...[n][c:0066][choice:110f0000]Get in from the next room?[/choice][choice:120f0000]Fetch the guard room key[/choice][choice:130f0100]Kick the door down[/choice][c:0067]",
+  "en": "I had to do something...[n][c:0066][choice:110f0000]Get in from the next room?[/choice][choice:120f0000]Get a spare key from the guard room[/choice][choice:130f0100]Kick the door down[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -25170,7 +25170,7 @@
   "label": 37121,
   "msg": "2621d4",
   "jp": "「う、そ………嘘、うそ、うそっ！　[w]代表がそんなこと、するはずない！」[w]「そうだな。[pause:00000000]私じゃない……」[p]",
-  "en": "\"N-No... No, no, no![w]You'd never do that, Chief!\"[w]\"You are right. [pause:00000000]It was not I...\"[p]",
+  "en": "\"L-Lies... Lies, lies, lies![w]You'd never do that, Chief!\"[w]\"You are right. [pause:00000000]It was not I...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -26270,7 +26270,7 @@
   "label": 37212,
   "msg": "266c50",
   "jp": "「彼女が入った時には、[n]鍵は開いていませんでした」[w]「被害者が中に入る時にお前はいたのか」[w]「はい」[p]",
-  "en": "\"It wasn't locked when she went in.\"[w]\"Were you there when the victim went in?\"[w]\"Yes, sir.\"[p]",
+  "en": "\"The door was locked when she went in.\"[w]\"Were you there when the victim went in?\"[w]\"Yes, sir.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -26809,7 +26809,7 @@
   "label": 37122,
   "msg": "268a28",
   "jp": "「無駄だ……ここまで来て、[n]お前を逃がすはずないだろう？　[w]なぁ、さやか………」[p]",
-  "en": "\"It is no use... After coming this far, did you suppose I would let you get away?[w]Is that not so, Sayaka...?\"[p]",
+  "en": "\"It is no use... You did not really think you would be allowed to escape after all this, did you?[w]Is that not so, Sayaka...?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -29735,7 +29735,7 @@
   "label": 40401,
   "msg": "273e48",
   "jp": "他のゼミ生が全滅したというのに、[n]兄さんとゆうかさんは無事だったのか……。[p]",
-  "en": "Every other student in the seminar had been wiped out, and yet Nii-san and Yuuka-san had come through unscathed...?[p]",
+  "en": "Every other student in the seminar had been wiped out, and yet my brother and Yuuka-san had come through unscathed...?[p]",
   "status": "done",
   "notes": ""
  },
@@ -32188,7 +32188,7 @@
   "label": 41001,
   "msg": "27cb68",
   "jp": "そんなゆうかさんに、ぼくは㊤㊥㊥[n][c:0066][choice:860c0000]「もちろん、探検に行くのは禁止だよ」[/choice][choice:870c0000]「どうして立ち入り禁止なんだろう？」[/choice][choice:880c0100]「ゆうかさんの水着姿の方がワクワクするなぁ」[/choice][c:0067]",
-  "en": "To that, I said...[n][c:0066][choice:860c0000]\"No going exploring, of course.\"[/choice][choice:870c0000]\"I wonder why it's off-limits.\"[/choice][choice:880c0100]\"You in a swimsuit excites me more.\"[/choice][c:0067]",
+  "en": "As for me...[n][c:0066][choice:860c0000]\"No going exploring, of course.\"[/choice][choice:870c0000]\"I wonder why it's off-limits.\"[/choice][choice:880c0100]\"I'd rather see you in a swimsuit.\"[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -32309,7 +32309,7 @@
   "label": 41102,
   "msg": "27d460",
   "jp": "「きっとアレよ、火事で別館が全焼した後、[n][rb:すす]煤[/rb]だらけの館内を[n]死んだはずの宿泊客がうろうろと……」[p]",
-  "en": "\"I bet it's one of those things. The annex burned to the ground in a fire, and ever since, guests who should be dead have been wandering the sooty halls...\"[p]",
+  "en": "\"I bet it's one of those things. A fire gutted the annex, and ever since, guests who should be dead have been wandering the sooty halls...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -32397,7 +32397,7 @@
   "label": 41103,
   "msg": "27d9ec",
   "jp": "「ぼくとしては、[n]ゆうかさんの水着の方がワクワクするなぁ」[w]……などということは、間違っても口には出来ない。[n]そりゃあ、興味がないといえば嘘になるけど……。[p]",
-  "en": "\"Personally, you in a swimsuit excites me more, Yuuka-san.\"[w]...is something I could never say aloud, not even by mistake. Of course, I'd be lying if I said I had no interest...[p]",
+  "en": "\"Personally, I'd rather see you in a swimsuit, Yuuka-san.\"[w]...Of course, I could never say that out loud, not even by mistake. I'd be lying if I said I wasn't interested, though...[p]",
   "status": "done",
   "notes": ""
  },
@@ -32496,7 +32496,7 @@
   "label": 41201,
   "msg": "27e040",
   "jp": "「ふむ。[pause:00000000]悪くない提案だが残念だったな、ゆうかくん。[w]どうやら明日あたりから天候が崩れるようだから、[n]俺達は今日のうちに島の下見を済ませておこう」[p]",
-  "en": "\"Hm.[pause:00000000] Not a bad proposal, but you're out of luck, Mamiya-kun.[w]It looks like the weather's going to turn around tomorrow, so you and I will finish our preliminary look at the island today.\"[p]",
+  "en": "\"Hm.[pause:00000000] Not a bad idea, but you're out of luck, Yuuka-kun.[w]It looks like the weather's going to take a turn for the worse tomorrow, so you and I had better scout out the island today.\"[p]",
   "status": "done",
   "notes": ""
  },

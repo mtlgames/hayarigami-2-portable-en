@@ -1,0 +1,69 @@
+# movie	first	last	japanese	english ("|" = new line or second phrase, *red*)	box of the Japanese "x0,y0,x1,y1"	kind and options (tools/movie_captions.py)
+OP01	1	151	この物語はフィクションです。実在する個人・企業・宗教・思想・団体とは一切関係ありません。	This story is a work of fiction.|It has no connection to any real person, company,|religion, ideology or organization.	32,97,448,164	disclaimer
+OP01	503	706	蔓延する噂　感染する恐怖	Spreading *Rumors*|Infectious *Fear*	78,114,418,147	sweep
+OP01	833	897	再降臨――	The *Second* Coming—	86,153,218,180	still
+OP01	1532	1532	悪夢	Nightmare	0,19,212,103	flash ref=1531 at=6,30,236,100 thr=115 grow=19
+OP01	1533	1533	悪夢	Nightmare	25,45,290,166	flash ref=1531 at=20,55,320,155
+OP01	1534	1536	悪夢	Nightmare	113,110,480,254	flash ref=1537 at=90,125,474,245
+OP01	1594	1594	斧	The Axe	0,18,280,254	flash ref=1599 at=6,70,280,200
+OP01	1595	1597	斧	The Axe	0,18,290,254	flash ref=1599 all at=6,70,280,200 smear=v:45 alpha=0.8
+OP01	1598	1598	斧	The Axe	0,18,290,254	flash ref=1599 all at=6,70,280,200 smear=v:60 alpha=0.25
+OP01	1718	1719	夢と同じ	Same as the Dream	139,18,480,161	flash ref=1717 at=60,45,474,130 grow=21
+OP01	1720	1721	夢と同じ	Same as the Dream	0,85,480,248	flash ref=1723 at=8,110,472,220
+OP01	1722	1722	夢と同じ	Same as the Dream	0,110,480,254	flash ref=1723 at=30,140,474,244
+OP01	1725	1727	夢と違う	Strayed from the Dream	190,120,480,254	flash ref=1724 at=130,150,474,240
+OP01	1728	1728	夢と違う	Strayed from the Dream	0,18,480,254	flash ref=1724 at=6,80,474,210
+OP01	1729	1729	夢と違う	Strayed from the Dream	0,18,480,254	flash ref=1730 all at=6,80,474,210 smear=h:28 alpha=0.45
+OP01	2047	2048	写真	Photo	230,18,480,160	flash black at=230,30,474,150
+OP01	2049	2051	写真	Photo	230,18,480,160	flash ref=2055 at=230,30,474,150 all
+OP01	2052	2054	写真	Photo	0,18,470,254	flash ref=2055 at=20,40,460,240 all
+OP01	2082	2083	真ん中	In the Middle	170,105,318,160	flash black at=165,110,320,155
+OP01	2084	2084	真ん中	In the Middle	60,78,430,200	flash ref=2090 at=60,85,424,195 all
+OP01	2085	2086	真ん中	In the Middle	0,50,480,220	flash ref=2090 at=6,60,474,210 all
+OP01	2087	2087	真ん中	In the Middle	0,18,480,254	flash ref=2090 all at=6,60,474,210 smear=v:30 alpha=0.7
+OP01	2088	2088	真ん中	In the Middle	0,18,480,254	flash ref=2090 all at=6,60,474,210 smear=v:45 alpha=0.35
+OP01	2089	2089	真ん中	In the Middle	0,18,480,254	flash ref=2090 all at=6,60,474,210 smear=v:60 alpha=0.15
+OP01	2132	2133	早死	Dies|Young	108,18,378,254	flash ref=2137 look=red at=120,40,350,280
+OP01	2134	2136	早死	Dies|Young	108,18,378,254	flash ref=2137 look=red at=120,10,350,250
+OP01	2353	2353	トンネル	Tunnel	0,18,480,210	flash ref=2358 all at=60,50,460,160 rot=13 smear=h:20 alpha=0.45
+OP01	2354	2356	トンネル	Tunnel	0,18,480,210	flash ref=2358 at=60,50,460,160 rot=13
+OP01	2357	2357	トンネル	Tunnel	0,18,480,210	flash ref=2358 at=60,50,460,160 rot=13 soft=2 alpha=0.8 thr=110
+OP01	2443	2444	ヒッチハイカー	Hitchhiker	50,110,480,254	flash ref=2442 at=60,130,474,240 rot=4 all
+OP01	2445	2446	ヒッチハイカー	Hitchhiker	0,50,480,235	flash ref=2449 at=10,75,474,205 rot=-10
+OP01	2447	2448	ヒッチハイカー	Hitchhiker	0,30,470,190	flash ref=2449 at=6,45,460,170 rot=-10
+OP01	2507	2508	消える女	The *Vanishing* Woman	0,17,440,88	flash at=14,22,440,80
+OP01	2509	2511	消える女	The *Vanishing*|Woman	0,18,430,254	flash ref=2514 at=10,40,440,235
+OP01	2512	2512	消える女	The *Vanishing*|Woman	0,18,480,254	flash ref=2514 all at=10,40,440,235 smear=h:25 alpha=0.8
+OP01	2513	2513	消える女	The *Vanishing*|Woman	0,18,480,254	flash ref=2514 all at=10,40,440,235 smear=h:45 alpha=0.3
+OP01	2812	2812	丑の刻参り	Curse of the Ox Hour	40,120,480,254	flash ref=2811 all at=40,150,474,240 soft=1.6
+OP01	2813	2814	丑の刻参り	Curse of the Ox Hour	0,115,480,254	flash ref=2811 all at=10,140,470,245 soft=1.6
+OP01	2815	2816	丑の刻参り	Curse of the Ox Hour	0,85,480,230	flash ref=2817 all at=6,105,474,210 soft=1.6
+OP01	2834	2834	ワラ人形	Straw Doll	95,30,480,180	flash ref=2833 at=95,50,474,165 soft=1.4 all
+OP01	2835	2836	ワラ人形	Straw Doll	0,18,480,190	flash ref=2833 at=10,30,470,175 all
+OP01	2837	2838	ワラ人形	Straw Doll	0,18,390,190	flash ref=2833 at=6,35,390,165 soft=1.4 all
+OP01	2839	2843	呪	Curse	200,18,480,254	flash ref=2845 look=red at=205,60,474,220
+OP01	2844	2844	呪	Curse	180,18,480,254	flash ref=2845 look=red at=205,60,474,220 alpha=0.35
+OP01	2859	2861	五寸釘	Five-Inch|Nail	0,18,480,254	flash ref=2865 at=20,35,460,240 soft=1.4
+OP01	2862	2862	五寸釘	Five-Inch Nail	0,18,330,170	flash ref=2865 at=10,60,330,140 rot=-10
+OP01	2863	2863	五寸釘	Five-Inch Nail	0,18,370,254	flash ref=2865 all at=10,50,330,150 smear=v:30 alpha=0.6
+OP01	2864	2864	五寸釘	Five-Inch Nail	0,18,370,254	flash ref=2865 all at=10,50,330,150 smear=v:45 alpha=0.2
+OP01	2965	3001	…えなくて苦しい。・・・・死んでもいい？／呪い殺すのって罪にならないの知ってた？	"...it hurts so much. Is it okay if I die?"|"Did you know it's not a crime to curse someone to death?"	-	sub
+OP01	3144	3166	ウワサの都市伝説　NO.24 【さとるくん】　…10円玉を入れて（100円やテレホンカードはダメ）、自分の携帯…	Rumored Urban Legends No. 24: Satoru-kun|"...insert a 10-yen coin, and call your own cell phone..."	-	sub
+OP01	3167	3188	「今、後にいるよ…」この時、さとるくんが答える質問は一つだけ。	"I'm right behind you now..."|Satoru-kun will answer only one question.	-	sub
+OP01	3189	3204	今、うしろにいるよ	"I'm right behind you now."	-	sub
+OP01	3210	3211	公衆電話	Pay Phone	30,54,280,122	flash ref=3209 at=38,58,268,116 soft=1.4 thr=110
+OP01	3212	3213	公衆電話	Pay Phone	30,54,280,130	flash ref=3215 at=36,62,262,120 soft=1.6 thr=110
+OP01	3214	3214	公衆電話	Pay Phone	30,64,290,136	flash ref=3215 at=44,72,274,130 soft=1.4 thr=110
+OP01	3225	3227	質問は一つ	Only One|Question	85,18,480,200	flash ref=3224 at=80,25,474,195 soft=1.4 all grow=19
+OP01	3228	3228	質問は一つ	Only One Question	0,95,480,215	flash ref=3233 at=6,110,474,200
+OP01	3229	3229	質問は一つ	Only One Question	0,110,480,230	flash ref=3233 at=6,120,474,215
+OP01	3230	3232	質問は一つ	Only One Question	0,128,480,245	flash ref=3233 at=6,135,460,230
+OP01	3268	3269	振り向いたら殺す	Turn Around and You *Die*	150,60,480,254	flash at=150,95,474,195 rot=-10 smear=h:60 alpha=0.35 thr=60 grow=21
+OP01	3270	3271	振り向いたら殺す	Turn Around and You *Die*	40,55,480,250	flash at=60,95,440,215 rot=-17 smear=h:35 alpha=0.5 thr=70 grow=21
+OP01	3272	3272	振り向いたら殺す	Turn Around and You *Die*	50,55,440,254	flash at=40,95,400,215 rot=-19 smear=h:14 alpha=0.9 thr=90 grow=17
+OP01	3273	3277	振り向いたら殺す	Turn Around and You *Die*	45,45,410,245	flash at=36,95,400,205 rot=-21 thr=60 grow=11
+OP01	3350	3353	今うしろにいる	I'm Right Behind You	20,190,480,254	flash ref=3349 at=24,200,474,250 grow=21
+OP01	3354	3354	今うしろにいる	I'm Right|Behind You	0,18,480,254	flash ref=3355 at=10,30,470,240 rot=8 grow=21
+OP01	3990	4076	…年の４月２日、足立区…で私を殺した犯人を捜しています。あなたは犯人？もしあなたが…でなければ、このメールを２４時間以内…	"I am looking for whoever killed me in Adachi on April 2.|Are you the killer? If not, within 24 hours, this mail..."	-	sub
+OP01	4147	4181	友達の友達	Friend of a Friend	-	card
+OP01	4183	4231	ともだちのともだち　トモダチノトモダチ	Friend of a Friend	-	card

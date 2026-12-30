@@ -237,7 +237,7 @@
   "label": 20256,
   "msg": "180bd4",
   "jp": "草壁さんを見送っていった小暮さんは[n]まだ帰ってこない。[w]その時だ。[p]",
-  "en": "Kogure-san, who had gone to see Kusakabe-san off, still wasn't back.[w]That was when it happened.[p]",
+  "en": "Kogure-san had apparently followed Kusakabe-san out to see him off and still wasn't back.[w]That was when it happened.[p]",
   "status": "done",
   "notes": ""
  },
@@ -963,7 +963,7 @@
   "label": 20411,
   "msg": "183b78",
   "jp": "そのあと、ファミレスで会った草壁さんは㊤㊥㊥[n][c:0066][choice:4f0e0000]乾いた髪だった[/choice][choice:500e0000]洗い髪だった[/choice][c:0067]",
-  "en": "After that, when we met Kusakabe-san at the family restaurant, his hair was--[n][c:0066][choice:4f0e0000]Dry[/choice][choice:500e0000]Freshly washed[/choice][c:0067]",
+  "en": "After that, when I met Kusakabe-san at the family restaurant, his hair was--[n][c:0066][choice:4f0e0000]Dry[/choice][choice:500e0000]Freshly washed[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -996,7 +996,7 @@
   "label": 20506,
   "msg": "183d88",
   "jp": "「それは、どうでしょうか。[n]草壁さんに会ったときには、既にそれなりに[n]時間が経過していましたからね」[p]",
-  "en": "\"I'm not so sure. A fair amount of time had already passed by the time we met Kusakabe-san.\"[p]",
+  "en": "\"I'm not so sure. A fair amount of time had already passed by the time I met Kusakabe-san.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -1117,7 +1117,7 @@
   "label": 20906,
   "msg": "184674",
   "jp": "ぼくは、いつの間にか聞き慣れてしまった[n]その声に反射的に飛び起きた。[p]",
-  "en": "It was a voice I had somehow grown used to hearing, and by pure reflex I leaped to my feet.[p]",
+  "en": "At the sound of that voice, which had grown so familiar to me, I jerked awake by reflex.[p]",
   "status": "done",
   "notes": ""
  },
@@ -2063,7 +2063,7 @@
   "label": 21006,
   "msg": "187664",
   "jp": "「彼女は仲がよかった従姉妹を目の前で[n]殺されているんです。そんな思いを[n]二回もさせるなんて、ぼくは反対です」[p]",
-  "en": "\"She had a cousin she was close to killed right in front of her. I'm against making her go through that twice.\"[p]",
+  "en": "\"She saw her cousin murdered right in front of her. The two of them were very close. I'm against making her go through that twice.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -2844,7 +2844,7 @@
   "label": 21007,
   "msg": "189b94",
   "jp": "「誰とお話してるの？」[p]",
-  "en": "\"Who are you talking to?\"[p]",
+  "en": "\"Who are they talking to?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -4483,7 +4483,7 @@
   "label": 20756,
   "msg": "18f1f4",
   "jp": "「また殺しちゃったね、[pause:00000000]あたしを」[w][c:00cf:0200]「……わ、若菜……！」[p]",
-  "en": "\"You killed me again, [pause:00000000]didn't you?\"[w][c:00cf:0200]\"...W-Wakana...!\"[p]",
+  "en": "\"You've done it again, haven't you? [pause:00000000]You've killed me.\"[w][c:00cf:0200]\"...W-Wakana...!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -4901,7 +4901,7 @@
   "label": 21106,
   "msg": "190818",
   "jp": "それは㊤㊥㊥[n][c:0066][choice:540e0000]舞さんはこのことを夢で予知していた[/choice][choice:530e0000]舞さんが小鳥の首にかけた手は左手だった[/choice][choice:550e0000]このマンションはペット禁止[/choice][c:0067]",
-  "en": "And that was--[n][c:0066][choice:540e0000]Mai-san had foreseen this in a dream[/choice][choice:530e0000]Mai-san held the bird with her left hand[/choice][choice:550e0000]This building doesn't allow pets[/choice][c:0067]",
+  "en": "And that was--[n][c:0066][choice:540e0000]Mai-san had foreseen this in a dream[/choice][choice:530e0000]Her hand on the bird's neck was her left[/choice][choice:550e0000]This building doesn't allow pets[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -5583,7 +5583,7 @@
   "label": 20956,
   "msg": "19342c",
   "jp": "「無理だよ。[w]だって、死んじゃうんだから……」[p]",
-  "en": "\"You can't.[w]'Cause it means dying...\"[p]",
+  "en": "\"You can't.[w]'Cause someone's gonna die...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -6045,7 +6045,7 @@
   "label": 20956,
   "msg": "194f5c",
   "jp": "「彼女はＪＯＦ事件の犯人である[n]曽我哲治を殺害してから、[n]いまだ目を覚ます気配がありません」[w]「そっか、難儀な話やなぁ……」[p]",
-  "en": "\"She has shown no sign of waking since she killed Tetsuji Soga, the culprit in the JOF case.\"[w]\"Has she, now. That's a rough business...\"[p]",
+  "en": "\"She killed Tetsuji Soga, the culprit in the JOF case, and she still shows no sign of waking up.\"[w]\"I see. That's a tough one...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -6452,7 +6452,7 @@
   "label": 21229,
   "msg": "197060",
   "jp": "昨夜、小鳥の首を絞めていた舞さんは、[n]異様としか言いようがなかった。[w]彼女の左手で息絶える亡骸は、[n]今も脳裏に焼き付いている。[p]",
-  "en": "Last night, as she wrung the little bird's neck, there had been no other word for Mai-san but uncanny.[w]The body breathing its last in her left hand was still burned into my mind.[p]",
+  "en": "Last night, there was something downright uncanny about Mai-san as she wrung the little bird's neck.[w]I could still see her left hand around its neck as it breathed its last.[p]",
   "status": "done",
   "notes": ""
  },
@@ -7035,7 +7035,7 @@
   "label": 21056,
   "msg": "199184",
   "jp": "実の娘に続いて、愛する姪までもが[n]正気を失ってしまったことが、[n]余程ショックだったのだろう。[p]",
-  "en": "First his own daughter, and now his beloved niece had lost her mind as well. The shock must have been too much for him.[p]",
+  "en": "He had already lost his own daughter. Now his beloved niece had lost her mind. The shock must have been too much for him.[p]",
   "status": "done",
   "notes": ""
  },
@@ -7299,7 +7299,7 @@
   "label": 21306,
   "msg": "19a10c",
   "jp": "それから、自分の娘を失った悲しみを表に出す[n]ことも出来ず、ぎこちない思いを抑えながら[n]父娘として接し続ける宮本さん。[p]",
-  "en": "And Miyamoto-san, who couldn't even show his grief at losing his own daughter, and who went on acting as father to this one while he choked back the awkwardness.[p]",
+  "en": "And Miyamoto-san, who couldn't even show his grief at losing his own daughter, yet had to put aside his own discomfort and go on treating her as his daughter.[p]",
   "status": "done",
   "notes": ""
  },
@@ -8354,7 +8354,7 @@
   "label": 23071,
   "msg": "19dbf0",
   "jp": "舞さんが編纂室にストーカーの相談を[n]持ちかけて以来、夢占いの仕事は[n]休みがちだったはずだ。[p]",
-  "en": "Ever since Mai-san came to the Compilation Office about her stalker, she should have been taking a good deal of time off from her dream divination work.[p]",
+  "en": "As I recalled, Mai-san had taken a good deal of time off from her dream divination work since coming to the Compilation Office about her stalker.[p]",
   "status": "done",
   "notes": ""
  },
@@ -9539,7 +9539,7 @@
   "label": 22111,
   "msg": "1a16f4",
   "jp": "舞さんを若菜さんとして育て、若菜さんを[n]舞さんとして育てることは、宮本さんというより、[n]曽我さんが積極的に進めたことなのかもしれない。[p]",
-  "en": "Raising Mai-san as Wakana-san, and Wakana-san as Mai-san, may have been something Soga-san pushed for, more than Miyamoto-san did.[p]",
+  "en": "It may have been Soga-san, more than Miyamoto-san, who pushed for passing Mai-san off as Wakana-san and raising Wakana-san as Mai-san.[p]",
   "status": "done",
   "notes": ""
  },
@@ -10800,7 +10800,7 @@
   "label": 22306,
   "msg": "1a5aa0",
   "jp": "「草壁さんは！？　[w]ここで待ち合わせてるんでしょ！？」[w]舞さんの姿を認めるなり、賀茂泉警部補が[n]まくし立てた。[p]",
-  "en": "\"Where is Kusakabe-san!?[w]You are meeting him here, aren't you!?\"[w]Lieutenant Kamoizumi fired at Mai-san the instant she caught sight of her.[p]",
+  "en": "\"Where is Kusakabe-san!?[w]You're meeting him here, aren't you!?\"[w]Lieutenant Kamoizumi fired off the questions the instant she caught sight of Mai-san.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11064,7 +11064,7 @@
   "label": 22306,
   "msg": "1a6740",
   "jp": "「どうして宮本舞まで手にかけたの？　[n]姪だったんでしょ！？」[w]賀茂泉警部補が、最後の疑問点を投げかけた。[p]",
-  "en": "\"Why did you lay hands even on Mai Miyamoto? She was your niece, wasn't she!?\"[w]Lieutenant Kamoizumi flung the last remaining question at him.[p]",
+  "en": "\"Why did you kill Mai Miyamoto, too? She was your niece, wasn't she!?\"[w]Lieutenant Kamoizumi flung the last remaining question at him.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11306,7 +11306,7 @@
   "label": 22306,
   "msg": "1a72f4",
   "jp": "彼女の口が、かすかに動いた。[n]声にならない声で。[p]",
-  "en": "Her lips moved faintly, in a voice that was no voice at all.[p]",
+  "en": "Her lips moved ever so slightly. No sound came out.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11636,7 +11636,7 @@
   "label": 22406,
   "msg": "1a84d0",
   "jp": "それに、自我を取り戻したはずの[n]若菜さんが残した最後の言葉㊤㊥㊥[w]「おじさん……」[p]",
-  "en": "Then there were the last words left by Wakana-san, who should have come back to herself by then.[w]\"Uncle...\"[p]",
+  "en": "Then there was something Wakana-san had said toward the end, when she should have been herself again--[w]\"Uncle...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -11713,7 +11713,7 @@
   "label": 22406,
   "msg": "1a8874",
   "jp": "「恐らく息絶えた曽我さんに向けての[n]言葉だったと思いますが、それなら[n]どうして『お父さん』じゃなかったのか[n]と気になったもので」[p]",
-  "en": "\"I think she was speaking to Soga-san, who had probably just breathed his last. But if so, I was wondering why it wasn't 'Dad.'\"[p]",
+  "en": "\"I imagine she was speaking to Soga-san in his dying moments. But if so, what bothers me is why she didn't call him 'Dad.'\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -18390,7 +18390,7 @@
   "label": 31412,
   "msg": "1c6f18",
   "jp": "制作の佐伯さんはこういう事態にも慣れているのか、[n]今にもかんかんに怒りだしそうな佐々木課長を[n]そそくさと別室に連れていく。[p]",
-  "en": "Perhaps production manager Saeki-san was used to situations like this. Chief Sasaki looked ready to blow his top at any moment, but he briskly led him off to another room.[p]",
+  "en": "Perhaps Saeki-san, the production manager, was used to situations like this. He briskly ushered Chief Sasaki, who looked ready to blow his top, into another room.[p]",
   "status": "done",
   "notes": ""
  },
@@ -18762,7 +18762,7 @@
   "label": 31501,
   "msg": "1c8790",
   "jp": "「理緒を殺したヤツは[n][c:0392:99018080e880]オレが見つけてぶっ殺してやる！！」[w]「落ち着けよ、瀬戸」[p]",
-  "en": "\"Whoever killed Rio, [c:0392:99018080e880]I'm gonna find the bastard and beat him to death!!\"[w]\"Calm down, Seto.\"[p]",
+  "en": "\"Whoever killed Rio, [c:0392:99018080e880]I'm gonna find 'em and beat 'em to death!!\"[w]\"Calm down, Seto.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -18905,7 +18905,7 @@
   "label": 31501,
   "msg": "1c8fa0",
   "jp": "[c:00cd:02ff]「なぁ！？」[w][c:00ce]「何を言い出すんだ！！」[p]",
-  "en": "[c:00cd:02ff]\"Wha--!?\"[w][c:00ce]\"What are you saying!!\"[p]",
+  "en": "[c:00cd:02ff]\"Well!?\"[w][c:00ce]\"What are you talking about!!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -19004,7 +19004,7 @@
   "label": 31501,
   "msg": "1c94d8",
   "jp": "「甘えるのもほどほどになさい」[w]賀茂泉警部補が、ピシャリと言い切った。[w]「な……なにするんだ！？」[p]",
-  "en": "\"There is a limit to how much you may indulge yourself,\"[w]Lieutenant Kamoizumi told him flatly.[w]\"Wh... What the hell are you doing!?\"[p]",
+  "en": "\"That is quite enough self-pity,\"[w]Lieutenant Kamoizumi told him flatly.[w]\"Wh... What the hell are you doing!?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -19994,7 +19994,7 @@
   "label": 31703,
   "msg": "1cca58",
   "jp": "「はい。[w]戯曲にとって一番悲しいことは、生の肉体で[n]上演されずに埋もれる事ですから」[p]",
-  "en": "\"Yes.[w]You see, the saddest thing for a play is to be buried away, without ever being performed by living bodies.\"[p]",
+  "en": "\"Yes.[w]The saddest thing for a play is to lie forgotten on a shelf when flesh-and-blood actors could be bringing it to life.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -20445,7 +20445,7 @@
   "label": 31901,
   "msg": "1ce480",
   "jp": "「そうすると、二枚の写真が合わさって、そこにいる[n]はずのない人が写り込んじゃったりするのよ」[w]「最初から、そうじゃないかと思ってたんだ」[p]",
-  "en": "\"And then the two photos get, like, mixed together, and somebody who couldn't possibly be there shows up in the picture!\"[w]\"I suspected as much from the very beginning.\"[p]",
+  "en": "\"And then the two photos get, like, mixed together, and somebody who couldn't possibly be there shows up in the picture!\"[w]\"Hah! Knew it all along.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -20456,7 +20456,7 @@
   "label": 31901,
   "msg": "1ce574",
   "jp": "「だから、この写真も……」[p]",
-  "en": "\"So this photo here must also be...\"[p]",
+  "en": "\"So this one's just another...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -20863,7 +20863,7 @@
   "label": 39201,
   "msg": "1cfde4",
   "jp": "間もなく初日を迎える公演で主演を務めるはずだった[n]彼女は、舞台の上で崩れ落ちるようにして[n]殺されていた。[p]",
-  "en": "She was to have played the lead in a production that was about to open. She had been found on the stage, murdered, lying as if she had crumpled to the floor.[p]",
+  "en": "She was to have played the lead in a production that was about to open. Whatever had killed her had left her crumpled on the stage.[p]",
   "status": "done",
   "notes": ""
  },
@@ -23525,7 +23525,7 @@
   "label": 32501,
   "msg": "1dab08",
   "jp": "「それはそうなんですが、それぞれのＩＤ番号は[n]私達事務所関係者も知らないんです」[p]",
-  "en": "\"It would, yes, but even those of us in the office don't know anyone's individual ID number.\"[p]",
+  "en": "\"It would, yes, but even those of us in the office don't know each member's PIN.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -24625,7 +24625,7 @@
   "label": 32703,
   "msg": "1deb0c",
   "jp": "「それに彼女はただ真っ直ぐに、[n]芝居を探求していた！[w]さやかが男と遊び呆けていたわけがない！[n]あの稀代の女優にどんな言いがかりだ！」[p]",
-  "en": "\"Moreover, she pursued her acting with absolute single-mindedness![w]Sayaka would never have been fooling around with men! How dare you slander an actress of her rarity!\"[p]",
+  "en": "\"She devoted herself heart and soul to her craft![w]Sayaka would never have been fooling around with men! How dare you slander an actress who comes along once in a generation!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -25384,7 +25384,7 @@
   "label": 32901,
   "msg": "1e1780",
   "jp": "「そうであります」[p]",
-  "en": "\"Yes, sir.\"[p]",
+  "en": "\"Yes, ma'am.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -26000,7 +26000,7 @@
   "label": 33001,
   "msg": "1e3bac",
   "jp": "「それはそうね。[pause:00000000]㊤㊥㊦まぁとにかく、[n]この写真は本物の心霊写真であっても[n]おかしくない、っていう控えめな可能性は[n]残されたまま」[p]",
-  "en": "\"Okay, fair enough.[pause:00000000] Well, anyway, that leaves us with the modest possibility that it wouldn't be weird if this photo was a real spirit photo.\"[p]",
+  "en": "\"Okay, fair enough.[pause:00000000] Anyway, there's still a chance, just a little one, that this really is a spirit photo.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -26286,7 +26286,7 @@
   "label": 33001,
   "msg": "1e4dd8",
   "jp": "「それなのに実際そこにあるはずのものが[n]写らなかったり、あるいはないはずのもの」[p]",
-  "en": "\"And yet we are told that things which are really there do not appear, or that things which are not there...\"[p]",
+  "en": "\"Yet we are asked to believe that film can fail to record something that is plainly there, or even record something that should not be there at all...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -26297,7 +26297,7 @@
   "label": 33001,
   "msg": "1e4e48",
   "jp": "「人の目には見えないようなものがフィルムに[n]焼き付けられてしまうだなんて、[n]カメラ自体が持っている構造や理屈と[n]相反してしまうのよ」[p]",
-  "en": "\"To have things invisible to the human eye burned onto the film contradicts the very structure and logic of the camera itself.\"[p]",
+  "en": "\"...something invisible to the human eye. That contradicts the very principles on which a camera works.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -26451,7 +26451,7 @@
   "label": 33001,
   "msg": "1e5820",
   "jp": "「つまり、３人で撮影して真ん中に立つと早死に[n]するという噂は、確かに無根拠な噂でしかない。[w]だがそう噂される影には、それなりの理由がある[n]ってことだ」[p]",
-  "en": "\"In short, the rumor that whoever stands in the middle of three will die young is, admittedly, just a rumor without any foundation.[w]But in the shadow of a rumor like that, there's a reason for it, of a sort.\"[p]",
+  "en": "\"In short, there's no evidence that standing in the middle of three people in a photo means you'll die young.[w]But there is a reason people started saying it in the first place.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -26638,7 +26638,7 @@
   "label": 33001,
   "msg": "1e63e8",
   "jp": "「㊤㊥㊦ただ、死の先は無だけだとも思わない。[w]いや、正確には思いたくないと言うべきかな」[p]",
-  "en": "\"Only, I don't think that there's nothing but nothingness beyond death.[w]No, to be accurate, I should say I don't want to think so.\"[p]",
+  "en": "\"Still, I don't think death is the end of everything.[w]Or rather, I don't want to think it is.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -27001,7 +27001,7 @@
   "label": 33001,
   "msg": "1e7990",
   "jp": "だいいち、日頃からパワハラ三昧の[n]賀茂泉警部補に言われたくはない。[p]",
-  "en": "In any case, I didn't want to hear that from Lieutenant Kamoizumi, of all people, who bullied her way through every working day.[p]",
+  "en": "Besides, the last person I wanted a lecture on harassment from was Lieutenant Kamoizumi. She practically made a career of workplace harassment herself.[p]",
   "status": "done",
   "notes": ""
  },
@@ -29608,7 +29608,7 @@
   "label": 39401,
   "msg": "1f2acc",
   "jp": "しかし、舞台稽古でもないというのに、[n]何故瀬戸さんはそんな危険な装置の上に[n]いたのだろう？[p]",
-  "en": "But it wasn't as if there had been a rehearsal on. So why had Seto-san been standing on such a dangerous piece of machinery?[p]",
+  "en": "But there hadn't even been a rehearsal. So why had Seto-san been on such a dangerous piece of machinery?[p]",
   "status": "done",
   "notes": ""
  },
@@ -29685,7 +29685,7 @@
   "label": 39408,
   "msg": "1f31e8",
   "jp": "捜査陣の混乱を狙ったか、[n]犯人の単なる悪趣味なのか。[w]ということは、これは人の手による[n]犯行ではないのか？[p]",
-  "en": "Perhaps it was meant to throw the investigation into confusion, or was just the culprit's bad taste.[w]So did that mean this wasn't the work of human hands?[p]",
+  "en": "Perhaps it was meant to confuse the investigators, or perhaps it was simply the culprit's idea of a sick joke.[w]Wouldn't that mean this was the work of human hands?[p]",
   "status": "done",
   "notes": ""
  },
@@ -30202,7 +30202,7 @@
   "label": 39410,
   "msg": "1f57f4",
   "jp": "つまり瀬戸さんが自殺を目論んで装置に乗っても、[n]第三者がスイッチを押さなくては自分が乗った装置を[n]動かすことは出来ないのだ。[p]",
-  "en": "In other words, even if Seto-san had gotten onto the lift meaning to kill himself, he couldn't have made it move unless a third person pressed the switch.[p]",
+  "en": "In other words, even if Seto-san had gotten onto the lift intending to kill himself, he couldn't have made it move unless someone else pressed the switch.[p]",
   "status": "done",
   "notes": ""
  },
@@ -31533,7 +31533,7 @@
   "label": 33902,
   "msg": "1fa89c",
   "jp": "「それにしても中にはひとりのはずなのに、[n]まるでその場にいるような語りであります」[p]",
-  "en": "\"All the same, sir, he must be alone in there, and yet he talks as if he were right there at the scene.\"[p]",
+  "en": "\"All the same, sir, he is supposed to be alone in there. Yet he talks as if he had the actors right there with him.\"[p]",
   "status": "done",
   "notes": ""
  },

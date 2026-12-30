@@ -86,10 +86,31 @@ All 58 scene-art images identified in the DS reference match 1-for-1 by resource
   - ~0:42–0:46: `流行り神2 警視庁怪異事件ファイル` (title logo — kept Japanese per D5/D13)
   - ~1:15–2:15: brief live-action horror montage (`【さとるくん】` board, chain mail)
   - ~2:18–2:24: `友達の友達` / `トモダチノトモダチ`
-- Can be patched in place (GOP-only H.264 payload replacement keeping pack/PES headers, per `platform-psp.md`) in phase 6/7 if desired; check whether audio has any spoken narration in phase 6.
+- About 20 more captions flash by for 1 to 7 frames between 0:51 and 1:59 (`悪夢`, `斧`, `夢と同じ`, `写真`, `早死`, `トンネル`, `消える女`,
+  `ワラ人形`, `振り向いたら殺す` ..). `gfx/captions.tsv` lists every one with its frames.
+- Phase 6 redrew them all: `tools/movies.py build` (about 2 minutes) decodes the movie, draws the captions with
+  `tools/movie_captions.py` and re-encodes only the groups of pictures that change (`tools/pmf.py`). Result:
+  `gfx/out/movies/OP01.pmf`, same size, not in git. `movies.py check` fails when the captions, code or fonts are newer.
+- Filmed writing (the rumour board, chain mails) stays as scenery and has a subtitle where it can be read (D18).
 
 ## Kept Japanese / already English (no redraw needed)
 
 - **Title logos (kept Japanese per D5 & DS D13 — no official English logo):** `PSP_GAME/ICON0.PNG`, `PSP_GAME/PIC1.PNG`, `NISPACK/playsave.png`, `NISPACK/systemsave.png`, `DATA.DAT[6]` (`s0_t4`, `s0_t5`), `DATA.DAT[16]` (`s0_t0`).
 - **Company logo (keep):** `DATA.DAT[815]` (`ci8500`, `日本一 SOFTWARE`).
 - **Already English / no text:** `DATA.DAT[6]` (`s0_t8` `© 2007-2008 NIPPON ICHI SOFTWARE INC.`, `s0_t10` `PORTABLE`), `DATA.DAT[433]` (`bg9561` `GAME OVER`), `DATA.DAT[437]` (`bg9999` `NO DATA BG`), `NISPACK/anm0000.dat` (`s3_t7` `Self-question`; `s3_t2` is illegible decorative noise), `NISPACK/OFCard.txp` (`F.O.A.F. File`), `DATA.DAT[31..41]` (`TRP1` flowchart icons), `DATA.DAT[832]` (separator line), `NISPACK/background.png`.
+
+## Phase 6: the texture codec and the redraws
+
+- `tools/gfx.py` decodes and re-encodes every format above in place; `gfx.py verify` compares it with the 1,288 surveyed
+  textures. In DXT blocks blue is in the low bits of the RGB565 colours, and the 2-bit indices come before them.
+- The survey had read 19 swizzled logic-board textures wrongly (height not a multiple of 8: rows are padded to 8). Looking
+  at them again found one more Japanese label: `dat_0022_id2110`, `202号室`.
+- `gfx/rows.tsv` lists every picture with Japanese (key, group, DS picture, Japanese, English), `gfx/keep.tsv` those that
+  stay, `gfx/out/<group>/` the redraws. `gfx.py survey` fails while one is missing, `gfx.py check` if one encodes badly.
+- `gfx.patched()` gives the build the changed containers. Textures with the same bytes in several logic packs change
+  together.
+- One generator per group draws the redraws again: `tools/gfx_{plates,menus,screens,terms,signs,writings,props}.py`
+  (`KEY ..` for single pictures), with the shared `tools/gfxkit.py`; rules for them in `docs/graphics-brief.md`.
+- To confirm in the game (phases 7 and 8): the class mark on the evaluation cards `dat_0808`-`0814` (nothing is drawn past x
+  246), the gauge digits of `nis_anm0000_s2_t5` (centred at x 12+24n), "seconds" beside a two-digit number in `dat_0432`,
+  the Sound Room columns (D15), and `story:3a02c8`, `3a29f0`, `3a2e18`, which hold only an effect code (blank page?).

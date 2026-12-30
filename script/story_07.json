@@ -512,7 +512,7 @@
   "label": 56701,
   "msg": "381e44",
   "jp": "どれもこれも同じようでいて、[n]決して見間違えることのない手帳。[w]御園管理官と出会ったきっかけの……。[p]",
-  "en": "They all look alike, and yet there was no mistaking that notebook.[w]It was the one that had led me to meet Superintendent Misono...[p]",
+  "en": "One police ID booklet looks much like another, but there was no mistaking that one.[w]It was the one that had led me to meet Superintendent Misono...[p]",
   "status": "done",
   "notes": ""
  },
@@ -1887,7 +1887,7 @@
   "label": 53201,
   "msg": "386d04",
   "jp": "恐らく、そのまま寝ずに昼の通常勤務を[n]こなすのだろう。[w]管理官ともなると、おちおち休むことさえ[n]許されないようだ。[p]",
-  "en": "She would probably carry on without sleep and put in her regular daytime shift.[w]It seems that a person of Superintendent rank is not even permitted to rest in peace.[p]",
+  "en": "She would probably carry on without sleep and put in her regular daytime shift.[w]It seemed that once you reached the rank of Superintendent, you could not even count on getting a little rest.[p]",
   "status": "done",
   "notes": ""
  },
@@ -3273,7 +3273,7 @@
   "label": 54001,
   "msg": "38c4b4",
   "jp": "「子供の頃の記憶は、[n]ほとんど施設と[var:0614]の往復をしてた事だけ。[w]だから、たまに思うんです……私には、居場所も[n][c:0389:78000000][c:0193:0000000078000300]存在する価値も何一つないんじゃないかって……」[p]",
-  "en": "\"All I remember of my childhood is going back and forth between the orphanage and the [var:0614].[w]So every now and then I think... maybe there's no place for me,[c:0389:78000000][c:0193:0000000078000300] and no value in my existing... None at all...\"[p]",
+  "en": "\"All I remember of my childhood is going back and forth between the orphanage and the [var:0614].[w]So sometimes I wonder... Maybe I don't belong anywhere,[c:0389:78000000][c:0193:0000000078000300] and maybe my life has no value at all...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -3669,7 +3669,7 @@
   "label": 54101,
   "msg": "38dab0",
   "jp": "「からかわないで下さい。[pause:00000000]自分のことを好きに[n]なってくれる女性なんて、いないでありますよ！」[p]",
-  "en": "\"Please do not tease me, ma'am. [pause:00000000]There is no woman alive who would take a liking to me!\"[p]",
+  "en": "\"Please do not tease me, ma'am. [pause:00000000]There is no woman who would ever take a liking to me!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -4329,7 +4329,7 @@
   "label": 56902,
   "msg": "39017c",
   "jp": "どちらかと言えば、[n]自分の超能力談義などはここらで切り上げ、[n][c:089c:8080800000000600]その話について聞いてみたい気もしたが、[n]始めた話を途中で投げ出すわけにもいかない。[p]",
-  "en": "If anything, I would have liked to cut short my lecture on psychic powers right there[c:089c:8080800000000600] and ask her about that instead, but I could hardly abandon a subject halfway when I was the one who had begun it.[p]",
+  "en": "I would much rather have ended my lecture on psychic powers there[c:089c:8080800000000600] and asked her about animals instead, but I could hardly leave my explanation unfinished.[p]",
   "status": "done",
   "notes": ""
  },
@@ -8399,7 +8399,7 @@
   "label": 56202,
   "msg": "39f310",
   "jp": "具体的に捜査に協力した人物の名も分かっている。[w][wait:30][c:038f]『[var:0414]』というサイコメトラーだ。[p]",
-  "en": "The name of the person who had actually assisted in an investigation was also known.[w][wait:30][c:038f]It was a psychometrist called '[var:0414].'[p]",
+  "en": "The records even named the person Superintendent Misono had enlisted to help with the investigation.[w][wait:30][c:038f]A psychometrist named '[var:0414].'[p]",
   "status": "done",
   "notes": ""
  },
@@ -8707,7 +8707,7 @@
   "label": 59206,
   "msg": "3a03f4",
   "jp": "御園管理官は、１０年もの長い歳月、[n]行方も知れずなにが起こったのか[n]理解されることもなく、[n]ただひとりで朽ちていったのだ。[p]",
-  "en": "For ten long years, Superintendent Misono had wasted away all alone, her whereabouts unknown, with no one understanding what had befallen her.[p]",
+  "en": "For ten long years, Superintendent Misono's body had lain there decaying, all alone, with no one knowing where she was or what had befallen her.[p]",
   "status": "done",
   "notes": ""
  },
@@ -8751,7 +8751,7 @@
   "label": 59206,
   "msg": "3a0674",
   "jp": "「さて、いつもの毎日に戻るでありますよ㊤㊥㊦！」[p]",
-  "en": "\"Now then, it is back to my everyday life, ma'am--!\"[p]",
+  "en": "\"Now then, it is back to my regular routine--!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -8938,7 +8938,7 @@
   "label": 59207,
   "msg": "3a12b4",
   "jp": "…………。[n]………………。[n]それがなんだと言うのだろう？[p]",
-  "en": "... And what of it?[p]",
+  "en": "... ...And what of it?[p]",
   "status": "done",
   "notes": ""
  },
@@ -10246,7 +10246,7 @@
   "label": 58001,
   "msg": "3a5d40",
   "jp": "そうだ。[w]御園雛子管理官を名乗った彼女は、[n]本物の管理官ではなかった。[p]",
-  "en": "That was right.[w]The woman who had called herself Superintendent Hinako Misono was not the real Superintendent.[p]",
+  "en": "That was right.[w]The woman I had taken for Superintendent Hinako Misono was not the real Superintendent.[p]",
   "status": "done",
   "notes": ""
  },
@@ -10619,7 +10619,7 @@
   "label": 58002,
   "msg": "3a6f3c",
   "jp": "断じて認めたくないし、認めるつもりもないが、[n]エレベーターから発見された遺体と[n]同一人物であったということは、つまり……。[p]",
-  "en": "I absolutely did not want to admit it, nor did I have any intention of admitting it, but if she was the same person as the body discovered in the elevator, then that meant...[p]",
+  "en": "I absolutely did not want to admit it, nor did I have any intention of admitting it, but if she was the same person whose body had been found on top of the elevator, then that meant...[p]",
   "status": "done",
   "notes": ""
  },
@@ -10630,7 +10630,7 @@
   "label": 58002,
   "msg": "3a6ff0",
   "jp": "これ以上の考察は……ああ、もう限界だ。[n]勘弁して欲しい。[p]",
-  "en": "To consider it any further would be... Ah, I had reached my limit. I begged to be excused.[p]",
+  "en": "To think about it any further would be... Ah, I cannot take any more of this! Please, spare me![p]",
   "status": "done",
   "notes": ""
  },
@@ -10750,7 +10750,7 @@
   "label": 58006,
   "msg": "3a75e8",
   "jp": "御園管理官が捜していた被害者の女性は、[n]エレベーターの真上にいた……[p]",
-  "en": "The murdered woman whom Superintendent Misono was searching for had been directly above the elevator...[p]",
+  "en": "The victim Superintendent Misono had been searching for had been right on top of the elevator...[p]",
   "status": "done",
   "notes": ""
  },
@@ -10937,7 +10937,7 @@
   "label": 58101,
   "msg": "3a8090",
   "jp": "そして、強烈な念動波が発生し、[n][c:038d:b5018000]御園管理官もろとも、周囲のものを[n][wait:15]吹き飛ばしてしまったのだろう。[w][c:089b:e8030000010078000500][c:089b:c8000000010078000600]そのとき、彼女までもが死んだかどうか㊤㊥[p]",
-  "en": "Then a violent telekinetic wave must have been generated, [c:038d:b5018000]and blown away everything around her, [wait:15]Superintendent Misono included.[w][c:089b:e8030000010078000500][c:089b:c8000000010078000600]Whether she, too, died at that moment--[p]",
+  "en": "Then a violent telekinetic wave must have erupted [c:038d:b5018000]and swept Superintendent Misono away [wait:15]along with everything else around Hara.[w][c:089b:e8030000010078000500][c:089b:c8000000010078000600]Whether Hara herself died at that moment as well--[p]",
   "status": "done",
   "notes": ""
  },
@@ -16667,7 +16667,7 @@
   "label": 61601,
   "msg": "3bebbc",
   "jp": "「今日もね、おむすび持ってきたし、[n]卵焼きだってあるんだよ」[n]二つずつ、お台所からこっそり持ってきたのだ。[p]",
-  "en": "\"I brought rice balls today, too, and even rolled omelet.\"[n]I'd sneaked them out of the kitchen, two of each.[p]",
+  "en": "\"I brought rice balls today, too, and even rolled omelet.\"[n]I'd sneaked two helpings of each out of the kitchen.[p]",
   "status": "done",
   "notes": ""
  },
@@ -18999,7 +18999,7 @@
   "label": 66001,
   "msg": "3c6e38",
   "jp": "おむすびを二つずつ、卵焼きを三つずつ、[n]あたしはきちんと分けた。[w]もちろん、おしぼりも二つだ。[p]",
-  "en": "Two rice balls each and three pieces of omelet each. I shared them out properly.[w]There were two hand towels as well, of course.[p]",
+  "en": "I'd packed two rice balls and three pieces of omelet for each of us.[w]And two hand towels, of course.[p]",
   "status": "done",
   "notes": ""
  },
@@ -23938,7 +23938,7 @@
   "label": 66701,
   "msg": "3d707c",
   "jp": "あたしのこと、嫌いになった？[w]そんなのは悲しすぎて、[n]声に出して聞くことも出来ない。[p]",
-  "en": "Or don't you like me anymore?[w]That was much too sad. I couldn't even ask it out loud.[p]",
+  "en": "Don't you like me anymore?[w]That was much too sad. I couldn't even ask it out loud.[p]",
   "status": "done",
   "notes": ""
  },
@@ -24037,7 +24037,7 @@
   "label": 66702,
   "msg": "3d7654",
   "jp": "「もしかして、あたしのこと…………」[p]",
-  "en": "\"Do you maybe not... like me...\"[p]",
+  "en": "\"Could it be... that you...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -24048,7 +24048,7 @@
   "label": 66702,
   "msg": "3d7690",
   "jp": "あたしのこと、嫌いになった？[w]そんなのは悲しすぎて、[n]声に出して聞くことも出来ない。[p]",
-  "en": "Or don't you like me anymore?[w]That was much too sad. I couldn't even ask it out loud.[p]",
+  "en": "Don't you like me anymore?[w]That was much too sad. I couldn't even ask it out loud.[p]",
   "status": "done",
   "notes": ""
  },
@@ -24565,7 +24565,7 @@
   "label": 66901,
   "msg": "3d953c",
   "jp": "暗くて見えないけど、[n]きっとこれ………血が出てるんだ。[w]そう思うと、ちーちゃんの声もすごく遠くに聞こえて、[n]あたしは不安に押しつぶされそうになる。[p]",
-  "en": "It's too dark to see, but I just know... I'm bleeding.[w]Once I thought that, even Chii-chan's voice sounded so very far away, and I was so scared I felt like I'd be squashed flat.[p]",
+  "en": "It's too dark to see, but I just know... I'm bleeding.[w]Once I thought that, even Chii-chan's voice sounded so far away. I was so scared I could hardly breathe.[p]",
   "status": "done",
   "notes": ""
  },
@@ -25665,7 +25665,7 @@
   "label": 67201,
   "msg": "3dccbc",
   "jp": "「ゆーび[wait:5][c:00cf:0a00]きーり[wait:10][c:00cf:0800]げん[wait:20][c:00cf:0800]まん、[n][wait:40]嘘[wait:20][c:00cf:0a00]つい[wait:20][c:00cf:0a00]たら[wait:30]針[wait:20]千[wait:20]本[wait:30][c:00cf:0a00]飲ー[wait:30][c:00cf:0a00]ます[c:00cf:0200]……」[p]",
-  "en": "\"Pin[wait:5][c:00cf:0a00]ky [wait:10][c:00cf:0800]swear [wait:20][c:00cf:0800]true, [wait:40]if [wait:20][c:00cf:0a00]I [wait:20][c:00cf:0a00]lie, [wait:30]a [wait:20]thousand [wait:20]needles [wait:30][c:00cf:0a00]I'll [wait:30][c:00cf:0a00]chew[c:00cf:0200]...\"[p]",
+  "en": "\"Pin[wait:5][c:00cf:0a00]ky [wait:10][c:00cf:0800]swear, [wait:20][c:00cf:0800]and [wait:40]if [wait:20][c:00cf:0a00]I [wait:20][c:00cf:0a00]lie, [wait:30]I'll [wait:20]swallow [wait:20]a [wait:30][c:00cf:0a00]thousand [wait:30][c:00cf:0a00]needles[c:00cf:0200]...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -27601,7 +27601,7 @@
   "label": 63101,
   "msg": "3e2c40",
   "jp": "「会えるよ。だってあたし達、もうお友達でしょう？」[p]",
-  "en": "\"I'll come and see you. I mean, we're already friends, aren't we?\"[p]",
+  "en": "\"We can see each other. I mean, we're already friends, aren't we?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -29801,7 +29801,7 @@
   "label": 67303,
   "msg": "3ea060",
   "jp": "知れば知るほど、プロファイラーという職業は私に[n]とっての天職のように思えた。[w]人間を扱っていても、[n]人間臭くはなかったからだろうか。[p]",
-  "en": "The more I learned of it, the more profiling seemed to be my true calling.[w]Perhaps that was because, for all that it dealt with human beings, it never smelled of them.[p]",
+  "en": "The more I learned of it, the more profiling seemed to be my true calling.[w]Perhaps because the work dealt with human beings, yet was so utterly impersonal.[p]",
   "status": "done",
   "notes": ""
  },
@@ -30538,7 +30538,7 @@
   "label": 63501,
   "msg": "3ecac8",
   "jp": "知れば知るほど、プロファイラーという職業は[n]私にとっての天職のように思えた。[w]人間を扱っていても、[n]人間臭くはなかったからだろうか。[p]",
-  "en": "The more I learned of it, the more profiling seemed to be my true calling.[w]Perhaps that was because, for all that it dealt with human beings, it never smelled of them.[p]",
+  "en": "The more I learned of it, the more profiling seemed to be my true calling.[w]Perhaps because the work dealt with human beings, yet was so utterly impersonal.[p]",
   "status": "done",
   "notes": ""
  },
@@ -32551,7 +32551,7 @@
   "label": 67501,
   "msg": "3f4f40",
   "jp": "[c:00cd:02ff]「動くんじゃないよ！㌻[w][c:00ce]それに触ったら許さない……[n]二度も大切なものを奪ったら、許さないからね！！」[p]",
-  "en": "[c:00cd:02ff]\"Don't you move![w][c:00ce]Touch that and I'll never forgive you... Take something precious from me twice, and I'll never forgive you!!\"[p]",
+  "en": "[c:00cd:02ff]\"Don't you move![w][c:00ce]Touch that and I'll never forgive you... If you take something precious from me again, I'll never forgive you!!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -32617,7 +32617,7 @@
   "label": 67601,
   "msg": "3f53d8",
   "jp": "懐かしき友達の名前を数年ぶりに口にすると、[n]意志とは無関係に思考が止まってしまう。[w]何故、この老婆が千鶴ちゃんの写真を持ってるの？㌻[p]",
-  "en": "As I spoke my dear old friend's name for the first time in years, my mind stopped working, quite against my will.[w]Why does this old woman have a photograph of Chizuru-chan?[p]",
+  "en": "As I called my dear old friend by her nickname for the first time in years, my mind went blank in spite of myself.[w]Why does this old woman have a photograph of Chizuru-chan?[p]",
   "status": "done",
   "notes": ""
  },
@@ -34443,7 +34443,7 @@
   "label": 67902,
   "msg": "3fbb8c",
   "jp": "「確かに千鶴の父親はもう死んでいる。[w]けど……その男が死ぬ瞬間、[n]あんたもその場にいたはずだよ」[p]",
-  "en": "\"Chizuru's father is dead, right enough.[w]But... the moment that man died, you ought to have been right there, too.\"[p]",
+  "en": "\"Chizuru's father is dead, right enough.[w]But... you must've been right there too, the very moment that man died.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -34883,7 +34883,7 @@
   "label": 68001,
   "msg": "3fd114",
   "jp": "「ああ、そうさ。[n]捨てられたんだよ、私達[var:aa13]はね！㌻[n][c:038d:48016400][c:02be:1e0001030f00]おかしいかい！？㌻[pause:00000000][c:038d:48016400][c:02be:1e0001030f00]笑うかい！？」[p]",
-  "en": "\"That's right. We got thrown out, the pair of us, [var:aa13]! [c:038d:48016400][c:02be:1e0001030f00]Is that funny!? [pause:00000000][c:038d:48016400][c:02be:1e0001030f00]Are you going to laugh!?\"[p]",
+  "en": "\"That's right. He threw us away, the pair of us, [var:aa13]! [c:038d:48016400][c:02be:1e0001030f00]Is that funny!? [pause:00000000][c:038d:48016400][c:02be:1e0001030f00]Are you going to laugh!?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -34960,7 +34960,7 @@
   "label": 68001,
   "msg": "3fd59c",
   "jp": "ただ母が違い、名字が異なるだけで、[n]こんなにも扱いが違うのか……。[p]",
-  "en": "Merely because she had a different mother, and a different last name, could they be treated so differently...?[p]",
+  "en": "Could the two of us have been treated so differently merely because we had different mothers and different last names...?[p]",
   "status": "done",
   "notes": ""
  },
@@ -35015,7 +35015,7 @@
   "label": 68001,
   "msg": "3fd7e0",
   "jp": "父はただ、賀茂泉という古い家の伝統と格式を、[n]自分なりのやり方で守ろうとしていたというのか……？[p]",
-  "en": "Had my father simply been trying, in his own way, to protect the tradition and the dignity of that old house called Kamoizumi...?[p]",
+  "en": "Had my father simply been trying, in his own way, to preserve the traditions and standing of the old Kamoizumi family...?[p]",
   "status": "done",
   "notes": ""
  },
@@ -35147,7 +35147,7 @@
   "label": 68001,
   "msg": "3fdd98",
   "jp": "「それなのに……！㌻[pause:00000000]あんたの父親は、[n]その知らせにさえ耳を貸しちゃくれなかった……！」[p]",
-  "en": "\"And still...! [pause:00000000]Your father wouldn't lend an ear, not even to the news of that...!\"[p]",
+  "en": "\"And even then...! [pause:00000000]Your father wouldn't even listen when I tried to tell him she'd died...!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -35686,7 +35686,7 @@
   "label": 64401,
   "msg": "3ff99c",
   "jp": "「㊤㊦千鶴はね、ただ土に埋めたんだ。[n]そして山で捜した綺麗な石を墓標にした、[n]たったそれだけさ」[p]",
-  "en": "\"--Chizuru, you see, I just buried in the dirt. Then I looked for a pretty stone up in the mountains and made that her grave marker. That was all she got.\"[p]",
+  "en": "\"--I just buried Chizuru in the dirt, you see. Then I found a pretty stone up in the mountains to mark her grave. That was all she got.\"[p]",
   "status": "done",
   "notes": ""
  },

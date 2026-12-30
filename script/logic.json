@@ -94,7 +94,7 @@
   "end": "000be4",
   "box": "logic_profile",
   "jp": "犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を持つ。",
-  "en": "Ranko Indou[n]Inspector, reigns over the Compilation Office. Spends her days on TV or the races: hardly the habits of a public servant.",
+  "en": "Ranko Indou[n]Inspector. Reigns over the Compilation Office.[n]Spends her days watching TV or betting on races. Hardly the life of a public servant.",
   "status": "done",
   "notes": ""
  },
@@ -166,7 +166,7 @@
   "end": "000e7c",
   "box": "logic_profile",
   "jp": "雨月霜苑（うづき・そうえん）[n]戦前から戦後にかけて活動していた女流画家。[n]この世に相当な怒りや恨みを抱いて、[n]２０２号室の絵を描いたようだ。",
-  "en": "Soen Uzuki[n]Woman painter, active before and after the war. Seems to have painted room 202's picture in deep rage at the world.",
+  "en": "Soen Uzuki[n]Woman painter, active before and after the war. Seems to have painted room 202's picture out of rage and resentment at the world.",
   "status": "done",
   "notes": ""
  },
@@ -303,7 +303,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "隣人は春日圭一をギャンブルに誘った",
-  "en": "The neighbor took Keiichi Kasuga gambling",
+  "en": "The neighbor invited Keiichi Kasuga to gamble",
   "status": "done",
   "notes": ""
  },
@@ -553,7 +553,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "雪乃が美術部であったことを疑っている",
-  "en": "She suspects Yukino was in the art club",
+  "en": "She doubts Yukino was in the art club",
   "status": "done",
   "notes": ""
  },
@@ -1183,7 +1183,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "女の絵から出る毒素に住人はやられた",
-  "en": "Toxins in the woman's picture felled tenants",
+  "en": "Toxins from the portrait struck tenants down",
   "status": "done",
   "notes": ""
  },
@@ -1382,7 +1382,7 @@
   "end": "004070",
   "box": "logic_profile",
   "jp": "犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を持つ。",
-  "en": "Ranko Indou[n]Inspector, reigns over the Compilation Office. Spends her days on TV or the races: hardly the habits of a public servant.",
+  "en": "Ranko Indou[n]Inspector. Reigns over the Compilation Office.[n]Spends her days watching TV or betting on races. Hardly the life of a public servant.",
   "status": "done",
   "notes": ""
  },
@@ -1454,7 +1454,7 @@
   "end": "004308",
   "box": "logic_profile",
   "jp": "雨月霜苑（うづき・そうえん）[n]戦前から戦後にかけて活動していた女流画家。[n]この世に相当な怒りや恨みを抱いて、[n]２０２号室の絵を描いたようだ。",
-  "en": "Soen Uzuki[n]Woman painter, active before and after the war. Seems to have painted room 202's picture in deep rage at the world.",
+  "en": "Soen Uzuki[n]Woman painter, active before and after the war. Seems to have painted room 202's picture out of rage and resentment at the world.",
   "status": "done",
   "notes": ""
  },
@@ -1591,7 +1591,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "隣人は春日圭一をギャンブルに誘った",
-  "en": "The neighbor took Keiichi Kasuga gambling",
+  "en": "The neighbor invited Keiichi Kasuga to gamble",
   "status": "done",
   "notes": ""
  },
@@ -1841,7 +1841,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "雪乃が美術部であったことを疑っている",
-  "en": "She suspects Yukino was in the art club",
+  "en": "She doubts Yukino was in the art club",
   "status": "done",
   "notes": ""
  },
@@ -2471,7 +2471,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "女の絵から出る毒素に住人はやられた",
-  "en": "Toxins in the woman's picture felled tenants",
+  "en": "Toxins from the portrait struck tenants down",
   "status": "done",
   "notes": ""
  },
@@ -2616,7 +2616,7 @@
   "end": "007544",
   "box": "logic_profile",
   "jp": "宮本篤（みやもと・あつし）[n]都議会議員。宮本舞の父親。[n]威圧的で、警察が娘の周囲をうろつくのを[n]嫌っている。国政に打って出る予定らしい。",
-  "en": "Atsushi Miyamoto[n]Tokyo assemblyman, Mai Miyamoto's father. Overbearing. Wants no police near her. Plans to enter national politics.",
+  "en": "Atsushi Miyamoto[n]Tokyo assemblyman, Mai Miyamoto's father. Overbearing. Wants no police near her. Reportedly plans to enter national politics.",
   "status": "done",
   "notes": ""
  },
@@ -2679,7 +2679,7 @@
   "end": "0077f4",
   "box": "logic_profile",
   "jp": "草壁太一（くさかべ・たいち）[n]宮本舞の幼馴染み。初恋の相手である舞に心を[n]寄せている。幼い頃に引っ越したきりになって[n]いたが、３ヶ月前に帰国した。元・左利き。",
-  "en": "Taichi Kusakabe[n]Mai Miyamoto's childhood friend; loves her still. Moved away as a child, returned to Japan three months ago. Once left-handed.",
+  "en": "Taichi Kusakabe[n]Mai Miyamoto's childhood friend. She was his first love and still is. Moved away young; returned three months ago. Once left-handed.",
   "status": "done",
   "notes": ""
  },
@@ -2796,7 +2796,7 @@
   "end": "007e44",
   "box": "logic_profile",
   "jp": "犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を持つ。",
-  "en": "Ranko Indou[n]Inspector, reigns over the Compilation Office. Spends her days on TV or the races: hardly the habits of a public servant.",
+  "en": "Ranko Indou[n]Inspector. Reigns over the Compilation Office.[n]Spends her days watching TV or betting on races. Hardly the life of a public servant.",
   "status": "done",
   "notes": ""
  },
@@ -2805,7 +2805,7 @@
   "end": "007eec",
   "box": "logic_profile",
   "jp": "道明寺秋彦（どうみょうじ・あきひこ）[n]あ－１１号『㊨』事件で、情報提供してくれた捜査[n]一課の刑事。だが、実際にはそのような刑事は[n]存在せず、正体は謎に包まれている。",
-  "en": "Akihiko Domyoji[n]First Investigation Division detective who gave us tips in A-11, the 'Oni' case. But no such man exists. A mystery.",
+  "en": "Akihiko Domyoji[n]Gave us tips in A-11, the 'Oni' case, as a First Investigation Division detective. They have no such man. Who he really is, is a mystery.",
   "status": "done",
   "notes": ""
  },
@@ -2814,7 +2814,7 @@
   "end": "007f2c",
   "box": "logic_profile",
   "jp": "宮本舞（みやもと・まい）[n]実は彼女が宮本舞さんだったのだ。[n][n]",
-  "en": "Mai Miyamoto[n]She really was Mai Miyamoto-san after all.",
+  "en": "Mai Miyamoto[n]It turns out she was the real Mai Miyamoto-san.",
   "status": "done",
   "notes": ""
  },
@@ -3392,7 +3392,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "草壁さんは舞さんの独り暮らしをサポートする",
-  "en": "Kusakabe-san supports Mai-san's living alone",
+  "en": "Kusakabe-san helps Mai-san live on her own",
   "status": "done",
   "notes": ""
  },
@@ -3492,7 +3492,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "舞さんがＪＯＦ事件を目撃したというのは嘘",
-  "en": "Mai-san lied about witnessing the JOF case",
+  "en": "Mai-san witnessing the JOF case is a lie",
   "status": "done",
   "notes": ""
  },
@@ -3592,7 +3592,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "野上はＪＯＦ事件の時効を待っている",
-  "en": "Nogami is waiting out the JOF case deadline",
+  "en": "Nogami awaits the JOF case's legal deadline",
   "status": "done",
   "notes": ""
  },
@@ -3612,7 +3612,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "刑事を辞めてまでＪＯＦ事件に固執した",
-  "en": "He quit the force to pursue the JOF case",
+  "en": "He pursued the JOF case even after quitting",
   "status": "done",
   "notes": ""
  },
@@ -4269,7 +4269,7 @@
   "end": "00af64",
   "box": "logic_profile",
   "jp": "岩永陽一（いわなが・よういち）[n]劇団千年紀の大道具。根っからの職人気質。[n]瀬戸礼人の遺体の第一発見者。[n]",
-  "en": "Yoichi Iwanaga[n]Stagehand at the Sennenki Theater Company. A craftsman to the core. The first to find Reito Seto's body.",
+  "en": "Yoichi Iwanaga[n]Set builder for the Sennenki Theater Company. A craftsman to the core. The first to find Reito Seto's body.",
   "status": "done",
   "notes": ""
  },
@@ -4278,7 +4278,7 @@
   "end": "00afec",
   "box": "logic_profile",
   "jp": "岩永陽一（いわなが・よういち）[n]劇団千年紀の大道具。根っからの職人気質。[n]瀬戸礼人の遺体の第一発見者。[n]よそ見運転の車にはねられる。",
-  "en": "Yoichi Iwanaga[n]Stagehand, Sennenki Theater Company. True craftsman. First to find Reito Seto's body. Hit by an inattentive driver.",
+  "en": "Yoichi Iwanaga[n]Set builder, Sennenki Theater Company. True craftsman. First to find Reito Seto's body. Hit by a distracted driver.",
   "status": "done",
   "notes": ""
  },
@@ -4413,7 +4413,7 @@
   "end": "00b754",
   "box": "logic_profile",
   "jp": "犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を持つ。",
-  "en": "Ranko Indou[n]Inspector, reigns over the Compilation Office. Spends her days on TV or the races: hardly the habits of a public servant.",
+  "en": "Ranko Indou[n]Inspector. Reigns over the Compilation Office.[n]Spends her days watching TV or betting on races. Hardly the life of a public servant.",
   "status": "done",
   "notes": ""
  },
@@ -4662,7 +4662,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "安藤さんは『死の道行』を復讐に使った",
-  "en": "'The Road to Death' was Ando-san's revenge",
+  "en": "Ando-san used 'The Road to Death' for revenge",
   "status": "done",
   "notes": ""
  },
@@ -5387,7 +5387,7 @@
   "end": "00e314",
   "box": "logic_profile",
   "jp": "七原のぞみ（ななはら・のぞみ）[n]常世島ホテル専属の医師。[n]青山医師の証言によると、かつて医療事故を起こし、[n]患者を死なせたことがあるらしい。",
-  "en": "Nozomi Nanahara[n]Resident doctor at the Tokoyo Island Hotel. Dr. Aoyama says she once caused a medical accident and let a patient die.",
+  "en": "Nozomi Nanahara[n]Resident doctor at the Tokoyo Island Hotel. According to Dr. Aoyama, she once caused a medical accident that killed a patient.",
   "status": "done",
   "notes": ""
  },
@@ -5396,7 +5396,7 @@
   "end": "00e3a0",
   "box": "logic_profile",
   "jp": "七原のぞみ（ななはら・のぞみ）[n]常世島ホテル専属の医師。[n]かつて医療事故を起こし、患者を死なせたが、[n]それは濡れ衣だった可能性が出てきた。",
-  "en": "Nozomi Nanahara[n]Resident doctor, Tokoyo Island Hotel. Once caused a fatal medical accident, but may have been falsely blamed.",
+  "en": "Nozomi Nanahara[n]Resident doctor at the Tokoyo Island Hotel. Was blamed for a fatal medical accident, but the accusation may have been false.",
   "status": "done",
   "notes": ""
  },
@@ -5585,7 +5585,7 @@
   "end": "00eda4",
   "box": "logic_profile",
   "jp": "犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を持つ。",
-  "en": "Ranko Indou[n]Inspector, reigns over the Compilation Office. Spends her days on TV or the races: hardly the habits of a public servant.",
+  "en": "Ranko Indou[n]Inspector. Reigns over the Compilation Office.[n]Spends her days watching TV or betting on races. Hardly the life of a public servant.",
   "status": "done",
   "notes": ""
  },
@@ -5746,7 +5746,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "青山先生は七原先生に医院を譲りたい",
-  "en": "Dr. Aoyama would give Dr. Nanahara his clinic",
+  "en": "Dr. Aoyama wants Dr. Nanahara to succeed him",
   "status": "done",
   "notes": ""
  },
@@ -6336,7 +6336,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "七原先生は安曇さんに臓器移植を施したい",
-  "en": "Dr. Nanahara wants to give Azumi-san organs",
+  "en": "Dr. Nanahara wants a transplant for Azumi-san",
   "status": "done",
   "notes": ""
  },
@@ -6576,7 +6576,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "福井さんは人見さんに裏の仕事を教えた",
-  "en": "Fukui-san got Hitomi-san into shady work",
+  "en": "Fukui-san told Hitomi-san about shady work",
   "status": "done",
   "notes": ""
  },
@@ -6876,7 +6876,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "人見さんはゆうかさんに臓器移植を施す",
-  "en": "Hitomi-san will give Yuuka-san new organs",
+  "en": "Hitomi-san will give Yuuka-san a transplant",
   "status": "done",
   "notes": ""
  },
@@ -7142,7 +7142,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "彼女は血縁になることを望んでいた",
-  "en": "She wished to become family",
+  "en": "She wanted to be related by blood",
   "status": "done",
   "notes": ""
  },
@@ -7232,7 +7232,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "賀茂泉家は宮司の家系だった",
-  "en": "The Kamoizumi family were Shinto priests",
+  "en": "The Kamoizumis were a line of head priests",
   "status": "done",
   "notes": ""
  },
@@ -7695,7 +7695,7 @@
   "end": "013d4c",
   "box": "logic_profile",
   "jp": "隠密捜査の為詳細は不明だが、[n]御園管理官が捜している女性。[n]警視庁内で殺害されたらしい。[n]",
-  "en": "The woman Superintendent Misono seeks. No details, as the investigation is covert. It seems she was killed inside the Metropolitan Police.",
+  "en": "The woman Superintendent Misono seeks. No details, as the investigation is covert. Apparently murdered at Metropolitan Police headquarters.",
   "status": "done",
   "notes": ""
  },
@@ -8085,7 +8085,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "管理官は警視庁内のみを捜査しておられる",
-  "en": "She only investigates inside headquarters",
+  "en": "The Superintendent is searching only HQ",
   "status": "done",
   "notes": ""
  },
@@ -8095,7 +8095,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "施設とは証拠品保管倉庫のことだった",
-  "en": "The facility was the evidence storeroom",
+  "en": "The 'orphanage' was the evidence storeroom",
   "status": "done",
   "notes": ""
  },
@@ -8373,7 +8373,7 @@
   "end": "015ba0",
   "box": "logic_profile",
   "jp": "菱田桃代（ひしだ・ももよ）[n]Ｂ事件の犠牲者。須未乃大学の学生。妊娠中に[n]殺された。穂坂先生と付き合っていたという噂だが、[n]別に本命がいたという情報も。",
-  "en": "Momoyo Hishida[n]B Incident victim, Sumino University student. Killed while pregnant. Rumored with Hosaka; true love elsewhere?",
+  "en": "Momoyo Hishida[n]B Incident victim, Sumino University student. Killed while pregnant. Rumored to have dated Professor Hosaka; some say she loved another.",
   "status": "done",
   "notes": ""
  },
@@ -8391,7 +8391,7 @@
   "end": "015cbc",
   "box": "logic_profile",
   "jp": "穂坂和臣（ほさか・かずおみ）[n]須未乃大学で一般教養を教えている講師。[n]菱田桃代と付き合っていたという噂だが、本人は[n]否定。２人目の犠牲者、湯川果歩は婚約者。",
-  "en": "Kazuomi Hosaka[n]Sumino University lecturer. Rumored to have dated Momoyo Hishida; denies it. Second victim Kaho Yugawa was his fiancee.",
+  "en": "Kazuomi Hosaka[n]General studies lecturer at Sumino University. Denies rumors he dated Momoyo Hishida. Second victim Kaho Yugawa was his fiancee.",
   "status": "done",
   "notes": ""
  },
@@ -8565,7 +8565,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "編纂室の皆はＢ事件を妄想や幻覚だと言う",
-  "en": "Compilation Office: B Incident is a delusion",
+  "en": "Compilation Office: B Incident is imagined",
   "status": "done",
   "notes": ""
  },
@@ -8645,7 +8645,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "霧崎先生は須未乃大学の教授だ",
-  "en": "Professor Kirisaki is at Sumino University",
+  "en": "Professor Kirisaki teaches at Sumino University",
   "status": "done",
   "notes": ""
  },
@@ -8715,7 +8715,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "狗山女学校はオカルトジャーナリストの聖地",
-  "en": "Inuyama Girls' School draws occult reporters",
+  "en": "Inuyama Girls' School is occult press Mecca",
   "status": "done",
   "notes": ""
  },
@@ -8765,7 +8765,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "Ｂ事件は薫から生まれた妄想や幻覚だ",
-  "en": "The B Incident is a delusion born of Kaoru",
+  "en": "B Incident: delusion/hallucination from Kaoru",
   "status": "done",
   "notes": ""
  },
@@ -8925,7 +8925,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "佐倉先輩は妄想や幻覚にとり付かれている",
-  "en": "Sakura-senpai is haunted by delusions",
+  "en": "Sakura-senpai has delusions or hallucinations",
   "status": "done",
   "notes": ""
  },
@@ -9325,7 +9325,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "Ｂ事件の全ての犯人は朝希だ",
-  "en": "Asaki is the culprit behind every B Incident",
+  "en": "Asaki is behind the entire B Incident",
   "status": "done",
   "notes": ""
  },

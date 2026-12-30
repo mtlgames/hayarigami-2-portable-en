@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation and graphics, not started. Phase 5 passed 2026-12-30.
+- **Phase:** 7. Insert, fit, check: not started. Phase 6 passed 2026-12-31.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `tools/check.py`, `tools/smoke.py`), dump pinned in `rom.sha1`, PPSSPP v2.0.2
     and xdelta3 in `tools/`, headless fork qa-4 boots to the title menu and takes input.
@@ -51,9 +51,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
     rebuilt text banks. Cold-boot smoke, 24 glyph checks, two full pages, database scrolling,
     mixed-case input, substitution and save passed. 87,014 placements, zero width errors.
     All 23 tests passed. The default build is still the Japanese identity ISO.
-- **Next:** phase 6. Read the skill's translation and graphics references, build batches from
-  `script/*.json` with the DS translation as reference, and work through the graphics inventory.
-  Use the harness's codex reviewer. Preserve control arguments and English spelling in the glossary.
+  - Phase 6 (translation and graphics) passed `python -X utf8 tools/translated.py` (text, pictures, movie, reviews):
+    - All 30,050 lines have English: the DS translation where the Japanese is the same (D11), new translation for the rest.
+    - Codex read all 62 story chapters until each was `ok` (`tools/story_review.py`) and all other text until no Critical or
+      Important finding was left (`tools/text_review.py`). Findings turned down: `docs/story-rulings.md`, `docs/text-rulings.md`.
+    - 428 of 432 pictures are redrawn in `gfx/out/`, 4 have nothing readable (`gfx/keep.tsv`). They were compared with the
+      originals side by side; none has been seen in the game yet.
+    - The opening movie has English captions: `gfx/out/movies/OP01.pmf` (21 MB, not in git: `tools/movies.py build`,
+      2 minutes). The generators `tools/gfx_*.py` read text from `script/`: run `gfx_terms.py` after a database title changes.
+- **Next:** phase 7. `docs/re/fonts.md` §What the English needs from the build lists the engine work (text size 67 %, longer BOOT
+  slots, Sound Room columns x 130 to 158); `gfx.patched()` and `movies.files()` hand the pictures and the movie to the build.
+  `docs/polish.md` holds about 700 Minor wordings from the reviews to judge and tick; a changed line needs its chapter
+  read again (`tools/story_review.py`, `tools/text_review.py`). `docs/re/graphics.md` ends with what to confirm in the game.
 - **Open bugs:** no blocking marker failures. Phase 7 needs longer BOOT slots for default names,
   track titles and other labels, and individual credit positioning. See `docs/re/marker.md`.
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`, default settings), because the run is unattended.

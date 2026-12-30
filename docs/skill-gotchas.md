@@ -12,3 +12,9 @@ One line each: the skill reference file it belongs in, then the fact.
 - platform-psp.md — Test large resident archives at cold boot. Dynamic allocation still allowed a callback crash when the story grew. Sharing identical-purpose kanji pages recovered 1.75 MB.
 - pipeline.md (§Marker) — Test two full pages together. Here [p] waits but only a message boundary clears the display. ASCII 5C needed a mirrored slash to replace the yen glyph.
 - emulator-qa.md (§PPSSPP) — Set a finite end time and break on memory errors in exploratory probes. An invalid logic warp kept advancing the guest clock and filling the log.
+- graphics.md (§Survey): opening movies flash captions for 2 to 5 frames. A survey at 0.5 frames a second missed about 20 of them here; decode every frame and look for sudden changes.
+- graphics.md (§Survey): a swizzled texture whose height is no multiple of 8 is padded to 8 rows. A decoder that skips this shows noise, and one Japanese label hid in it.
+- graphics.md (§Parallel redraws): `gfxkit` helpers plus one generator script per group let six agents redraw 430 pictures side by side. Put small originals and the DS pictures in the dispatch, and forbid edits to the shared kit while they run.
+- translation.md (§Review): codex wraps its report in a code fence now and then. The verdict parser took the fence for a finding: ask for no fences and drop such lines.
+- translation.md (§Review): a second story pass raises new matters of taste for ever unless it gets the earlier report and a file of findings turned down, with the reasons.
+- translation.md (§Batches): reviewers judge a keyword alone, but the game draws it inside a sentence. Give them the sentence or they ask for forms that break its grammar.

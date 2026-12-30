@@ -452,8 +452,13 @@ def merge(new, overwrite):
     for group in twins().values():  # a twin with no English, or the English being replaced, follows
         for e in [e for e in group if entry_key(e) in new]:
             for t in group:
-                if t["en"] in ("", e["en"]):
-                    new.setdefault(entry_key(t), new[entry_key(e)])
+                if entry_key(t) in new or t["en"] not in ("", e["en"]):
+                    continue
+                # "Yes, sir." said to one person is "Yes, ma'am." to another: a short line of dialogue is its own
+                if t["en"] and str(t["id"]).startswith("story:") and len(re.sub(r"\[[^\]]*\]", "", e["jp"])) < 30:
+                    print(f"left as it was, same Japanese as {e['id']}: {t['id']}: {t['en']}")
+                    continue
+                new[entry_key(t)] = new[entry_key(e)]
     changed = 0
     for path, doc, entries in docs():
         touched = False

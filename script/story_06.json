@@ -6,7 +6,7 @@
   "label": 40256,
   "msg": "30002c",
   "jp": "「押忍……。聞いてたら、[n]多分一睡も出来なかったであります……」[w]今日から一睡も出来ないかもしれない[w]小暮さんはそう言った。[p]",
-  "en": "\"Osu... Had I heard about it, I most likely would not have slept a wink, sir...\"[w]And from tonight on, he might not sleep a wink either way,[w]Kogure-san added.[p]",
+  "en": "\"Osu... Had I known, I probably would not have slept a wink, sir...\"[w]said Kogure-san,[w]who might not sleep a wink from tonight on.[p]",
   "status": "done",
   "notes": ""
  },
@@ -215,7 +215,7 @@
   "label": 40307,
   "msg": "300dd4",
   "jp": "ホテルのガウンや下着など着るものは全て、[n]そのベッド脇の床に乱雑に散らばっている。[w]室内の床に汚れなどはない。[n]クローゼットは開いたままだ。[p]",
-  "en": "Everything he might have worn, from the hotel robe to his underwear, lay scattered over the floor beside that bed.[w]There were no stains on the floor of the room. The closet had been left open.[p]",
+  "en": "The hotel robe, underwear, and other clothes all lay scattered across the floor beside that bed.[w]There were no stains on the bedroom floor. The closet had been left open.[p]",
   "status": "done",
   "notes": ""
  },
@@ -1425,7 +1425,7 @@
   "label": 40656,
   "msg": "305b0c",
   "jp": "「そんな……無理です……！㌻私には……！！」[w][c:089c:8080800014000000][wait:20][c:089c:8080800000000000][c:0899:95010000][c:089a][c:08a1:0000c8320100][c:089c:8080808014000100][wait:20]「なに甘ったれたこと言ってるのよ！」[p]",
-  "en": "\"I couldn't... It's impossible...! Not for me...!!\"[w][c:089c:8080800014000000][wait:20][c:089c:8080800000000000][c:0899:95010000][c:089a][c:08a1:0000c8320100][c:089c:8080808014000100][wait:20]\"Stop talking like a spoiled child!\"[p]",
+  "en": "\"No... I can't do it...! I just can't...!!\"[w][c:089c:8080800014000000][wait:20][c:089c:8080800000000000][c:0899:95010000][c:089a][c:08a1:0000c8320100][c:089c:8080808014000100][wait:20]\"Stop talking like a spoiled child!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -1612,7 +1612,7 @@
   "label": 40656,
   "msg": "3065a4",
   "jp": "「何度も死んでしまおうって思ったんです。[n]だけどそれもできなかった」[p]",
-  "en": "\"I thought of dying, so many times. But I couldn't even do that.\"[p]",
+  "en": "\"So many times I thought about taking my own life. But I couldn't even do that.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -1898,7 +1898,7 @@
   "label": 40656,
   "msg": "307404",
   "jp": "「心配しないで。これ以上悪くなんて、なりはしない。[w]㊤㊥㊦させはしないわ、私が」[p]",
-  "en": "\"Don't worry. Things can't get any worse than this.[w]--I won't let them.\"[p]",
+  "en": "\"Don't worry. Things won't get any worse than this.[w]--I'll see to that myself.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -3119,7 +3119,7 @@
   "label": 40956,
   "msg": "30bd7c",
   "jp": "雨が幸いしたのか、前を往く谷さんはまだ、[n]ぼくの存在には気付いていない。[p]",
-  "en": "Perhaps the rain was working in my favor. Up ahead, Tani-san still hadn't noticed that I was there.[p]",
+  "en": "Perhaps the rain was working in my favor. Up ahead, Tani-san still hadn't realized I was following him.[p]",
   "status": "done",
   "notes": ""
  },
@@ -4802,7 +4802,7 @@
   "label": 41156,
   "msg": "311680",
   "jp": "「くそ…………どうして……！㌻どうして…………！」[w]「説明なら、あとでゆっくりしますから！」[p]",
-  "en": "\"Damn it... Why...! Why...!\"[w]\"I'll explain everything later, as slowly as you like!\"[p]",
+  "en": "\"Damn it... Why...! Why...!\"[w]\"I'll explain everything later, when we're safe!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -5858,7 +5858,7 @@
   "label": 41206,
   "msg": "314cf0",
   "jp": "「あの不審者の単独の犯行ではありません」[p]",
-  "en": "\"That suspicious figure didn't commit this crime alone.\"[p]",
+  "en": "\"We can rule out the possibility that the figure we saw was acting alone.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -5869,7 +5869,7 @@
   "label": 41206,
   "msg": "314d50",
   "jp": "ぼくは、きっぱり断言した。[w]あの人物は犯人ではないか、[n]あるいは複数いる犯人の一人だ。[w]少なくとも、単独犯ということはない。[p]",
-  "en": "I said it flatly.[w]Either that figure wasn't the culprit, or they were one of several.[w]At the very least, this was not the work of one person.[p]",
+  "en": "I said it flatly.[w]Either that figure wasn't the culprit, or they were one of several.[w]Either way, someone else had to be involved.[p]",
   "status": "done",
   "notes": ""
  },
@@ -6474,7 +6474,7 @@
   "label": 41356,
   "msg": "316b74",
   "jp": "しかし引き裂かれた腹部の中には、[n]本来詰まっているはずの臓物はなく、[n]変色の始まった[rb:ふくこう]腹腔[/rb]が、[n]ぽっかりと口を開けているだけだ。[p]",
-  "en": "But inside the torn abdomen, the entrails that should have filled it were missing. There was only the abdominal cavity, starting to discolor, gaping emptily.[p]",
+  "en": "But where I should have seen organs packed tightly inside his torn abdomen, I could see only a gaping hollow, already beginning to discolor.[p]",
   "status": "done",
   "notes": ""
  },
@@ -6969,7 +6969,7 @@
   "label": 41307,
   "msg": "3185c4",
   "jp": "「見なさい、小暮くんだって、[n]ちゃんと現実を見て考えてるじゃない。[n]それを[name:0]くんときたら……」[p]",
-  "en": "\"You see? Even Kogure-kun is looking at reality and thinking properly. Whereas you, [name:0]-kun...\"[p]",
+  "en": "\"You see? Even Kogure-kun is sticking to the facts and drawing his own conclusions. And then there's you, [name:0]-kun...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -6980,7 +6980,7 @@
   "label": 41307,
   "msg": "318694",
   "jp": "小暮さんが現実を見るのは、[n]ただ、怖がりだからだと思うのだが……。[p]",
-  "en": "If you asked me, the only reason Kogure-san looked at reality was that he was a scaredy-cat...[p]",
+  "en": "If you asked me, Kogure-san only stuck to the facts because he was terrified of the alternative...[p]",
   "status": "done",
   "notes": ""
  },
@@ -7343,7 +7343,7 @@
   "label": 41556,
   "msg": "319ae0",
   "jp": "「馬鹿なこと言わないで！[n]骨と内臓だけで人が生き返るわけないでしょう！」[p]",
-  "en": "\"Do not be absurd! Nobody could come back to life from nothing but bones and entrails!\"[p]",
+  "en": "\"Do not be absurd! Nobody could come back to life from nothing but bones and organs!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -7992,7 +7992,7 @@
   "label": 41656,
   "msg": "31b918",
   "jp": "現に神社にも残されていた、[n]誰かの骨と、真新しい臓物。[p]",
-  "en": "There were, after all, someone's bones left in the shrine, and fresh entrails.[p]",
+  "en": "After all, there were the bones we'd found at the shrine, and those fresh organs.[p]",
   "status": "done",
   "notes": ""
  },
@@ -10731,7 +10731,7 @@
   "label": 42208,
   "msg": "32523c",
   "jp": "「遺体にすがって[n]泣き叫ぶあいつの姿が忘れられません。[w]『生き返ってくれ！㌻[n]頼むから生き返ってくれ！』って……」[p]",
-  "en": "\"I can't forget the sight of him, clinging to their bodies, crying and screaming.[w]'Come back to life! Please, please come back to life!' he went...\"[p]",
+  "en": "\"I'll never forget him clinging to their bodies, sobbing and screaming.[w]'Come back to life! Please, come back to life!'\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -12128,7 +12128,7 @@
   "label": 42506,
   "msg": "32a4dc",
   "jp": "「私は誰も殺していません。[n]あの患者だって、死なせていませんよ。[w]それに、殺したって生き返らせればいいんですよね？[n]そうしたら殺人罪になりませんよね？㌻そうでしょ？」[p]",
-  "en": "\"I haven't killed anyone. Even that patient, I didn't let him die, you know.[w]Besides, even if I did kill someone, I'd only have to bring them back to life, wouldn't I? Then it wouldn't be murder, would it? Isn't that so?\"[p]",
+  "en": "\"I haven't killed anyone. I didn't let that patient die, either.[w]Besides, even if I did kill someone, I'd only have to bring them back to life, wouldn't I? Then it wouldn't be murder, would it? Isn't that so?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -13426,7 +13426,7 @@
   "label": 43006,
   "msg": "32ec90",
   "jp": "罪を犯した人もそうでない人でも、[n]失われようとする命を[n]この手で救うことは出来るのだと㊤㊥㊦。[p]",
-  "en": "To believe that anyone, whether they've committed a crime or not, can save a life that is about to be lost with their own two hands--[p]",
+  "en": "To believe that I can save a life with my own two hands, whether the person about to die has committed a crime or not--[p]",
   "status": "done",
   "notes": ""
  },
@@ -16341,7 +16341,7 @@
   "label": 43706,
   "msg": "339544",
   "jp": "「実際、あいつの中では過去の出来事に[n]なり始めていたはずなんだ、安曇のことは。[w]もう死んだ人を、いつまで思っていても[n]仕方ないってな」[p]",
-  "en": "\"For her, what happened with Azumi really should have been turning into the past.[w]No use pining forever for somebody who's dead, that sort of thing.\"[p]",
+  "en": "\"I really thought she was beginning to put what happened to Azumi behind her.[w]That she'd come to see there was no sense in spending the rest of her life mourning him.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -17375,7 +17375,7 @@
   "label": 43808,
   "msg": "33d4ec",
   "jp": "常軌を逸した考えだったが、[n]医者として何人もの死を見届けてきた青山さんには、[n]青年の気持ちもまた理解出来た。[p]",
-  "en": "The idea was beyond all reason. But Aoyama-san, who as a doctor had seen any number of people to their deaths, could also understand how the young man felt.[p]",
+  "en": "The idea was beyond all reason. But as a doctor, Aoyama-san had been at the bedside of countless dying patients. He could understand how the young man felt.[p]",
   "status": "done",
   "notes": ""
  },
@@ -17837,7 +17837,7 @@
   "label": 43816,
   "msg": "33ecc0",
   "jp": "安曇さんは風土病から別人のように変化してしまい、[n]人見さんの背中には大きな傷が残される。[p]",
-  "en": "The endemic disease turned Azumi-san into what seemed a different person, and left Hitomi-san with those great scars on her back.[p]",
+  "en": "The endemic disease had changed Azumi-san almost beyond recognition. Hitomi-san had been left with terrible scars on her back.[p]",
   "status": "done",
   "notes": ""
  },
@@ -19476,7 +19476,7 @@
   "label": 44056,
   "msg": "345030",
   "jp": "七原さんがメスを握れなかったのは事実だろうから、[n]実際にメスを握って摘出を行うのは[n]谷さんの役割だったに違いない。[p]",
-  "en": "It was probably true that Nanahara-san couldn't hold a scalpel, so taking it up and removing the organs must have been Tani-san's role.[p]",
+  "en": "It was probably true that Nanahara-san had been unable to bring herself to use a scalpel back then. Tani-san must have been the one who actually wielded it and removed the organs.[p]",
   "status": "done",
   "notes": ""
  },
@@ -21940,7 +21940,7 @@
   "label": 44176,
   "msg": "34de6c",
   "jp": "「小娘のようにフラフラとした学生と違って、[n]自分や先輩は重要な職務を持つ身なのだ！　[n]それを気安く延長とは……！」[p]",
-  "en": "\"Unlike some girlie of a student who drifts around all day, Senpai and I are men with important duties! And you talk of staying longer as if it were nothing...!\"[p]",
+  "en": "\"Unlike you, girlie, Senpai and I have important duties! We cannot just drift through life like some college student! And you talk about extending our stay as if it were nothing...!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -22721,7 +22721,7 @@
   "label": 44112,
   "msg": "3509c8",
   "jp": "今の人見さんと同じように、[n]「自分のやったことは間違ってはいなかったのか？」[n]㊤㊥㊦と。[p]",
-  "en": "Just as Hitomi-san was doing now:[n]\"Was what I did really not a mistake?\"[n]--I would ask.[p]",
+  "en": "I would ask myself,[n]\"Was I wrong to do what I did?\"[n]--just as Hitomi-san was doing now.[p]",
   "status": "done",
   "notes": ""
  },
@@ -24376,7 +24376,7 @@
   "label": 44121,
   "msg": "355a48",
   "jp": "「ですが……」[p]",
-  "en": "\"But, sir...\"[p]",
+  "en": "\"But, Inspector...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -24684,7 +24684,7 @@
   "label": 44141,
   "msg": "357b04",
   "jp": "それなら今は、[n]その濃い闇に染め上げられてしまわないように、[n]日常の楽しさを、光のある道にいられることを、[n]せいぜい楽しもうじゃないか。[p]",
-  "en": "In that case, for now, we might as well enjoy the pleasures of everyday life and our place on a path with light on it, so as not to be dyed through by that deep darkness.[p]",
+  "en": "For now, then, let's enjoy the simple pleasures of everyday life while we can still walk in the light, before that deep darkness seeps into us.[p]",
   "status": "done",
   "notes": ""
  },
@@ -24750,7 +24750,7 @@
   "label": 45099,
   "msg": "35a384",
   "jp": "大体、永遠の命なんてことをほざいている連中に[n]命の重みが理解出来るはずが無い。[p]",
-  "en": "I mean, there's no way people who go blathering on about eternal life could ever understand the weight of one.[p]",
+  "en": "I mean, how could anyone who goes on and on about eternal life possibly understand the weight of a single human life?[p]",
   "status": "done",
   "notes": ""
  },
@@ -25146,7 +25146,7 @@
   "label": 45287,
   "msg": "35c65c",
   "jp": "もう少しその想いに早く気付いていれば、[n]彼女に自殺という選択をさせなくても[n]済んだのではないだろうか……？[p]",
-  "en": "If I had only noticed those feelings a little sooner, might she not have had to choose suicide...?[p]",
+  "en": "If only I'd realized how she felt a little sooner, could I have kept her from taking her own life...?[p]",
   "status": "done",
   "notes": ""
  },
@@ -25168,7 +25168,7 @@
   "label": 45287,
   "msg": "35c7b4",
   "jp": "どうやら、今度はぼくが強過ぎる自責の念を[n]背負う順番らしい。[p]",
-  "en": "Now, it seemed, it was my turn to shoulder a guilt that was too strong.[p]",
+  "en": "Now, it seemed, it was my turn to shoulder more guilt than I could bear.[p]",
   "status": "done",
   "notes": ""
  },
@@ -28967,7 +28967,7 @@
   "label": 50503,
   "msg": "36db74",
   "jp": "「確かにぶつかったはずなんだが……」[p]",
-  "en": "\"I am certain I bumped into her...\"[p]",
+  "en": "\"I am certain I should have bumped into her...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -29330,7 +29330,7 @@
   "label": 50801,
   "msg": "36f194",
   "jp": "「それがね、ほら良く聞くでしょう？[w]タクシーに乗り込む幽……」[p]",
-  "en": "\"You see, well, you hear about it a lot, don't you?[w]The gho... that gets into a taxi...\"[p]",
+  "en": "\"You see, well, you hear about it a lot, don't you?[w]The story about a taxi picking up a gho--\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -32025,7 +32025,7 @@
   "label": 51701,
   "msg": "378cec",
   "jp": "暗闇に足音だけが響く。[w]どうやらこのフロアは、[n]資料庫や倉庫などが集まった階らしい。[p]",
-  "en": "Only our footsteps echoed in the dark.[w]This floor appeared to be the one where the records rooms, storerooms and the like were gathered.[p]",
+  "en": "Only the sound of footsteps echoed in the dark.[w]This floor appeared to house the records rooms, storerooms and the like.[p]",
   "status": "done",
   "notes": ""
  },

@@ -61,7 +61,7 @@
   "label": 64401,
   "msg": "400368",
   "jp": "ひとりぼっちでも寂しい思いをしなくて済むように㊤㊦。[n]せめてもの、親心だったに違いない。[p]",
-  "en": "So that she would not have to feel lonely, even all by herself-- It must have been the least a mother's heart could do.[p]",
+  "en": "So she wouldn't be lonely, even all by herself-- It must have been the one small comfort her mother could still give her.[p]",
   "status": "done",
   "notes": ""
  },
@@ -313,7 +313,7 @@
   "label": 68302,
   "msg": "40146c",
   "jp": "「そりゃあ、私だって同じ気持ちさ。[n]㊤㊥㊦賀茂泉のお嬢さんが、[n]あの子を友達だと思い込むなんてね……」[p]",
-  "en": "\"Well, I feel just the same. --To think that the young lady of the Kamoizumi would get it into her head that that child was her friend...\"[p]",
+  "en": "\"Well, that makes two of us. --Who'd have thought a fine young lady like you, a Kamoizumi, would get it into her head that my girl was her friend...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -1134,7 +1134,7 @@
   "label": 64411,
   "msg": "4041a8",
   "jp": "私にとって千鶴ちゃんは、[n]心の底から分かり合えた[n]最初で最後の存在だった。[p]",
-  "en": "To me, Chizuru-chan was the first person, and the last, with whom I shared an understanding from the bottom of my heart.[p]",
+  "en": "Chizuru-chan was the first and last person I ever truly understood, and who truly understood me.[p]",
   "status": "done",
   "notes": ""
  },
@@ -1365,7 +1365,7 @@
   "label": 64411,
   "msg": "404e38",
   "jp": "でも、あの千鶴ちゃんが[n]そんなことをするはずが……[p]",
-  "en": "But that Chizuru-chan would do such a thing...[p]",
+  "en": "But Chizuru-chan would never do anything like that...[p]",
   "status": "done",
   "notes": ""
  },
@@ -2003,7 +2003,7 @@
   "label": 70201,
   "msg": "40a210",
   "jp": "[var:5314]、[var:5214][pause:00000000]……そして[var:5114]。[n]㌻[w]……皆はどこで何をしているんだろう。[n]㌻[w]もしも願いが叶うなら、また会いたい。[p]",
-  "en": "[var:5314], [var:5214][pause:00000000]... and [var:5114].[w]Where were they all now, and what were they doing?[w]If wishes really came true, I'd want to see them again.[p]",
+  "en": "[var:5314], [var:5214][pause:00000000]... and [var:5114].[w]Where were they all now, and what were they doing?[w]If I could have one wish come true, it would be to see them again.[p]",
   "status": "done",
   "notes": ""
  },
@@ -3708,7 +3708,7 @@
   "label": 70601,
   "msg": "40f0dc",
   "jp": "初夏だった季節も今は冬。[w]私達が出会った年ももうすぐ終わり、[n]新しい一年が近づいているけれど、[n]まだ朝希とは会っていない。[p]",
-  "en": "It was early summer then, and now it was winter.[w]The year we met was almost over and a new one was on its way, but I still hadn't met Asaki in person.[p]",
+  "en": "It was early summer then, and now it was winter.[w]The year was almost over and a new one was on its way, but I still hadn't met Asaki face to face.[p]",
   "status": "done",
   "notes": ""
  },
@@ -4929,7 +4929,7 @@
   "label": 71001,
   "msg": "4136f0",
   "jp": "その言葉は嬉しいけれど、[n]朝希はメールでしか連絡が取れない。[w]何かあっても、手助けは難しいだろう。[p]",
-  "en": "I was happy to hear it, but mail was the only way to get hold of Asaki.[w]If something did happen, it'd be hard to count on a helping hand.[p]",
+  "en": "I was happy to hear it, but mail was the only way I could reliably reach Asaki.[w]If something did happen, it'd be hard to count on a helping hand.[p]",
   "status": "done",
   "notes": ""
  },
@@ -5501,7 +5501,7 @@
   "label": 71201,
   "msg": "415600",
   "jp": "『Ｂ事件は事故ではなく、殺人事件。[pause:00000000]被害者は[n]妊婦だったはずだが、何故かお腹にいるはずの[n]胎児はいない。[pause:00000000]胎児は、自分の母親と、自分を[n]殺した犯人を捜して、[rb:さまよ]彷徨[/rb]っているのだ』[pause:00000000][n][c:0399:00002000][wait:32][c:0192:0100][c:0193:0000000000000100][e]",
-  "en": "'The B Incident was no accident, but a murder. [pause:00000000]The victim was pregnant, and yet the unborn child that should have been in her womb is nowhere to be found.[pause:00000000] The unborn child is wandering, searching for its own mother,[n]and for the culprit who killed it.'[pause:00000000][n][c:0399:00002000][wait:32][c:0192:0100][c:0193:0000000000000100][e]",
+  "en": "'The B Incident was no accident, but a murder. [pause:00000000]The victim was pregnant, and yet the unborn child that should have been in her womb is nowhere to be found.[pause:00000000] The unborn child is wandering in search of whoever killed[n]both it and its mother.'[pause:00000000][n][c:0399:00002000][wait:32][c:0192:0100][c:0193:0000000000000100][e]",
   "status": "done",
   "notes": ""
  },
@@ -5765,7 +5765,7 @@
   "label": 71301,
   "msg": "4165cc",
   "jp": "極度の人見知りで、直接人と話すことが[n]苦手な朝希が、電話をかけてくるのは珍しい。[w]知り合って約半年、メールは幾度も交わしたが、[n]電話は数えるほどだ。[p]",
-  "en": "Asaki was painfully shy and no good at talking to people directly, so an actual phone call was a rare thing.[w]In the half a year or so we'd known each other, we'd traded any number of mails, but I could count the phone calls on my fingers.[p]",
+  "en": "Asaki was painfully shy and no good at talking to people directly, so an actual phone call was a rare thing.[w]In the past half a year or so we'd traded countless mails, but I could count the phone calls on my fingers.[p]",
   "status": "done",
   "notes": ""
  },
@@ -6227,7 +6227,7 @@
   "label": 71301,
   "msg": "4176ac",
   "jp": "『菱田桃代って、穂坂先生と付き合ってたって』[n]「え」[w]『本当よ。㌻しかも、かなりしつこく[n]付き纏っていたみたい』[p]",
-  "en": "'They say Momoyo Hishida was dating Professor Hosaka.'[n]\"What?\"[w]'It's true. And it sounds like she was pretty persistent about clinging to him.'[p]",
+  "en": "'They say Momoyo Hishida was dating Professor Hosaka.'[n]\"What?\"[w]'It's true. And apparently she was following him around practically nonstop.'[p]",
   "status": "done",
   "notes": ""
  },
@@ -6909,7 +6909,7 @@
   "label": 71501,
   "msg": "419d40",
   "jp": "『夢の中で胎児は、毎晩、徐々にあなたに[n]「母親を殺した犯人を、父親を教えろ」と迫ってくる。[n]あなたは当然、犯人つまり父親など知らない、[n]故に夢の中で殺されてしまう。』[p]",
-  "en": "'Every night, the unborn child in the dream will close in on you, little by little, demanding,[n]\"Tell me the culprit who killed my mother. Tell me my father.\" You, of course, do not know the culprit, that is, the father. And so you will be killed in the dream.'[p]",
+  "en": "'Every night, the unborn child in the dream will close in on you, little by little, demanding,[n]\"Tell me who killed my mother. Tell me who my father is.\" You, of course, have no idea who the killer, the child's father, is. And so you will be killed in the dream.'[p]",
   "status": "done",
   "notes": ""
  },
@@ -7514,7 +7514,7 @@
   "label": 71701,
   "msg": "41bf14",
   "jp": "『「今日はここまでだって」[n]そこで目が覚めたのです。[n]その子は翌日も、同じ夢を見ました。』[p]",
-  "en": "''They say that's all for today.'[n]And there the kid woke up. The next night, the kid had the same dream.'[p]",
+  "en": "'\"They say that's all for today.\"[n]And there the kid woke up. The next night, the kid had the same dream.'[p]",
   "status": "done",
   "notes": ""
  },
@@ -7536,7 +7536,7 @@
   "label": 71701,
   "msg": "41c038",
   "jp": "『「今日はもう満員になってしまったから、あなたは明日」[n]そこで目が覚めたのです……』[pause:00000000][n][c:0392:e3008080a08c][wait:30][e]",
-  "en": "''We're all full up for today,[n]so you're tomorrow.'[n]And there the kid woke up...'[pause:00000000][n][c:0392:e3008080a08c][wait:30][e]",
+  "en": "'\"We're all full up for today.[n]You're tomorrow.\"[n]And there the kid woke up...'[pause:00000000][n][c:0392:e3008080a08c][wait:30][e]",
   "status": "done",
   "notes": ""
  },
@@ -10308,7 +10308,7 @@
   "label": 79008,
   "msg": "424da8",
   "jp": "そして湯川㌻果歩は、[n][wait:16]私と同じ須未乃大学の学生で、[n][wait:16]同じく穂坂先生の教え子だ。[p]",
-  "en": "And Kaho Yugawa [wait:16]was a student at Sumino University, same as me, [wait:16]and she was one of Professor Hosaka's students, too.[p]",
+  "en": "And Kaho Yugawa [wait:16]was a college student, as I am at Sumino University, [wait:16]and she had studied under Professor Hosaka, too.[p]",
   "status": "done",
   "notes": ""
  },
@@ -12398,7 +12398,7 @@
   "label": 72901,
   "msg": "42c85c",
   "jp": "僅かに覗く顔には、焼けただれた跡がある。[w][c:0193:8080800000000000]皮膚を焼いた、嫌な臭気が鼻を刺す。[p]",
-  "en": "What little I could see of his face was burned and festering.[w][c:0193:8080800000000000]The sickening stench of scorched skin stung my nose.[p]",
+  "en": "What little I could see of his face was burned raw.[w][c:0193:8080800000000000]The sickening stench of scorched skin stung my nose.[p]",
   "status": "done",
   "notes": ""
  },
@@ -13190,7 +13190,7 @@
   "label": 73101,
   "msg": "42ecc8",
   "jp": "しかし、夢の中の私は大人しく列に並んだままだ。[p]",
-  "en": "But the me in the dream just goes on standing there in line, good as gold.[p]",
+  "en": "But the me in the dream just goes on standing there meekly in line.[p]",
   "status": "done",
   "notes": ""
  },
@@ -13223,7 +13223,7 @@
   "label": 73101,
   "msg": "42ef0c",
   "jp": "どうなるのだろうと、夢の中の私と、[n]私はドキドキしている。[w]夢の中の私は続きを知らない。[p]",
-  "en": "What's going to happen? Our hearts are pounding, mine and the dream me's both.[w]The me in the dream doesn't know what comes next.[p]",
+  "en": "What's going to happen? Both our hearts are pounding, mine and the other me's.[w]The me in the dream doesn't know what comes next.[p]",
   "status": "done",
   "notes": ""
  },
@@ -13674,7 +13674,7 @@
   "label": 73101,
   "msg": "430128",
   "jp": "「ようやぐ、みぢげづ」[w]まさか……部屋をこんなにしたのは、[n]あの電話の主なの？[p]",
-  "en": "\"Vinally, vind yuh.\"[w]It couldn't be... Was the person from that call the one who'd trashed my room?[p]",
+  "en": "\"Vinally, vound yuh.\"[w]It couldn't be... Was the person from that call the one who'd trashed my room?[p]",
   "status": "done",
   "notes": ""
  },
@@ -13850,7 +13850,7 @@
   "label": 73101,
   "msg": "430704",
   "jp": "明らかに敵意を感じる。[w]会話も成立しそうにない。[p]",
-  "en": "She obviously meant me harm.[w]And I didn't see us having a nice chat about it, either.[p]",
+  "en": "She obviously meant me harm.[w]There was no way I could talk to her, either.[p]",
   "status": "done",
   "notes": ""
  },
@@ -14642,7 +14642,7 @@
   "label": 79106,
   "msg": "433bec",
   "jp": "それが世間に広まるうちに、[n]殺された胎児が出てくるだの、[n]夢の中で殺されるだのと、[n]すっかり不気味な装飾をまとっていたのだ。[p]",
-  "en": "Then, as it spread out into the world, the murdered baby showed up in it, and people got killed inside their dreams. It had dressed itself up in all sorts of creepy trimmings.[p]",
+  "en": "But as the story spread, it picked up all sorts of creepy embellishments. The murdered baby would show up in your dreams, people would get killed in their sleep...[p]",
   "status": "done",
   "notes": ""
  },
@@ -17742,7 +17742,7 @@
   "label": 73601,
   "msg": "43d52c",
   "jp": "極度の人見知りで、[n]約半年間も顔を合わせなかった朝希が、[n]どう出るか、私の胸は高鳴った。[p]",
-  "en": "Asaki was so painfully shy that in about half a year we hadn't once come face to face. What would the answer be? My heart was racing.[p]",
+  "en": "Asaki was painfully shy. In all this time, we hadn't once come face to face. How would Asaki respond? My heart was racing.[p]",
   "status": "done",
   "notes": ""
  },
@@ -19061,7 +19061,7 @@
   "label": 73701,
   "msg": "440d98",
   "jp": "端正な横顔の、前髪から薄っすら覗く目は、[n]鋭利な刃物よりも危うい、狂気の輝きに満ちていた。[p]",
-  "en": "I saw a handsome profile, and eyes just visible through the bangs. They gleamed with a madness more dangerous than any sharp blade.[p]",
+  "en": "I caught a glimpse of a finely sculpted profile, an eye peeking out from under the bangs. It gleamed with a madness more dangerous than any blade.[p]",
   "status": "done",
   "notes": ""
  },
@@ -19226,7 +19226,7 @@
   "label": 73701,
   "msg": "4415b0",
   "jp": "「ファンもいるって噂だけど、[n][c:0399:00003c00]趣味じゃないから、私にはよく分かんないけど」[p]",
-  "en": "\"Rumor has it there's even a fan or two, [c:0399:00003c00]but it's not my type, so I don't really get it.\"[p]",
+  "en": "\"I hear Asaki's even got fans, [c:0399:00003c00]but, well, not my type. I don't really see the appeal.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -19281,7 +19281,7 @@
   "label": 73701,
   "msg": "44177c",
   "jp": "メールも電話も、喋り言葉は女のものだった。[p]",
-  "en": "In the mails, on the phone, it had always been a woman talking.[p]",
+  "en": "In every mail, every phone call, Asaki had always talked like a woman.[p]",
   "status": "done",
   "notes": ""
  },
@@ -19314,7 +19314,7 @@
   "label": 73701,
   "msg": "441914",
   "jp": "「それに、俺は何も言っちゃいない。[w]ゆうかが勝手に、女だと思い込んだだけだろ？」[p]",
-  "en": "\"Besides, I never said a word.[w]You're the one who went and decided I was a woman, Yuuka. Right?\"[p]",
+  "en": "\"Besides, I never said I was a woman.[w]You just went and assumed I was, didn't you, Yuuka?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -20073,7 +20073,7 @@
   "label": 73801,
   "msg": "444a70",
   "jp": "「菱田桃代のことは偶然だったけどね。[w]いい[var:7e14]だったんだよ」[w]「練習……って、なに？」[p]",
-  "en": "\"Momoyo Hishida was a coincidence, though.[w]She made good [var:7e14].\"[w]\"She made good... what? What do you mean?\"[p]",
+  "en": "\"Momoyo Hishida was a coincidence, though.[w]She made good [var:7e14].\"[w]\"Practice...? What do you mean, practice?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -20480,7 +20480,7 @@
   "label": 73802,
   "msg": "445e9c",
   "jp": "「桃代も果歩も穂坂も醜い顔してた。[w]だから、それぞれ顔に細工してやった」[w]菱田桃代も湯川果歩も穂坂先生も、[n]皆、陰惨な殺され方だった。[p]",
-  "en": "\"Momoyo, Kaho and Hosaka all had ugly faces.[w]So I touched up each of them for them.\"[w]Momoyo Hishida, Kaho Yugawa, Professor Hosaka: every one of them had been killed in some horribly cruel way.[p]",
+  "en": "\"Momoyo, Kaho and Hosaka all looked so ugly when they died.[w]So I gave their faces a little touch-up for them.\"[w]Momoyo Hishida, Kaho Yugawa, Professor Hosaka... Every one of them had been murdered in some horribly cruel way.[p]",
   "status": "done",
   "notes": ""
  },
@@ -20733,7 +20733,7 @@
   "label": 73802,
   "msg": "446a04",
   "jp": "「でも俺」[w]黒い髪に天使の輪、[n]細い肩と白い腕と、形のいい頭、[n]ショートカットで細身の後姿が、私に言った。[p]",
-  "en": "\"But you know...\"[w]The halo on the black hair, the slender shoulders and white arms, the nicely shaped head: that slim, short-haired view from behind spoke to me.[p]",
+  "en": "\"But you know...\"[w]A halo of light on his black hair, slender shoulders, pale arms, the neat curve of his head... That slim figure with the short hair spoke to me without turning around.[p]",
   "status": "done",
   "notes": ""
  },
@@ -22207,7 +22207,7 @@
   "label": 74051,
   "msg": "44de80",
   "jp": "㌻[n]『もしも願いが叶うなら、また会いたい』[p]",
-  "en": "'If wishes really came true, I'd want to see them again.'[p]",
+  "en": "'If I could have one wish come true, it would be to see them again.'[p]",
   "status": "done",
   "notes": ""
  },
@@ -29638,7 +29638,7 @@
   "label": 90401,
   "msg": "468304",
   "jp": "そして人の心を失ったまま蘇った安曇くんを[n]私は２度目の死に追いやった……[p]",
-  "en": "Then, when Azumi-kun came back without his human heart, I drove him to his second death...[p]",
+  "en": "Then, when Azumi-kun came back bereft of his humanity, I drove him to his second death...[p]",
   "status": "done",
   "notes": ""
  },
@@ -29902,7 +29902,7 @@
   "label": 90501,
   "msg": "46998c",
   "jp": "私の命と魂を救ってくれたこと、[n]そしてかけがえの無い時をくれたことに、[n]「ありがとう」と……[p]",
-  "en": "For saving my life and my soul, and for giving me a time that nothing can ever replace,[n]\"Thank you\"...[p]",
+  "en": "For saving my life and my soul, and for the irreplaceable time we shared...[n]\"Thank you\"...[p]",
   "status": "done",
   "notes": ""
  },

@@ -5971,7 +5971,7 @@
   "end": "003ca6",
   "box": "keyword",
   "jp": "刑事部機動捜査隊隊長",
-  "en": "Mobile Unit commander",
+  "en": "Mobile Investigation Unit head",
   "status": "done",
   "notes": ""
  },
@@ -9886,7 +9886,7 @@
   "end": "0044da",
   "box": "keyword",
   "jp": "連続猟奇殺人事件",
-  "en": "serial murder case",
+  "en": "grisly serial murder case",
   "status": "done",
   "notes": ""
  },
@@ -9913,7 +9913,7 @@
   "end": "0044e8",
   "box": "keyword",
   "jp": "爆発事故",
-  "en": "explosion",
+  "en": "accidental explosion",
   "status": "done",
   "notes": ""
  },
@@ -11425,7 +11425,7 @@
   "end": "0047ea",
   "box": "keyword",
   "jp": "妄想や幻覚",
-  "en": "delusions",
+  "en": "delusions and hallucinations",
   "status": "done",
   "notes": ""
  },

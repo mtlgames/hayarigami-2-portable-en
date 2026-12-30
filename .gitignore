@@ -31,3 +31,5 @@ evidence/private/
 !docs/release/
 !tools/asm/
 !tools/emu-config/
+# game video, built by tools/movies.py from the disc
+gfx/out/movies/
