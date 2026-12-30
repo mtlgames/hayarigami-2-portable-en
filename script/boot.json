@@ -1,0 +1,5114 @@
+[
+ {
+  "id": "boot:0763e0",
+  "end": "0763f8",
+  "box": "name_prompt",
+  "max": 23,
+  "jp": "入力を中止しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:042d64/042d7c"
+  ]
+ },
+ {
+  "id": "boot:0763f8",
+  "end": "076410",
+  "box": "name_prompt",
+  "max": 23,
+  "jp": "これでよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:042c98/042cb0"
+  ]
+ },
+ {
+  "id": "boot:076410",
+  "end": "076414",
+  "box": "name_prompt",
+  "max": 3,
+  "jp": "亜",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "pair:042fb0/042fb4"
+  ]
+ },
+ {
+  "id": "boot:076590",
+  "end": "076598",
+  "box": "controls",
+  "max": 7,
+  "jp": "ズーム",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0467fc/046810"
+  ]
+ },
+ {
+  "id": "boot:076598",
+  "end": "0765a0",
+  "box": "controls",
+  "max": 7,
+  "jp": "戻る",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0467b0/0467c4"
+  ]
+ },
+ {
+  "id": "boot:0765a0",
+  "end": "0765a8",
+  "box": "controls",
+  "max": 7,
+  "jp": "戻る",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0463dc/0463f0"
+  ]
+ },
+ {
+  "id": "boot:0765a8",
+  "end": "0765b4",
+  "box": "controls",
+  "max": 11,
+  "jp": "キャンセル",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:045f94/045fa8"
+  ]
+ },
+ {
+  "id": "boot:0765b4",
+  "end": "0765c4",
+  "box": "controls",
+  "max": 15,
+  "jp": "オートスキップ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:045f48/045f5c"
+  ]
+ },
+ {
+  "id": "boot:0765c4",
+  "end": "0765d8",
+  "box": "controls",
+  "max": 19,
+  "jp": "選択肢までスキップ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:045efc/045f10"
+  ]
+ },
+ {
+  "id": "boot:0765d8",
+  "end": "0765e8",
+  "box": "controls",
+  "max": 15,
+  "jp": "オートプレイ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:045eb0/045ec4"
+  ]
+ },
+ {
+  "id": "boot:0765e8",
+  "end": "0765f4",
+  "box": "controls",
+  "max": 11,
+  "jp": "バックログ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:045e64/045e78"
+  ]
+ },
+ {
+  "id": "boot:0765f4",
+  "end": "0765fc",
+  "box": "controls",
+  "max": 7,
+  "jp": "実行",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:045420/045430"
+  ]
+ },
+ {
+  "id": "boot:0765fc",
+  "end": "076600",
+  "box": "controls",
+  "max": 3,
+  "jp": "亜",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "pair:0453c0/0453d4"
+  ]
+ },
+ {
+  "id": "boot:076600",
+  "end": "076608",
+  "box": "controls",
+  "max": 7,
+  "jp": "実行",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0453a0/0453a8"
+  ]
+ },
+ {
+  "id": "boot:076608",
+  "end": "07660c",
+  "box": "controls",
+  "max": 3,
+  "jp": "亜",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "pair:045354/04535c"
+  ]
+ },
+ {
+  "id": "boot:0767f0",
+  "end": "0767f8",
+  "box": "screen",
+  "max": 7,
+  "jp": "初期化",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a00c/04a020"
+  ]
+ },
+ {
+  "id": "boot:0767f8",
+  "end": "076804",
+  "box": "screen",
+  "max": 11,
+  "jp": "キャンセル",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:049fc0/049fd4"
+  ]
+ },
+ {
+  "id": "boot:076804",
+  "end": "07680c",
+  "box": "screen",
+  "max": 7,
+  "jp": "決定",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:049f74/049f88"
+  ]
+ },
+ {
+  "id": "boot:07680c",
+  "end": "076828",
+  "box": "screen",
+  "max": 27,
+  "jp": "方向キーで操作して下さい。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:049f28/049f3c"
+  ]
+ },
+ {
+  "id": "boot:076828",
+  "end": "076848",
+  "box": "screen",
+  "max": 31,
+  "jp": "この枠が画面内に収まるように",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:049efc/049f10"
+  ]
+ },
+ {
+  "id": "boot:076848",
+  "end": "076858",
+  "box": "screen",
+  "max": 15,
+  "jp": "画面位置調整",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:049ea4/049eb4"
+  ]
+ },
+ {
+  "id": "boot:0768f8",
+  "end": "076918",
+  "box": "new_music",
+  "max": 31,
+  "jp": "新しい音楽資料が追加されました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04b670/04b684"
+  ]
+ },
+ {
+  "id": "boot:0769f4",
+  "end": "0769fc",
+  "box": "default_name",
+  "max": 7,
+  "jp": "純也",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04cc98/04cca4"
+  ]
+ },
+ {
+  "id": "boot:0769fc",
+  "end": "076a04",
+  "box": "default_name",
+  "max": 7,
+  "jp": "風海",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04cc88/04cc94"
+  ]
+ },
+ {
+  "id": "boot:07dbf0",
+  "end": "07dbf8",
+  "box": "default_name",
+  "max": 7,
+  "jp": "道明寺",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:01cd50/01cd5c",
+   "pair:01cd60/01cd68"
+  ]
+ },
+ {
+  "id": "boot:07dbf8",
+  "end": "07dc00",
+  "box": "default_name",
+  "max": 7,
+  "jp": "秋彦",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:01cdc4/01cdd0",
+   "pair:01cdd4/01cddc"
+  ]
+ },
+ {
+  "id": "boot:07dc00",
+  "end": "07dc08",
+  "box": "default_name",
+  "max": 7,
+  "jp": "風海",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:01ce40/01ce4c"
+  ]
+ },
+ {
+  "id": "boot:07dc08",
+  "end": "07dc10",
+  "box": "default_name",
+  "max": 7,
+  "jp": "純也",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:01ce50/01ce5c"
+  ]
+ },
+ {
+  "id": "boot:07dc10",
+  "end": "07dc14",
+  "box": "default_name",
+  "max": 3,
+  "jp": "亜",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "pair:01dafc/01db04"
+  ]
+ },
+ {
+  "id": "boot:07fb8c",
+  "end": "07fb90",
+  "box": "confirm",
+  "max": 3,
+  "jp": "亜",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "pair:02fc10/02fc1c",
+   "pair:02fc70/02fc7c"
+  ]
+ },
+ {
+  "id": "boot:07fb90",
+  "end": "07fb98",
+  "box": "confirm",
+  "max": 7,
+  "jp": "はい",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:02fa60/02fa64",
+   "pair:02fb1c/02fb28"
+  ]
+ },
+ {
+  "id": "boot:07fb98",
+  "end": "07fba0",
+  "box": "confirm",
+  "max": 7,
+  "jp": "いいえ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:02fbcc/02fbd4",
+   "pair:02fbf8/02fc00",
+   "pair:02fbfc/02fc00"
+  ]
+ },
+ {
+  "id": "boot:07fba0",
+  "end": "07fbb0",
+  "box": "confirm",
+  "max": 15,
+  "jp": "はい　いいえ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:02ff24/02ff2c",
+   "pair:02ff4c/02ff50"
+  ]
+ },
+ {
+  "id": "boot:07fc7c",
+  "end": "07fc84",
+  "box": "scenario_select",
+  "max": 7,
+  "jp": "９９９",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0339a0/0339e0"
+  ]
+ },
+ {
+  "id": "boot:07fc84",
+  "end": "07fc8c",
+  "box": "scenario_select",
+  "max": 7,
+  "jp": "５９",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0339e4/0339f0",
+   "pair:0339f4/033a00"
+  ]
+ },
+ {
+  "id": "boot:07fc8c",
+  "end": "07fc98",
+  "box": "scenario_select",
+  "max": 11,
+  "jp": "%s　%s　%s",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:033aa8/033ab0"
+  ]
+ },
+ {
+  "id": "boot:07fc98",
+  "end": "07fca8",
+  "box": "scenario_select",
+  "max": 15,
+  "jp": "シナリオ選択",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:033ac4/033ac8"
+  ]
+ },
+ {
+  "id": "boot:07fca8",
+  "end": "07fcc0",
+  "box": "scenario_select",
+  "max": 23,
+  "jp": "プレイ時間　%s：%s：%s[lf]",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:033adc/033ae8",
+   "pair:033ae0/033ae8"
+  ]
+ },
+ {
+  "id": "boot:07fcc0",
+  "end": "07fcf4",
+  "box": "scenario_select",
+  "max": 51,
+  "jp": "プレイ時間　%s：%s：%s[lf]シナリオを選択して下さい。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "low:033c50"
+  ]
+ },
+ {
+  "id": "boot:07fd04",
+  "end": "07fd10",
+  "box": "save_slot",
+  "max": 11,
+  "jp": "新規作成",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03507c/035088"
+  ]
+ },
+ {
+  "id": "boot:07fd10",
+  "end": "07fd2c",
+  "box": "save_slot",
+  "max": 27,
+  "jp": "プレイデータが存在しません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0350ac/0350bc"
+  ]
+ },
+ {
+  "id": "boot:07fd2c",
+  "end": "07fd38",
+  "box": "save_slot",
+  "max": 11,
+  "jp": "セーブ位置",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0351ec/035200"
+  ]
+ },
+ {
+  "id": "boot:07fd38",
+  "end": "07fd54",
+  "box": "save_slot",
+  "max": 27,
+  "jp": "プレイデータが壊れています",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0352b4/0352c4"
+  ]
+ },
+ {
+  "id": "boot:07fd54",
+  "end": "07fd64",
+  "box": "save_slot",
+  "max": 15,
+  "jp": "〔システム〕",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0353e0/0353f4"
+  ]
+ },
+ {
+  "id": "boot:07fd64",
+  "end": "07fd70",
+  "box": "save_slot",
+  "max": 11,
+  "jp": "全体既読率",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03540c/035420"
+  ]
+ },
+ {
+  "id": "boot:07fd70",
+  "end": "07fd7c",
+  "box": "save_slot",
+  "max": 11,
+  "jp": "ＤＢ取得率",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:035458/03546c"
+  ]
+ },
+ {
+  "id": "boot:07fd7c",
+  "end": "07fd8c",
+  "box": "save_slot",
+  "max": 15,
+  "jp": "総プレイ時間",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0354a4/0354b8"
+  ]
+ },
+ {
+  "id": "boot:07fd8c",
+  "end": "07fd90",
+  "box": "save_slot",
+  "max": 3,
+  "jp": "：",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0355cc/0355d8",
+   "pair:0355e8/0355f4"
+  ]
+ },
+ {
+  "id": "boot:07fd90",
+  "end": "07fda0",
+  "box": "save_slot",
+  "max": 15,
+  "jp": "破損してます",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03563c/035650"
+  ]
+ },
+ {
+  "id": "boot:07fda0",
+  "end": "07fda4",
+  "box": "save_slot",
+  "max": 3,
+  "jp": "－",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:035668/03567c",
+   "pair:035694/0356a8"
+  ]
+ },
+ {
+  "id": "boot:07fda4",
+  "end": "07fdb8",
+  "box": "save_slot",
+  "max": 19,
+  "jp": "－－：－－：－－",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0356c0/0356d4"
+  ]
+ },
+ {
+  "id": "boot:0808d4",
+  "end": "0808ec",
+  "box": "logic_ui",
+  "max": 23,
+  "jp": "フリーカーソルモード",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03c9e4/03c9f8"
+  ]
+ },
+ {
+  "id": "boot:0808ec",
+  "end": "0808f4",
+  "box": "logic_ui",
+  "max": 7,
+  "jp": "選択",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03ca2c/03ca3c",
+   "pair:03ccc4/03ccd8"
+  ]
+ },
+ {
+  "id": "boot:0808f4",
+  "end": "080904",
+  "box": "logic_ui",
+  "max": 15,
+  "jp": "ズームアウト",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03ca74/03ca88"
+  ]
+ },
+ {
+  "id": "boot:080904",
+  "end": "080910",
+  "box": "logic_ui",
+  "max": 11,
+  "jp": "ズームイン",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03cac0/03cad4"
+  ]
+ },
+ {
+  "id": "boot:080910",
+  "end": "08091c",
+  "box": "logic_ui",
+  "max": 11,
+  "jp": "モード変更",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03cb0c/03cb20",
+   "pair:03cdb4/03cdc8",
+   "pair:03d718/03d72c",
+   "pair:03db60/03db74"
+  ]
+ },
+ {
+  "id": "boot:08091c",
+  "end": "08093c",
+  "box": "logic_ui",
+  "max": 31,
+  "jp": "キーワードスロット選択モード",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03cc78/03cc8c"
+  ]
+ },
+ {
+  "id": "boot:08093c",
+  "end": "080948",
+  "box": "logic_ui",
+  "max": 11,
+  "jp": "前の選択へ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03cd1c/03cd30",
+   "pair:03d680/03d694"
+  ]
+ },
+ {
+  "id": "boot:080948",
+  "end": "080954",
+  "box": "logic_ui",
+  "max": 11,
+  "jp": "次の選択へ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03cd68/03cd7c",
+   "pair:03d6cc/03d6e0"
+  ]
+ },
+ {
+  "id": "boot:080954",
+  "end": "08096c",
+  "box": "logic_ui",
+  "max": 23,
+  "jp": "キーワード選択モード",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03d180/03d194"
+  ]
+ },
+ {
+  "id": "boot:08096c",
+  "end": "080978",
+  "box": "logic_ui",
+  "max": 11,
+  "jp": "選択送り",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03d20c/03d220",
+   "pair:03d258/03d26c",
+   "pair:03dac8/03dadc",
+   "pair:03db14/03db28"
+  ]
+ },
+ {
+  "id": "boot:080978",
+  "end": "080984",
+  "box": "logic_ui",
+  "max": 11,
+  "jp": "解説モード",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03d628/03d63c"
+  ]
+ },
+ {
+  "id": "boot:080984",
+  "end": "080994",
+  "box": "logic_ui",
+  "max": 15,
+  "jp": "キーワード一覧",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03da54/03da68"
+  ]
+ },
+ {
+  "id": "boot:080994",
+  "end": "08099c",
+  "box": "logic_ui",
+  "max": 7,
+  "jp": "確定",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03e258/03e26c"
+  ]
+ },
+ {
+  "id": "boot:08099c",
+  "end": "0809a4",
+  "box": "logic_ui",
+  "max": 7,
+  "jp": "戻る",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03e2ac/03e2c0"
+  ]
+ },
+ {
+  "id": "boot:0809e8",
+  "end": "0809ec",
+  "box": "name_ui",
+  "max": 3,
+  "jp": "亜",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "pair:03f0b0/03f0c0",
+   "pair:03f0ec/03f0f8"
+  ]
+ },
+ {
+  "id": "boot:0809ec",
+  "end": "0809f0",
+  "box": "name_ui",
+  "max": 3,
+  "jp": "※",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:03f3f0/03f3f8"
+  ]
+ },
+ {
+  "id": "boot:0809f0",
+  "end": "080afe",
+  "box": "grid",
+  "jp": "あいうえおはひふへほぁぃぅぇぉばびぶべぼかきくけこぱぴぷぺぽがぎぐげごまみむめもさしすせそやゐゆゑよざじずぜぞゃ㌦ゅ㌦ょたちつてとらりるれろだぢづでどわをん㌦㌦なにぬねのっ㌦㌦㌦㌦",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "pair:042260/042264",
+   "pair:0422d0/0422d4"
+  ]
+ },
+ {
+  "id": "boot:080b00",
+  "end": "080c0e",
+  "box": "grid",
+  "jp": "アイウエオハヒフヘホァィゥェォバビブベボカキクケコパピプペポガギグゲゴマミムメモサシスセソヤ㌦ユ㌦ヨザジズゼゾャ㌦ュ㌦ョタチツテトラリルレロダヂヅデドワヲン㌦㌦ナニヌネノッ㌦ー㌦ヴ",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "pair:04227c/042280",
+   "pair:042300/042304"
+  ]
+ },
+ {
+  "id": "boot:080c10",
+  "end": "080ca6",
+  "box": "grid",
+  "jp": "あいうえおはひふへほかきくけこまみむめもさしすせそや㌦ゆ㌦よたちつてとらりるれろなにぬねのわをん㌦㌦",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "pair:042494/042498",
+   "pair:0424bc/0424c0"
+  ]
+ },
+ {
+  "id": "boot:080cac",
+  "end": "080d33",
+  "box": "grid",
+  "jp": "あぁアァ亜唖娃阿哀愛挨姶逢葵茜穐悪握渥旭葦芦鯵梓圧斡扱宛姐虻飴絢綾鮎或粟袷安庵按暗案闇鞍杏",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083260"
+  ]
+ },
+ {
+  "id": "boot:080d38",
+  "end": "080df5",
+  "box": "grid",
+  "jp": "いぃゐイィ以伊位依偉囲夷委威尉惟意慰易椅為畏異移維緯胃萎衣謂違遺医井亥域育郁磯一壱溢逸稲茨芋鰯允印咽員因姻引飲淫胤蔭院陰隠韻吋",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083268"
+  ]
+ },
+ {
+  "id": "boot:080dfc",
+  "end": "080e5c",
+  "box": "grid",
+  "jp": "うぅウヴゥ右宇烏羽迂雨卯鵜窺丑碓臼渦嘘唄欝蔚鰻姥厩浦瓜閏噂云運雲",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083270"
+  ]
+ },
+ {
+  "id": "boot:080e60",
+  "end": "080f11",
+  "box": "grid",
+  "jp": "えぇゑエェ荏餌叡営嬰影映曳栄永泳洩瑛盈穎頴英衛詠鋭液疫益駅悦謁越閲榎厭円園堰奄宴延怨掩援沿演炎焔煙燕猿縁艶苑薗遠鉛鴛塩",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083278"
+  ]
+ },
+ {
+  "id": "boot:080f18",
+  "end": "080f8d",
+  "box": "grid",
+  "jp": "おぉオォ於汚甥凹央奥往応押旺横欧殴王翁襖鴬鴎黄岡沖荻億屋憶臆桶牡乙俺卸恩温穏音",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083280"
+  ]
+ },
+ {
+  "id": "boot:080f94",
+  "end": "081261",
+  "box": "grid",
+  "jp": "かがカガ下化仮何伽価佳加可嘉夏嫁家寡科暇果架歌河火珂禍禾稼箇花苛茄荷華菓蝦課嘩貨迦過霞蚊俄峨我牙画臥芽蛾賀雅餓駕介会解回塊壊廻快怪悔恢懐戒拐改魁晦械海灰界皆絵芥蟹開階貝凱劾外咳害崖慨概涯碍蓋街該鎧骸浬馨蛙垣柿蛎鈎劃嚇各廓拡撹格核殻獲確穫覚角赫較郭閣隔革学岳楽額顎掛笠樫橿梶鰍潟割喝恰括活渇滑葛褐轄且鰹叶椛樺鞄株兜竃蒲釜鎌噛鴨栢茅萱粥刈苅瓦乾侃冠寒刊勘勧巻喚堪姦完官寛干幹患感慣憾換敢柑桓棺款歓汗漢澗潅環甘監看竿管簡緩缶翰肝艦莞観諌貫還鑑間閑関陥韓館舘丸含岸巌玩癌眼岩翫贋雁頑顔願",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083288"
+  ]
+ },
+ {
+  "id": "boot:081268",
+  "end": "081496",
+  "box": "grid",
+  "jp": "きぎキギ企伎危喜器基奇嬉寄岐希幾忌揮机旗既期棋棄機帰毅気汽畿祈季稀紀徽規記貴起軌輝飢騎鬼亀偽儀妓宜戯技擬欺犠疑祇義蟻誼議掬菊鞠吉吃喫桔橘詰砧杵黍却客脚虐逆丘久仇休及吸宮弓急救朽求汲泣灸球究窮笈級糾給旧牛去居巨拒拠挙渠虚許距鋸漁禦魚亨享京供侠僑兇競共凶協匡卿叫喬境峡強彊怯恐恭挟教橋況狂狭矯胸脅興蕎郷鏡響饗驚仰凝尭暁業局曲極玉桐粁僅勤均巾錦斤欣欽琴禁禽筋緊芹菌衿襟謹近金吟銀",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083290"
+  ]
+ },
+ {
+  "id": "boot:08149c",
+  "end": "081532",
+  "box": "grid",
+  "jp": "くぐクグ九倶句区狗玖矩苦躯駆駈駒具愚虞喰空偶寓遇隅串櫛釧屑屈掘窟沓靴轡窪熊隈粂栗繰桑鍬勲君薫訓群軍郡",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083298"
+  ]
+ },
+ {
+  "id": "boot:081538",
+  "end": "081688",
+  "box": "grid",
+  "jp": "けげケゲ卦袈祁係傾刑兄啓圭珪型契形径恵慶慧憩掲携敬景桂渓畦稽系経継繋罫茎荊蛍計詣警軽頚鶏芸迎鯨劇戟撃激隙桁傑欠決潔穴結血訣月件倹倦健兼券剣喧圏堅嫌建憲懸拳捲検権牽犬献研硯絹県肩見謙賢軒遣鍵険顕験鹸元原厳幻弦減源玄現絃舷言諺限",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0832a0"
+  ]
+ },
+ {
+  "id": "boot:08168c",
+  "end": "08189c",
+  "box": "grid",
+  "jp": "こごコゴ乎個古呼固姑孤己庫弧戸故枯湖狐糊袴股胡菰虎誇跨鈷雇顧鼓五互伍午呉吾娯後御悟梧檎瑚碁語誤護醐乞鯉交佼侯候倖光公功効勾厚口向后喉坑垢好孔孝宏工巧巷幸広庚康弘恒慌抗拘控攻昂晃更杭校梗構江洪浩港溝甲皇硬稿糠紅紘絞綱耕考肯肱腔膏航荒行衡講貢購郊酵鉱砿鋼閤降項香高鴻剛劫号合壕拷濠豪轟麹克刻告国穀酷鵠黒獄漉腰甑忽惚骨狛込此頃今困坤墾婚恨懇昏昆根梱混痕紺艮魂",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0832a8"
+  ]
+ },
+ {
+  "id": "boot:0818a0",
+  "end": "0819fc",
+  "box": "grid",
+  "jp": "さざサザ些佐叉唆嵯左差査沙瑳砂詐鎖裟坐座挫債催再最哉塞妻宰彩才採栽歳済災采犀砕砦祭斎細菜裁載際剤在材罪財冴坂阪堺榊肴咲崎埼碕鷺作削咋搾昨朔柵窄策索錯桜鮭笹匙冊刷察拶撮擦札殺薩雑皐鯖捌錆鮫皿晒三傘参山惨撒散桟燦珊産算纂蚕讃賛酸餐斬暫残",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0832b0"
+  ]
+ },
+ {
+  "id": "boot:081a00",
+  "end": "081eb3",
+  "box": "grid",
+  "jp": "しじシジ仕仔伺使刺司史嗣四士始姉姿子屍市師志思指支孜斯施旨枝止死氏獅祉私糸紙紫肢脂至視詞詩試誌諮資賜雌飼歯事似侍児字寺慈持時次滋治爾璽痔磁示而耳自蒔辞汐鹿式識鴫竺軸宍雫七叱執失嫉室悉湿漆疾質実蔀篠偲柴芝屡蕊縞舎写射捨赦斜煮社紗者謝車遮蛇邪借勺尺杓灼爵酌釈錫若寂弱惹主取守手朱殊狩珠種腫趣酒首儒受呪寿授樹綬需囚収周宗就州修愁拾洲秀秋終繍習臭舟蒐衆襲讐蹴輯週酋酬集醜什住充十従戎柔汁渋獣縦重銃叔夙宿淑祝縮粛塾熟出術述俊峻春瞬竣舜駿准循旬楯殉淳準潤盾純巡遵醇順処初所暑曙渚庶緒署書薯藷諸助叙女序徐恕鋤除傷償勝匠升召哨商唱嘗奨妾娼宵将小少尚庄床廠彰承抄招掌捷昇昌昭晶松梢樟樵沼消渉湘焼焦照症省硝礁祥称章笑粧紹肖菖蒋蕉衝裳訟証詔詳象賞醤鉦鍾鐘障鞘上丈丞乗冗剰城場壌嬢常情擾条杖浄状畳穣蒸譲醸錠嘱埴飾拭植殖燭織職色触食蝕辱尻伸信侵唇娠寝審心慎振新晋森榛浸深申疹真神秦紳臣芯薪親診身辛進針震人仁刃塵壬尋甚尽腎訊迅陣靭",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0832b8"
+  ]
+ },
+ {
+  "id": "boot:081eb8",
+  "end": "081f3c",
+  "box": "grid",
+  "jp": "すずスズ笥諏須酢図厨逗吹垂帥推水炊睡粋翠衰遂酔錐錘随瑞髄崇嵩数枢趨雛据杉椙菅頗雀裾澄摺寸",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0832c0"
+  ]
+ },
+ {
+  "id": "boot:081f40",
+  "end": "0820a5",
+  "box": "grid",
+  "jp": "せぜセゼ世瀬畝是凄制勢姓征性成政整星晴棲栖正清牲生盛精聖声製西誠誓請逝醒青静斉税脆隻席惜戚斥昔析石積籍績脊責赤跡蹟碩切拙接摂折設窃節説雪絶舌蝉仙先千占宣専尖川戦扇撰栓栴泉浅洗染潜煎煽旋穿箭線繊羨腺舛船薦詮賎践選遷銭銑閃鮮前善漸然全禅繕膳糎",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0832c8"
+  ]
+ },
+ {
+  "id": "boot:0820ac",
+  "end": "0821e1",
+  "box": "grid",
+  "jp": "そぞソゾ噌塑岨措曾曽楚狙疏疎礎祖租粗素組蘇訴阻遡鼠僧創双叢倉喪壮奏爽宋層匝惣想捜掃挿掻操早曹巣槍槽漕燥争痩相窓糟総綜聡草荘葬蒼藻装走送遭鎗霜騒像増憎臓蔵贈造促側則即息捉束測足速俗属賊族続卒袖其揃存孫尊損村遜",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0832d0"
+  ]
+ },
+ {
+  "id": "boot:0821e8",
+  "end": "08233b",
+  "box": "grid",
+  "jp": "ただタダ他多太汰詑唾堕妥惰打柁舵楕陀駄騨体堆対耐岱帯待怠態戴替泰滞胎腿苔袋貸退逮隊黛鯛代台大第醍題鷹滝瀧卓啄宅托択拓沢濯琢託鐸濁諾茸凧蛸只叩但達辰奪脱巽竪辿棚谷狸鱈樽誰丹単嘆坦担探旦歎淡湛炭短端箪綻耽胆蛋誕鍛団壇弾断暖檀段男談",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0832d8"
+  ]
+ },
+ {
+  "id": "boot:082340",
+  "end": "08244e",
+  "box": "grid",
+  "jp": "ちぢチヂ値知地弛恥智池痴稚置致蜘遅馳築畜竹筑蓄逐秩窒茶嫡着中仲宙忠抽昼柱注虫衷註酎鋳駐樗瀦猪苧著貯丁兆凋喋寵帖帳庁弔張彫徴懲挑暢朝潮牒町眺聴脹腸蝶調諜超跳銚長頂鳥勅捗直朕沈珍賃鎮陳",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0832e0"
+  ]
+ },
+ {
+  "id": "boot:082454",
+  "end": "0824bd",
+  "box": "grid",
+  "jp": "つづっツヅッ津墜椎槌追鎚痛通塚栂掴槻佃漬柘辻蔦綴鍔椿潰坪壷嬬紬爪吊釣鶴",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0832e8"
+  ]
+ },
+ {
+  "id": "boot:0824c4",
+  "end": "082596",
+  "box": "grid",
+  "jp": "てでテデ亭低停偵剃貞呈堤定帝底庭廷弟悌抵挺提梯汀碇禎程締艇訂諦蹄逓邸鄭釘鼎泥摘擢敵滴的笛適鏑溺哲徹撤轍迭鉄典填天展店添纏甜貼転顛点伝殿澱田電",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0832f0"
+  ]
+ },
+ {
+  "id": "boot:08259c",
+  "end": "082710",
+  "box": "grid",
+  "jp": "とどトド兎吐堵塗妬屠徒斗杜渡登菟賭途都鍍砥砺努度土奴怒倒党冬凍刀唐塔塘套宕島嶋悼投搭東桃梼棟盗淘湯涛灯燈当痘祷等答筒糖統到董蕩藤討謄豆踏逃透鐙陶頭騰闘働動同堂導憧撞洞瞳童胴萄道銅峠鴇匿得徳涜特督禿篤毒独読栃橡凸突椴届鳶苫寅酉瀞噸屯惇敦沌豚遁頓呑曇鈍",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0832f8"
+  ]
+ },
+ {
+  "id": "boot:082714",
+  "end": "082753",
+  "box": "grid",
+  "jp": "なナ奈那内乍凪薙謎灘捺鍋楢馴縄畷南楠軟難汝",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083300"
+  ]
+ },
+ {
+  "id": "boot:082758",
+  "end": "082797",
+  "box": "grid",
+  "jp": "にニ二尼弐迩匂賑肉虹廿日乳入如尿韮任妊忍認",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083308"
+  ]
+ },
+ {
+  "id": "boot:08279c",
+  "end": "0827a5",
+  "box": "grid",
+  "jp": "ぬヌ濡",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083310"
+  ]
+ },
+ {
+  "id": "boot:0827ac",
+  "end": "0827d6",
+  "box": "grid",
+  "jp": "ねネ禰祢寧葱猫熱年念捻撚燃粘",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083318"
+  ]
+ },
+ {
+  "id": "boot:0827dc",
+  "end": "08280c",
+  "box": "grid",
+  "jp": "のノ乃廼之埜嚢悩濃納能脳膿農覗蚤",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083320"
+  ]
+ },
+ {
+  "id": "boot:082810",
+  "end": "082984",
+  "box": "grid",
+  "jp": "はばぱハバパ巴把播覇杷波派琶破婆罵芭馬俳廃拝排敗杯盃牌背肺輩配倍培媒梅楳煤狽買売賠陪這蝿秤矧萩伯剥博拍柏泊白箔粕舶薄迫曝漠爆縛莫駁麦函箱硲箸肇筈櫨幡肌畑畠八鉢溌発醗髪伐罰抜筏閥鳩噺塙蛤隼伴判半反叛帆搬斑板氾汎版犯班畔繁般藩販範釆煩頒飯挽晩番盤磐蕃蛮",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083328"
+  ]
+ },
+ {
+  "id": "boot:082988",
+  "end": "082a9f",
+  "box": "grid",
+  "jp": "ひびぴヒビピ匪卑否妃庇彼悲扉批披斐比泌疲皮碑秘緋罷肥被誹費避非飛樋簸備尾微枇毘琵眉美鼻柊稗匹疋髭彦膝菱肘弼必畢筆逼桧姫媛紐百謬俵彪標氷漂瓢票表評豹廟描病秒苗錨鋲蒜蛭鰭品彬斌浜瀕貧賓頻敏瓶",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083330"
+  ]
+ },
+ {
+  "id": "boot:082aa4",
+  "end": "082b82",
+  "box": "grid",
+  "jp": "ふぶぷフブプ不付埠夫婦富冨布府怖扶敷斧普浮父符腐膚芙譜負賦赴阜附侮撫武舞葡蕪部封楓風葺蕗伏副復幅服福腹複覆淵弗払沸仏物鮒分吻噴墳憤扮焚奮粉糞紛雰文聞",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083338"
+  ]
+ },
+ {
+  "id": "boot:082b88",
+  "end": "082c03",
+  "box": "grid",
+  "jp": "へべぺヘベペ丙併兵塀幣平弊柄並蔽閉陛米頁僻壁癖碧別瞥蔑箆偏変片篇編辺返遍便勉娩弁鞭",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083340"
+  ]
+ },
+ {
+  "id": "boot:082c08",
+  "end": "082d3d",
+  "box": "grid",
+  "jp": "ほぼぽホボポ保舗鋪圃捕歩甫補輔穂募墓慕戊暮母簿菩倣俸包呆報奉宝峰峯崩庖抱捧放方朋法泡烹砲縫胞芳萌蓬蜂褒訪豊邦鋒飽鳳鵬乏亡傍剖坊妨帽忘忙房暴望某棒冒紡肪膨謀貌貿鉾防吠頬北僕卜墨撲朴牧睦穆釦勃没殆堀幌奔本翻凡盆",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083348"
+  ]
+ },
+ {
+  "id": "boot:082d44",
+  "end": "082dad",
+  "box": "grid",
+  "jp": "まマ摩磨魔麻埋妹昧枚毎哩槙幕膜枕鮪柾鱒桝亦俣又抹末沫迄侭繭麿万慢満漫蔓",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083350"
+  ]
+ },
+ {
+  "id": "boot:082db4",
+  "end": "082dea",
+  "box": "grid",
+  "jp": "みミ味未魅巳箕岬密蜜湊蓑稔脈妙粍民眠",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083358"
+  ]
+ },
+ {
+  "id": "boot:082df0",
+  "end": "082e14",
+  "box": "grid",
+  "jp": "むム務夢無牟矛霧鵡椋婿娘",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083360"
+  ]
+ },
+ {
+  "id": "boot:082e18",
+  "end": "082e51",
+  "box": "grid",
+  "jp": "めメ冥名命明盟迷銘鳴姪牝滅免棉綿緬面麺",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083368"
+  ]
+ },
+ {
+  "id": "boot:082e58",
+  "end": "082eaf",
+  "box": "grid",
+  "jp": "もモ摸模茂妄孟毛猛盲網耗蒙儲木黙目杢勿餅尤戻籾貰問悶紋門匁",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083370"
+  ]
+ },
+ {
+  "id": "boot:082eb4",
+  "end": "082ef9",
+  "box": "grid",
+  "jp": "やゃヤャ也冶夜爺耶野弥矢厄役約薬訳躍靖柳薮鑓簗",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083378"
+  ]
+ },
+ {
+  "id": "boot:082f00",
+  "end": "082f6c",
+  "box": "grid",
+  "jp": "ゆゅユュ愉愈油癒諭輸唯佑優勇友宥幽悠憂揖有柚湧涌猶猷由祐裕誘遊邑郵雄融夕",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083380"
+  ]
+ },
+ {
+  "id": "boot:082f70",
+  "end": "082ff4",
+  "box": "grid",
+  "jp": "よょヨョ予余与誉輿預傭幼妖容庸揚揺擁曜楊様洋溶熔用窯羊耀葉蓉要謡踊遥陽養慾抑欲沃浴翌翼淀",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083388"
+  ]
+ },
+ {
+  "id": "boot:082ff8",
+  "end": "083037",
+  "box": "grid",
+  "jp": "らラ羅螺裸来莱頼雷洛絡落酪乱卵嵐欄濫藍蘭覧",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083390"
+  ]
+ },
+ {
+  "id": "boot:08303c",
+  "end": "083108",
+  "box": "grid",
+  "jp": "りリ利吏履李梨理璃痢裏裡里離陸律率立葎掠略劉流溜琉留硫粒隆竜龍侶慮旅虜了亮僚両凌寮料梁涼猟療瞭稜糧良諒遼量陵領力緑倫厘林淋燐琳臨輪隣鱗麟",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:083398"
+  ]
+ },
+ {
+  "id": "boot:08310c",
+  "end": "083121",
+  "box": "grid",
+  "jp": "るル瑠塁涙累類",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0833a0"
+  ]
+ },
+ {
+  "id": "boot:083128",
+  "end": "083191",
+  "box": "grid",
+  "jp": "れレ令伶例冷励嶺怜玲礼苓鈴隷零霊麗齢暦歴列劣烈裂廉恋憐漣煉簾練聯蓮連錬",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0833a8"
+  ]
+ },
+ {
+  "id": "boot:083198",
+  "end": "0831f5",
+  "box": "grid",
+  "jp": "ろロ呂魯櫓炉賂路露労婁廊弄朗楼榔浪漏牢狼篭老聾蝋郎六麓禄肋録論",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0833b0"
+  ]
+ },
+ {
+  "id": "boot:0831fc",
+  "end": "08323b",
+  "box": "grid",
+  "jp": "わワ倭和話歪賄脇惑枠鷲亙亘鰐詫藁蕨椀湾碗腕",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0833b8"
+  ]
+ },
+ {
+  "id": "boot:083240",
+  "end": "083246",
+  "box": "grid",
+  "jp": "をヲ",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0833c0"
+  ]
+ },
+ {
+  "id": "boot:08324c",
+  "end": "083258",
+  "box": "grid",
+  "jp": "んン々ー",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "ptr:0833c8"
+  ]
+ },
+ {
+  "id": "boot:0833d0",
+  "end": "0834c0",
+  "box": "grid",
+  "jp": "１２３４５６７８９０ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ㌦㌦㌦㌦ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ㌦㌦㌦㌦－㌦㌦㌦㌦㌦㌦㌦㌦㌦",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "pair:042fec/042ff0",
+   "pair:043014/043018"
+  ]
+ },
+ {
+  "id": "boot:0834f0",
+  "end": "0834f8",
+  "box": "name_tab",
+  "max": 7,
+  "jp": "かな",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:083510"
+  ]
+ },
+ {
+  "id": "boot:0834f8",
+  "end": "083500",
+  "box": "name_tab",
+  "max": 7,
+  "jp": "カナ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:083514"
+  ]
+ },
+ {
+  "id": "boot:083500",
+  "end": "083508",
+  "box": "name_tab",
+  "max": 7,
+  "jp": "英数",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:083518"
+  ]
+ },
+ {
+  "id": "boot:083508",
+  "end": "083510",
+  "box": "name_tab",
+  "max": 7,
+  "jp": "漢字",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:08351c"
+  ]
+ },
+ {
+  "id": "boot:083520",
+  "end": "083524",
+  "box": "name_ui",
+  "max": 3,
+  "jp": "＊",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:041ba8/041bd4",
+   "pair:041bc4/041bd4"
+  ]
+ },
+ {
+  "id": "boot:083524",
+  "end": "08352c",
+  "box": "name_ui",
+  "max": 7,
+  "jp": "中止",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:041eb4/041ec4",
+   "pair:041ef8/041f08"
+  ]
+ },
+ {
+  "id": "boot:08352c",
+  "end": "083534",
+  "box": "name_ui",
+  "max": 7,
+  "jp": "決定",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:041f38/041f48"
+  ]
+ },
+ {
+  "id": "boot:083534",
+  "end": "08353c",
+  "box": "name_ui",
+  "max": 7,
+  "jp": "戻る",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:041f84/041f98",
+   "pair:041f88/041f98"
+  ]
+ },
+ {
+  "id": "boot:08353c",
+  "end": "083544",
+  "box": "name_ui",
+  "max": 7,
+  "jp": "削除",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "low:041fbc"
+  ]
+ },
+ {
+  "id": "boot:083544",
+  "end": "08354c",
+  "box": "name_ui",
+  "max": 7,
+  "jp": "入力",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:041fec/041ffc"
+  ]
+ },
+ {
+  "id": "boot:08354c",
+  "end": "083550",
+  "box": "name_ui",
+  "max": 3,
+  "jp": "亜",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "pair:042148/042150",
+   "pair:042418/04241c",
+   "pair:042628/04262c",
+   "pair:0426b8/0426bc"
+  ]
+ },
+ {
+  "id": "boot:083550",
+  "end": "083558",
+  "box": "name_ui",
+  "max": 7,
+  "jp": "初期値",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:042364/042374"
+  ]
+ },
+ {
+  "id": "boot:083558",
+  "end": "08355c",
+  "box": "name_ui",
+  "max": 3,
+  "jp": "　",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "pair:04267c/04268c"
+  ]
+ },
+ {
+  "id": "boot:08355c",
+  "end": "083564",
+  "box": "name_ui",
+  "max": 7,
+  "jp": "%s　%s",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0432e0/0432e8"
+  ]
+ },
+ {
+  "id": "boot:083564",
+  "end": "083570",
+  "box": "menu_heading",
+  "max": 11,
+  "jp": "タイトル",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:043324/043330"
+  ]
+ },
+ {
+  "id": "boot:083570",
+  "end": "083588",
+  "box": "menu_heading",
+  "max": 23,
+  "jp": "㊤㊥㊦流行り神２㊤㊥㊦",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:043338/043344"
+  ]
+ },
+ {
+  "id": "boot:083588",
+  "end": "083598",
+  "box": "menu_heading",
+  "max": 15,
+  "jp": "シナリオ選択",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:043364/043370"
+  ]
+ },
+ {
+  "id": "boot:083598",
+  "end": "0835b4",
+  "box": "menu_heading",
+  "max": 27,
+  "jp": "㊤㊥㊦シナリオ選択中㊤㊥㊦",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:043378/043384"
+  ]
+ },
+ {
+  "id": "boot:0835b4",
+  "end": "0835c4",
+  "box": "menu_item",
+  "max": 15,
+  "jp": "セーブ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:044640/044644"
+  ]
+ },
+ {
+  "id": "boot:0835cc",
+  "end": "0835dc",
+  "box": "menu_item",
+  "max": 15,
+  "jp": "ロード",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "table:0835b4+24"
+  ]
+ },
+ {
+  "id": "boot:0835e4",
+  "end": "0835f4",
+  "box": "menu_item",
+  "max": 15,
+  "jp": "データ削除",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "table:0835b4+48"
+  ]
+ },
+ {
+  "id": "boot:0835fc",
+  "end": "08360c",
+  "box": "menu_item",
+  "max": 15,
+  "jp": "オプション",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "table:0835b4+72"
+  ]
+ },
+ {
+  "id": "boot:083614",
+  "end": "083624",
+  "box": "menu_item",
+  "max": 15,
+  "jp": "データベース",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "table:0835b4+96"
+  ]
+ },
+ {
+  "id": "boot:08362c",
+  "end": "08363c",
+  "box": "menu_item",
+  "max": 15,
+  "jp": "氏名変更",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "table:0835b4+120"
+  ]
+ },
+ {
+  "id": "boot:083644",
+  "end": "083654",
+  "box": "menu_item",
+  "max": 15,
+  "jp": "推理ロジック",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "table:0835b4+144"
+  ]
+ },
+ {
+  "id": "boot:08365c",
+  "end": "08366c",
+  "box": "menu_item",
+  "max": 15,
+  "jp": "タイトル画面",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "table:0835b4+168"
+  ]
+ },
+ {
+  "id": "boot:083674",
+  "end": "083684",
+  "box": "menu_item",
+  "max": 15,
+  "jp": "シナリオ選択",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "table:0835b4+192"
+  ]
+ },
+ {
+  "id": "boot:08368c",
+  "end": "08369c",
+  "box": "menu_item",
+  "max": 15,
+  "jp": "戻る",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "table:0835b4+216"
+  ]
+ },
+ {
+  "id": "boot:0836a4",
+  "end": "0836b0",
+  "box": "menu_prompt",
+  "max": 11,
+  "jp": "苗字の変更",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0449d4/0449dc"
+  ]
+ },
+ {
+  "id": "boot:0836b0",
+  "end": "0836b8",
+  "box": "menu_prompt",
+  "max": 7,
+  "jp": "風海",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0449e8/0449f0"
+  ]
+ },
+ {
+  "id": "boot:0836b8",
+  "end": "0836c4",
+  "box": "menu_prompt",
+  "max": 11,
+  "jp": "名前の変更",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:044a7c/044a84"
+  ]
+ },
+ {
+  "id": "boot:0836c4",
+  "end": "0836cc",
+  "box": "menu_prompt",
+  "max": 7,
+  "jp": "純也",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:044a90/044a98"
+  ]
+ },
+ {
+  "id": "boot:0836cc",
+  "end": "0836d0",
+  "box": "menu_prompt",
+  "max": 3,
+  "jp": "㌻",
+  "en": "",
+  "status": "data",
+  "notes": "",
+  "refs": [
+   "pair:044b54/044b60"
+  ]
+ },
+ {
+  "id": "boot:0836d0",
+  "end": "0836e8",
+  "box": "menu_prompt",
+  "max": 23,
+  "jp": "㌻でよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:044b7c/044b88"
+  ]
+ },
+ {
+  "id": "boot:0836e8",
+  "end": "083704",
+  "box": "menu_prompt",
+  "max": 27,
+  "jp": "シナリオ選択画面へ戻ります",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:044cd4/044cf4",
+   "pair:044cdc/044cf4"
+  ]
+ },
+ {
+  "id": "boot:083704",
+  "end": "08371c",
+  "box": "menu_prompt",
+  "max": 23,
+  "jp": "タイトル画面へ戻ります",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "low:044d30"
+  ]
+ },
+ {
+  "id": "boot:08395c",
+  "end": "083960",
+  "box": "database_ui",
+  "max": 3,
+  "jp": "０",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:048454/048464",
+   "pair:048478/04847c"
+  ]
+ },
+ {
+  "id": "boot:083960",
+  "end": "083964",
+  "box": "database_ui",
+  "max": 3,
+  "jp": "１",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04849c/0484ac",
+   "pair:0484c0/0484c4"
+  ]
+ },
+ {
+  "id": "boot:083964",
+  "end": "083968",
+  "box": "database_ui",
+  "max": 3,
+  "jp": "２",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0484e4/0484f4",
+   "pair:048508/04850c"
+  ]
+ },
+ {
+  "id": "boot:083968",
+  "end": "08396c",
+  "box": "database_ui",
+  "max": 3,
+  "jp": "３",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04852c/04853c",
+   "pair:048550/048554"
+  ]
+ },
+ {
+  "id": "boot:08396c",
+  "end": "083970",
+  "box": "database_ui",
+  "max": 3,
+  "jp": "４",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:048574/048584",
+   "pair:048598/04859c"
+  ]
+ },
+ {
+  "id": "boot:083970",
+  "end": "083974",
+  "box": "database_ui",
+  "max": 3,
+  "jp": "５",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0485bc/0485cc",
+   "pair:0485e0/0485e4"
+  ]
+ },
+ {
+  "id": "boot:083974",
+  "end": "083978",
+  "box": "database_ui",
+  "max": 3,
+  "jp": "６",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:048604/048614",
+   "pair:048628/04862c"
+  ]
+ },
+ {
+  "id": "boot:083978",
+  "end": "08397c",
+  "box": "database_ui",
+  "max": 3,
+  "jp": "７",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04864c/04865c",
+   "pair:048670/048674"
+  ]
+ },
+ {
+  "id": "boot:08397c",
+  "end": "083980",
+  "box": "database_ui",
+  "max": 3,
+  "jp": "８",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:048694/0486a4",
+   "pair:0486b8/0486bc"
+  ]
+ },
+ {
+  "id": "boot:083980",
+  "end": "083984",
+  "box": "database_ui",
+  "max": 3,
+  "jp": "９",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0486dc/0486ec",
+   "pair:048700/048704"
+  ]
+ },
+ {
+  "id": "boot:083984",
+  "end": "083990",
+  "box": "database_ui",
+  "max": 11,
+  "jp": "Ｆｉｌｅ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:048794/0487a8"
+  ]
+ },
+ {
+  "id": "boot:083990",
+  "end": "083998",
+  "box": "database_ui",
+  "max": 7,
+  "jp": "Ｎｏ．",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0487c0/0487d4"
+  ]
+ },
+ {
+  "id": "boot:083998",
+  "end": "0839a0",
+  "box": "database_ui",
+  "max": 7,
+  "jp": "不明",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:048898/0488ac"
+  ]
+ },
+ {
+  "id": "boot:0839a0",
+  "end": "0839a8",
+  "box": "database_ui",
+  "max": 7,
+  "jp": "未取得",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0488c4/0488dc"
+  ]
+ },
+ {
+  "id": "boot:0839b0",
+  "end": "0839b8",
+  "box": "shortcut",
+  "max": 7,
+  "jp": "セーブ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:083a48"
+  ]
+ },
+ {
+  "id": "boot:0839b8",
+  "end": "0839c0",
+  "box": "shortcut",
+  "max": 7,
+  "jp": "ロード",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:083a4c"
+  ]
+ },
+ {
+  "id": "boot:0839c0",
+  "end": "0839cc",
+  "box": "shortcut",
+  "max": 11,
+  "jp": "データ削除",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:083a50"
+  ]
+ },
+ {
+  "id": "boot:0839cc",
+  "end": "0839dc",
+  "box": "shortcut",
+  "max": 15,
+  "jp": "データベース",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:083a54"
+  ]
+ },
+ {
+  "id": "boot:0839dc",
+  "end": "0839ec",
+  "box": "shortcut",
+  "max": 15,
+  "jp": "推理ロジック",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:083a58"
+  ]
+ },
+ {
+  "id": "boot:0839ec",
+  "end": "0839fc",
+  "box": "shortcut",
+  "max": 15,
+  "jp": "オートスキップ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:083a5c"
+  ]
+ },
+ {
+  "id": "boot:0839fc",
+  "end": "083a0c",
+  "box": "shortcut",
+  "max": 15,
+  "jp": "オートプレイ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:083a60"
+  ]
+ },
+ {
+  "id": "boot:083a0c",
+  "end": "083a18",
+  "box": "shortcut",
+  "max": 11,
+  "jp": "バックログ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:083a64"
+  ]
+ },
+ {
+  "id": "boot:083a18",
+  "end": "083a2c",
+  "box": "shortcut",
+  "max": 19,
+  "jp": "メッセージパネル",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:083a68"
+  ]
+ },
+ {
+  "id": "boot:083a2c",
+  "end": "083a38",
+  "box": "shortcut",
+  "max": 11,
+  "jp": "分岐ツリー",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:083a6c"
+  ]
+ },
+ {
+  "id": "boot:083a38",
+  "end": "083a48",
+  "box": "shortcut",
+  "max": 15,
+  "jp": "次の選択肢へ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:083a70"
+  ]
+ },
+ {
+  "id": "boot:083b08",
+  "end": "083b0c",
+  "box": "coordinates",
+  "max": 3,
+  "jp": "０",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a140/04a14c"
+  ]
+ },
+ {
+  "id": "boot:083b0c",
+  "end": "083b10",
+  "box": "coordinates",
+  "max": 3,
+  "jp": "１",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a164/04a170"
+  ]
+ },
+ {
+  "id": "boot:083b10",
+  "end": "083b14",
+  "box": "coordinates",
+  "max": 3,
+  "jp": "２",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a188/04a194"
+  ]
+ },
+ {
+  "id": "boot:083b14",
+  "end": "083b18",
+  "box": "coordinates",
+  "max": 3,
+  "jp": "３",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a1ac/04a1b8"
+  ]
+ },
+ {
+  "id": "boot:083b18",
+  "end": "083b1c",
+  "box": "coordinates",
+  "max": 3,
+  "jp": "４",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a1d0/04a1dc"
+  ]
+ },
+ {
+  "id": "boot:083b1c",
+  "end": "083b20",
+  "box": "coordinates",
+  "max": 3,
+  "jp": "５",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a1f4/04a200"
+  ]
+ },
+ {
+  "id": "boot:083b20",
+  "end": "083b24",
+  "box": "coordinates",
+  "max": 3,
+  "jp": "６",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a218/04a224"
+  ]
+ },
+ {
+  "id": "boot:083b24",
+  "end": "083b28",
+  "box": "coordinates",
+  "max": 3,
+  "jp": "７",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a23c/04a248"
+  ]
+ },
+ {
+  "id": "boot:083b28",
+  "end": "083b2c",
+  "box": "coordinates",
+  "max": 3,
+  "jp": "８",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a260/04a26c"
+  ]
+ },
+ {
+  "id": "boot:083b2c",
+  "end": "083b30",
+  "box": "coordinates",
+  "max": 3,
+  "jp": "９",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a284/04a290"
+  ]
+ },
+ {
+  "id": "boot:083b30",
+  "end": "083b38",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "１０",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a2a8/04a2b4"
+  ]
+ },
+ {
+  "id": "boot:083b38",
+  "end": "083b40",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "１１",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a2cc/04a2d8"
+  ]
+ },
+ {
+  "id": "boot:083b40",
+  "end": "083b48",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "１２",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a2f0/04a2fc"
+  ]
+ },
+ {
+  "id": "boot:083b48",
+  "end": "083b50",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "１３",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a314/04a320"
+  ]
+ },
+ {
+  "id": "boot:083b50",
+  "end": "083b58",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "１４",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a338/04a344"
+  ]
+ },
+ {
+  "id": "boot:083b58",
+  "end": "083b60",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "１５",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a35c/04a368"
+  ]
+ },
+ {
+  "id": "boot:083b60",
+  "end": "083b68",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "１６",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a380/04a38c"
+  ]
+ },
+ {
+  "id": "boot:083b68",
+  "end": "083b70",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "１７",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a3a4/04a3b0"
+  ]
+ },
+ {
+  "id": "boot:083b70",
+  "end": "083b78",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "１８",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a3c8/04a3d4"
+  ]
+ },
+ {
+  "id": "boot:083b78",
+  "end": "083b80",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "１９",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a3ec/04a3f8"
+  ]
+ },
+ {
+  "id": "boot:083b80",
+  "end": "083b88",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "２０",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a410/04a41c"
+  ]
+ },
+ {
+  "id": "boot:083b88",
+  "end": "083b90",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "２１",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a434/04a440"
+  ]
+ },
+ {
+  "id": "boot:083b90",
+  "end": "083b98",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "２２",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a458/04a464"
+  ]
+ },
+ {
+  "id": "boot:083b98",
+  "end": "083ba0",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "２３",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a47c/04a488"
+  ]
+ },
+ {
+  "id": "boot:083ba0",
+  "end": "083ba8",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "２４",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a4a0/04a4ac"
+  ]
+ },
+ {
+  "id": "boot:083ba8",
+  "end": "083bb0",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "２５",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a4c4/04a4d0"
+  ]
+ },
+ {
+  "id": "boot:083bb0",
+  "end": "083bb8",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "２６",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a4e8/04a4f4"
+  ]
+ },
+ {
+  "id": "boot:083bb8",
+  "end": "083bc0",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "２７",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a50c/04a518"
+  ]
+ },
+ {
+  "id": "boot:083bc0",
+  "end": "083bc8",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "２８",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a530/04a53c"
+  ]
+ },
+ {
+  "id": "boot:083bc8",
+  "end": "083bd0",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "２９",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a554/04a560"
+  ]
+ },
+ {
+  "id": "boot:083bd0",
+  "end": "083bd8",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "３０",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a578/04a584"
+  ]
+ },
+ {
+  "id": "boot:083bd8",
+  "end": "083be0",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "３１",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a59c/04a5a8"
+  ]
+ },
+ {
+  "id": "boot:083be0",
+  "end": "083be8",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "３２",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a5c0/04a5cc"
+  ]
+ },
+ {
+  "id": "boot:083be8",
+  "end": "083bf0",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "Ｘ座標",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a67c/04a694"
+  ]
+ },
+ {
+  "id": "boot:083bf0",
+  "end": "083bf8",
+  "box": "coordinates",
+  "max": 7,
+  "jp": "Ｙ座標",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a6b0/04a6bc"
+  ]
+ },
+ {
+  "id": "boot:083bf8",
+  "end": "083bfc",
+  "box": "coordinates",
+  "max": 3,
+  "jp": "－",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a6dc/04a6ec",
+   "pair:04a768/04a778"
+  ]
+ },
+ {
+  "id": "boot:083bfc",
+  "end": "083c00",
+  "box": "coordinates",
+  "max": 3,
+  "jp": "±",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:04a714/04a724",
+   "pair:04a7a0/04a7b0"
+  ]
+ },
+ {
+  "id": "boot:084768",
+  "end": "084790",
+  "box": "savedata",
+  "max": 39,
+  "jp": "流行り神２ＰＯＲＴＡＢＬＥ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:084790"
+  ]
+ },
+ {
+  "id": "boot:084794",
+  "end": "0847b8",
+  "box": "savedata",
+  "max": 35,
+  "jp": "既読率 %d％　取得率 %d％",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:0847b8"
+  ]
+ },
+ {
+  "id": "boot:0847bc",
+  "end": "084860",
+  "box": "savedata",
+  "max": 163,
+  "jp": "システムデータに保存される情報は、[lf]オプション設定、データベース取得率、[lf]既読率、その他共通フラグになります。[lf]",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:084860"
+  ]
+ },
+ {
+  "id": "boot:084868",
+  "end": "084898",
+  "box": "save_dialog",
+  "max": 47,
+  "jp": "メモリースティック㌣が差し込まれていません。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d2e8"
+  ]
+ },
+ {
+  "id": "boot:084898",
+  "end": "0848c0",
+  "box": "save_dialog",
+  "max": 39,
+  "jp": "本タイトルのデータをセーブするには、",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d2ec",
+   "ptr:07d2fc"
+  ]
+ },
+ {
+  "id": "boot:0848c0",
+  "end": "0848e8",
+  "box": "save_dialog",
+  "max": 39,
+  "jp": "５７６ＫＢ以上の空き容量が必要です。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d2f0"
+  ]
+ },
+ {
+  "id": "boot:0848e8",
+  "end": "084908",
+  "box": "save_dialog",
+  "max": 31,
+  "jp": "このままゲームを開始しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d2f4",
+   "ptr:07d314"
+  ]
+ },
+ {
+  "id": "boot:084908",
+  "end": "084938",
+  "box": "save_dialog",
+  "max": 47,
+  "jp": "メモリースティック㌣の空き容量が足りません。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d2f8"
+  ]
+ },
+ {
+  "id": "boot:084938",
+  "end": "084960",
+  "box": "save_dialog",
+  "max": 39,
+  "jp": "あと%sＫＢ以上の空き容量が必要です。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d300"
+  ]
+ },
+ {
+  "id": "boot:084960",
+  "end": "08497c",
+  "box": "save_dialog",
+  "max": 27,
+  "jp": "他のデータを削除しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d304"
+  ]
+ },
+ {
+  "id": "boot:08497c",
+  "end": "084998",
+  "box": "save_dialog",
+  "max": 27,
+  "jp": "メモリースティック㌣内の",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d308"
+  ]
+ },
+ {
+  "id": "boot:084998",
+  "end": "0849b8",
+  "box": "save_dialog",
+  "max": 31,
+  "jp": "システムデータが壊れてた為、",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d30c"
+  ]
+ },
+ {
+  "id": "boot:0849b8",
+  "end": "0849e0",
+  "box": "save_dialog",
+  "max": 39,
+  "jp": "システムデータの読み込みに失敗しました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d310",
+   "ptr:07d3bc"
+  ]
+ },
+ {
+  "id": "boot:0849e0",
+  "end": "084a04",
+  "box": "save_dialog",
+  "max": 35,
+  "jp": "メモリースティック㌣を認識中です",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d318"
+  ]
+ },
+ {
+  "id": "boot:084a04",
+  "end": "084a2c",
+  "box": "save_dialog",
+  "max": 39,
+  "jp": "メモリースティック㌣をチェック中です",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d31c"
+  ]
+ },
+ {
+  "id": "boot:084a2c",
+  "end": "084a44",
+  "box": "save_dialog",
+  "max": 23,
+  "jp": "セーブを実行しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d320"
+  ]
+ },
+ {
+  "id": "boot:084a44",
+  "end": "084a64",
+  "box": "save_dialog",
+  "max": 31,
+  "jp": "上書きセーブを実行しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d324"
+  ]
+ },
+ {
+  "id": "boot:084a64",
+  "end": "084a7c",
+  "box": "save_dialog",
+  "max": 23,
+  "jp": "ロードを実行しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d328",
+   "ptr:07d36c"
+  ]
+ },
+ {
+  "id": "boot:084a7c",
+  "end": "084aa4",
+  "box": "save_dialog",
+  "max": 39,
+  "jp": "　　　　システムデータをセーブ中です",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d32c"
+  ]
+ },
+ {
+  "id": "boot:084aa4",
+  "end": "084ad8",
+  "box": "save_dialog",
+  "max": 51,
+  "jp": "メモリースティック㌣の抜き差しを行わないで下さい",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d330",
+   "ptr:07d338",
+   "ptr:07d340",
+   "ptr:07d348"
+  ]
+ },
+ {
+  "id": "boot:084ad8",
+  "end": "084afc",
+  "box": "save_dialog",
+  "max": 35,
+  "jp": "　　　　プレイデータをセーブ中です",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d334"
+  ]
+ },
+ {
+  "id": "boot:084afc",
+  "end": "084b24",
+  "box": "save_dialog",
+  "max": 39,
+  "jp": "　　　　システムデータをロード中です",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d33c"
+  ]
+ },
+ {
+  "id": "boot:084b24",
+  "end": "084b48",
+  "box": "save_dialog",
+  "max": 35,
+  "jp": "　　　　プレイデータをロード中です",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d344"
+  ]
+ },
+ {
+  "id": "boot:084b48",
+  "end": "084b6c",
+  "box": "save_dialog",
+  "max": 35,
+  "jp": "　　　　セーブ処理が終了しました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d34c"
+  ]
+ },
+ {
+  "id": "boot:084b6c",
+  "end": "084b9c",
+  "box": "save_dialog",
+  "max": 47,
+  "jp": "　　ボタンもしくは、　　ボタンを押して下さい",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d350",
+   "ptr:07d358"
+  ]
+ },
+ {
+  "id": "boot:084b9c",
+  "end": "084bc0",
+  "box": "save_dialog",
+  "max": 35,
+  "jp": "　　　　ロード処理が終了しました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d354"
+  ]
+ },
+ {
+  "id": "boot:084bc0",
+  "end": "084bdc",
+  "box": "save_dialog",
+  "max": 27,
+  "jp": "プレイデータが壊れてた為、",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d35c"
+  ]
+ },
+ {
+  "id": "boot:084bdc",
+  "end": "084c04",
+  "box": "save_dialog",
+  "max": 39,
+  "jp": "プレイデータの読み込みに失敗しました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d360"
+  ]
+ },
+ {
+  "id": "boot:084c04",
+  "end": "084c20",
+  "box": "save_dialog",
+  "max": 27,
+  "jp": "システムデータがありません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d364",
+   "ptr:07d3dc"
+  ]
+ },
+ {
+  "id": "boot:084c20",
+  "end": "084c4c",
+  "box": "save_dialog",
+  "max": 43,
+  "jp": "プレイデータのみのロードを実行しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d368"
+  ]
+ },
+ {
+  "id": "boot:084c4c",
+  "end": "084c70",
+  "box": "save_dialog",
+  "max": 35,
+  "jp": "システムデータが破損しているため、",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d370"
+  ]
+ },
+ {
+  "id": "boot:084c70",
+  "end": "084c8c",
+  "box": "save_dialog",
+  "max": 27,
+  "jp": "データの削除を行いますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d374"
+  ]
+ },
+ {
+  "id": "boot:084c8c",
+  "end": "084cb8",
+  "box": "save_dialog",
+  "max": 43,
+  "jp": "メモリースティック㌣が差し込まれていません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d37c"
+  ]
+ },
+ {
+  "id": "boot:084cb8",
+  "end": "084cdc",
+  "box": "save_dialog",
+  "max": 35,
+  "jp": "メモリースティック㌣が抜かれました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d380"
+  ]
+ },
+ {
+  "id": "boot:084cdc",
+  "end": "084d0c",
+  "box": "save_dialog",
+  "max": 47,
+  "jp": "メモリースティック㌣アクセスエラーが発生した為",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d384"
+  ]
+ },
+ {
+  "id": "boot:084d0c",
+  "end": "084d3c",
+  "box": "save_dialog",
+  "max": 47,
+  "jp": "メモリースティック㌣内のセーブデータの取得に",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d388"
+  ]
+ },
+ {
+  "id": "boot:084d3c",
+  "end": "084d58",
+  "box": "save_dialog",
+  "max": 27,
+  "jp": "　　　　　　㌻失敗しました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d38c"
+  ]
+ },
+ {
+  "id": "boot:084d58",
+  "end": "084d84",
+  "box": "save_dialog",
+  "max": 43,
+  "jp": "メモリースティック㌣の空き容量が足りません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d390",
+   "ptr:07d39c",
+   "ptr:07d3c4"
+  ]
+ },
+ {
+  "id": "boot:084d84",
+  "end": "084dac",
+  "box": "save_dialog",
+  "max": 39,
+  "jp": "システムデータの作成にあと%sＫＢ以上の",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d394"
+  ]
+ },
+ {
+  "id": "boot:084dac",
+  "end": "084dc0",
+  "box": "save_dialog",
+  "max": 19,
+  "jp": "空き容量が必要です",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d398",
+   "ptr:07d3a4"
+  ]
+ },
+ {
+  "id": "boot:084dc0",
+  "end": "084de8",
+  "box": "save_dialog",
+  "max": 39,
+  "jp": "プレイデータの作成にあと%sＫＢ以上の",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3a0"
+  ]
+ },
+ {
+  "id": "boot:084de8",
+  "end": "084e04",
+  "box": "save_dialog",
+  "max": 27,
+  "jp": "㌻メモリースティック㌣内に",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3a8"
+  ]
+ },
+ {
+  "id": "boot:084e04",
+  "end": "084e28",
+  "box": "save_dialog",
+  "max": 35,
+  "jp": "『流行り神２ＰＯＲＴＡＢＬＥ』の",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3ac",
+   "ptr:07d3d8"
+  ]
+ },
+ {
+  "id": "boot:084e28",
+  "end": "084e44",
+  "box": "save_dialog",
+  "max": 27,
+  "jp": "㌻プレイデータがありません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3b0"
+  ]
+ },
+ {
+  "id": "boot:084e44",
+  "end": "084e68",
+  "box": "save_dialog",
+  "max": 35,
+  "jp": "セーブデータの作成に失敗しました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3b4"
+  ]
+ },
+ {
+  "id": "boot:084e68",
+  "end": "084e90",
+  "box": "save_dialog",
+  "max": 39,
+  "jp": "セーブデータの読み込みに失敗しました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3b8"
+  ]
+ },
+ {
+  "id": "boot:084e90",
+  "end": "084ebc",
+  "box": "save_dialog",
+  "max": 43,
+  "jp": "不正なデータのためロード処理を中断します",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3c0"
+  ]
+ },
+ {
+  "id": "boot:084ebc",
+  "end": "084ee8",
+  "box": "save_dialog",
+  "max": 43,
+  "jp": "㌻本タイトルのセーブデータを作成するには",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3c8"
+  ]
+ },
+ {
+  "id": "boot:084ee8",
+  "end": "084f0c",
+  "box": "save_dialog",
+  "max": 35,
+  "jp": "あと%sＫＢ以上の空き容量が必要です",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3cc"
+  ]
+ },
+ {
+  "id": "boot:084f0c",
+  "end": "084f28",
+  "box": "save_dialog",
+  "max": 27,
+  "jp": "スリープモードへ移行した為",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3d0"
+  ]
+ },
+ {
+  "id": "boot:084f28",
+  "end": "084f44",
+  "box": "save_dialog",
+  "max": 27,
+  "jp": "　メモリースティック㌣内に",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3d4"
+  ]
+ },
+ {
+  "id": "boot:084f44",
+  "end": "084f74",
+  "box": "save_dialog",
+  "max": 47,
+  "jp": "データセーブ処理を中止してもよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3e0"
+  ]
+ },
+ {
+  "id": "boot:084f74",
+  "end": "084fa4",
+  "box": "save_dialog",
+  "max": 47,
+  "jp": "データロード処理を中止してもよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3e4"
+  ]
+ },
+ {
+  "id": "boot:084fa4",
+  "end": "084fc8",
+  "box": "save_dialog",
+  "max": 35,
+  "jp": "システムデータがありませんでした",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3e8"
+  ]
+ },
+ {
+  "id": "boot:084fc8",
+  "end": "084fe8",
+  "box": "save_dialog",
+  "max": 31,
+  "jp": "プレイデータがありませんでした",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3ec"
+  ]
+ },
+ {
+  "id": "boot:084fe8",
+  "end": "085014",
+  "box": "save_dialog",
+  "max": 43,
+  "jp": "メモリースティック㌣がロックされていた為",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3f0"
+  ]
+ },
+ {
+  "id": "boot:085014",
+  "end": "08502c",
+  "box": "save_dialog",
+  "max": 23,
+  "jp": "ゲームを開始しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3f8"
+  ]
+ },
+ {
+  "id": "boot:08502c",
+  "end": "085058",
+  "box": "save_dialog",
+  "max": 43,
+  "jp": "データ削除処理を中止してもよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d3fc"
+  ]
+ },
+ {
+  "id": "boot:085058",
+  "end": "085078",
+  "box": "save_dialog",
+  "max": 31,
+  "jp": "スリープモードへ移行した為、",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d400"
+  ]
+ },
+ {
+  "id": "boot:085078",
+  "end": "0850a0",
+  "box": "save_dialog",
+  "max": 39,
+  "jp": "データ削除処理が強制終了されました。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d404"
+  ]
+ },
+ {
+  "id": "boot:0850a0",
+  "end": "0850c8",
+  "box": "save_dialog",
+  "max": 39,
+  "jp": "データ削除中にエラーが発生しました。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d408"
+  ]
+ },
+ {
+  "id": "boot:0850c8",
+  "end": "0850cc",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "未",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d410"
+  ]
+ },
+ {
+  "id": "boot:0850cc",
+  "end": "0850d0",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "意",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d414"
+  ]
+ },
+ {
+  "id": "boot:0850d0",
+  "end": "0850d4",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "緊",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d418"
+  ]
+ },
+ {
+  "id": "boot:0850d4",
+  "end": "0850d8",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "常",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d41c"
+  ]
+ },
+ {
+  "id": "boot:0850d8",
+  "end": "0850dc",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "迫",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d420"
+  ]
+ },
+ {
+  "id": "boot:0850dc",
+  "end": "0850e0",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "理",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d424"
+  ]
+ },
+ {
+  "id": "boot:0850e0",
+  "end": "0850e4",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "捜",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d428"
+  ]
+ },
+ {
+  "id": "boot:0850e4",
+  "end": "0850e8",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "潜",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d42c"
+  ]
+ },
+ {
+  "id": "boot:0850e8",
+  "end": "0850ec",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "暗",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d430"
+  ]
+ },
+ {
+  "id": "boot:0850ec",
+  "end": "0850f0",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "哀",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d434"
+  ]
+ },
+ {
+  "id": "boot:0850f0",
+  "end": "0850f4",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "陽",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d438"
+  ]
+ },
+ {
+  "id": "boot:0850f4",
+  "end": "0850f8",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "時",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d43c"
+  ]
+ },
+ {
+  "id": "boot:0850f8",
+  "end": "0850fc",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "始",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d440"
+  ]
+ },
+ {
+  "id": "boot:0850fc",
+  "end": "085100",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "逢",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d444"
+  ]
+ },
+ {
+  "id": "boot:085100",
+  "end": "085104",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "悲",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d448"
+  ]
+ },
+ {
+  "id": "boot:085104",
+  "end": "085108",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "儀",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d44c"
+  ]
+ },
+ {
+  "id": "boot:085108",
+  "end": "08510c",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "静",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d450"
+  ]
+ },
+ {
+  "id": "boot:08510c",
+  "end": "085110",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "呪",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d454"
+  ]
+ },
+ {
+  "id": "boot:085110",
+  "end": "085114",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "蠢",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d458"
+  ]
+ },
+ {
+  "id": "boot:085114",
+  "end": "085118",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "怪",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d45c"
+  ]
+ },
+ {
+  "id": "boot:085118",
+  "end": "08511c",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "除",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d460"
+  ]
+ },
+ {
+  "id": "boot:08511c",
+  "end": "085120",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "陰",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d464"
+  ]
+ },
+ {
+  "id": "boot:085120",
+  "end": "085124",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "闇",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d468"
+  ]
+ },
+ {
+  "id": "boot:085124",
+  "end": "085128",
+  "box": "sound_title",
+  "max": 3,
+  "jp": "扉",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d46c"
+  ]
+ },
+ {
+  "id": "boot:085128",
+  "end": "085138",
+  "box": "sound_title",
+  "max": 15,
+  "jp": "Ｐｈａｎｔｏｍ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d470"
+  ]
+ },
+ {
+  "id": "boot:085138",
+  "end": "085140",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "逢魔",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d474"
+  ]
+ },
+ {
+  "id": "boot:085140",
+  "end": "085148",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "渦紋",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d478"
+  ]
+ },
+ {
+  "id": "boot:085148",
+  "end": "085150",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "深淵",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d47c"
+  ]
+ },
+ {
+  "id": "boot:085150",
+  "end": "085158",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "入境",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d480"
+  ]
+ },
+ {
+  "id": "boot:085158",
+  "end": "085160",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "邪道",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d484"
+  ]
+ },
+ {
+  "id": "boot:085160",
+  "end": "085168",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "静謐",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d488"
+  ]
+ },
+ {
+  "id": "boot:085168",
+  "end": "085170",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "死書",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d48c"
+  ]
+ },
+ {
+  "id": "boot:085170",
+  "end": "085178",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "気配",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d490"
+  ]
+ },
+ {
+  "id": "boot:085178",
+  "end": "085180",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "惨劇",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d494"
+  ]
+ },
+ {
+  "id": "boot:085180",
+  "end": "085188",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "咆哮",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d498"
+  ]
+ },
+ {
+  "id": "boot:085188",
+  "end": "085190",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "流転",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d49c"
+  ]
+ },
+ {
+  "id": "boot:085190",
+  "end": "085198",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "面妖",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4a0"
+  ]
+ },
+ {
+  "id": "boot:085198",
+  "end": "0851a0",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "悲喜",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4a4"
+  ]
+ },
+ {
+  "id": "boot:0851a0",
+  "end": "0851a8",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "喪失",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4a8"
+  ]
+ },
+ {
+  "id": "boot:0851a8",
+  "end": "0851b0",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "盛宴",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4ac"
+  ]
+ },
+ {
+  "id": "boot:0851b0",
+  "end": "0851b8",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "郷愁",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4b0"
+  ]
+ },
+ {
+  "id": "boot:0851b8",
+  "end": "0851c0",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "忘我",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4b4"
+  ]
+ },
+ {
+  "id": "boot:0851c0",
+  "end": "0851c8",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "妄信",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4b8"
+  ]
+ },
+ {
+  "id": "boot:0851c8",
+  "end": "0851d0",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "濫㌃",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4bc"
+  ]
+ },
+ {
+  "id": "boot:0851d0",
+  "end": "0851d8",
+  "box": "sound_title",
+  "max": 7,
+  "jp": "終焉",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4c0"
+  ]
+ },
+ {
+  "id": "boot:0851d8",
+  "end": "0851f0",
+  "box": "sound_title",
+  "max": 23,
+  "jp": "聴いｔｅハ逝ケなイ唄",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4c4"
+  ]
+ },
+ {
+  "id": "boot:0851f0",
+  "end": "0851fc",
+  "box": "sound_title",
+  "max": 11,
+  "jp": "？？？？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4c8"
+  ]
+ },
+ {
+  "id": "boot:0851fc",
+  "end": "085208",
+  "box": "sound_title",
+  "max": 11,
+  "jp": "㊤㊥㊥㊥㊦",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4cc"
+  ]
+ },
+ {
+  "id": "boot:085208",
+  "end": "085220",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "第零話㌻Ｄランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4d0"
+  ]
+ },
+ {
+  "id": "boot:085220",
+  "end": "085238",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "第零話㌻Ｂランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4d4"
+  ]
+ },
+ {
+  "id": "boot:085238",
+  "end": "085250",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "第零話㌻Ａランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4d8"
+  ]
+ },
+ {
+  "id": "boot:085250",
+  "end": "085268",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "第零話㌻Ｓランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4dc"
+  ]
+ },
+ {
+  "id": "boot:085268",
+  "end": "085280",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "第零話㌻既読率１００％",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4e0"
+  ]
+ },
+ {
+  "id": "boot:085280",
+  "end": "085298",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "第一話㌻Ｄランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4e4"
+  ]
+ },
+ {
+  "id": "boot:085298",
+  "end": "0852b0",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "第一話㌻Ｂランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4e8"
+  ]
+ },
+ {
+  "id": "boot:0852b0",
+  "end": "0852c8",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "第一話㌻Ａランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4ec"
+  ]
+ },
+ {
+  "id": "boot:0852c8",
+  "end": "0852e0",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "第一話㌻Ｓランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4f0"
+  ]
+ },
+ {
+  "id": "boot:0852e0",
+  "end": "0852f8",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "第一話㌻既読率１００％",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4f4"
+  ]
+ },
+ {
+  "id": "boot:0852f8",
+  "end": "085310",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "第二話㌻Ｄランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4f8"
+  ]
+ },
+ {
+  "id": "boot:085310",
+  "end": "085328",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "第二話㌻Ｂランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d4fc"
+  ]
+ },
+ {
+  "id": "boot:085328",
+  "end": "085340",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "第二話㌻Ａランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d500"
+  ]
+ },
+ {
+  "id": "boot:085340",
+  "end": "085358",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "第二話㌻Ｓランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d504"
+  ]
+ },
+ {
+  "id": "boot:085358",
+  "end": "085370",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "第二話㌻既読率１００％",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d508"
+  ]
+ },
+ {
+  "id": "boot:085370",
+  "end": "085388",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "最終話㌻Ｄランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d50c"
+  ]
+ },
+ {
+  "id": "boot:085388",
+  "end": "0853a0",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "最終話㌻Ｂランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d510"
+  ]
+ },
+ {
+  "id": "boot:0853a0",
+  "end": "0853b8",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "最終話㌻Ａランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d514"
+  ]
+ },
+ {
+  "id": "boot:0853b8",
+  "end": "0853d0",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "最終話㌻Ｓランク以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d518"
+  ]
+ },
+ {
+  "id": "boot:0853d0",
+  "end": "0853e8",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "最終話㌻既読率１００％",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d51c"
+  ]
+ },
+ {
+  "id": "boot:0853e8",
+  "end": "085400",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "総合既読率７０％以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d520"
+  ]
+ },
+ {
+  "id": "boot:085400",
+  "end": "085418",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "総合既読率７５％以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d524"
+  ]
+ },
+ {
+  "id": "boot:085418",
+  "end": "085430",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "総合既読率８０％以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d528"
+  ]
+ },
+ {
+  "id": "boot:085430",
+  "end": "085448",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "総合既読率８５％以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d52c"
+  ]
+ },
+ {
+  "id": "boot:085448",
+  "end": "085460",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "総合既読率９０％以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d530"
+  ]
+ },
+ {
+  "id": "boot:085460",
+  "end": "085478",
+  "box": "sound_unlock",
+  "max": 23,
+  "jp": "総合既読率９５％以上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d534"
+  ]
+ },
+ {
+  "id": "boot:085478",
+  "end": "08548c",
+  "box": "sound_unlock",
+  "max": 19,
+  "jp": "総合既読率１００％",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d538"
+  ]
+ },
+ {
+  "id": "boot:08548c",
+  "end": "0854a8",
+  "box": "sound_ui",
+  "max": 27,
+  "jp": "退出してもよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d53c"
+  ]
+ },
+ {
+  "id": "boot:0854a8",
+  "end": "0854b0",
+  "box": "sound_ui",
+  "max": 7,
+  "jp": "挿入歌",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d540"
+  ]
+ },
+ {
+  "id": "boot:0854b0",
+  "end": "0854bc",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：３２",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d6e0"
+  ]
+ },
+ {
+  "id": "boot:0854bc",
+  "end": "0854c8",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：５５",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d6e4",
+   "ptr:07d770"
+  ]
+ },
+ {
+  "id": "boot:0854c8",
+  "end": "0854d4",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：３３",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d6e8"
+  ]
+ },
+ {
+  "id": "boot:0854d4",
+  "end": "0854e0",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：４５",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d6ec"
+  ]
+ },
+ {
+  "id": "boot:0854e0",
+  "end": "0854ec",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：５３",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d6f0",
+   "ptr:07d74c"
+  ]
+ },
+ {
+  "id": "boot:0854ec",
+  "end": "0854f8",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "２：１９",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d6f4",
+   "ptr:07d720"
+  ]
+ },
+ {
+  "id": "boot:0854f8",
+  "end": "085504",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：４６",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d6f8"
+  ]
+ },
+ {
+  "id": "boot:085504",
+  "end": "085510",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：２３",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d6fc"
+  ]
+ },
+ {
+  "id": "boot:085510",
+  "end": "08551c",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：３０",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d700",
+   "ptr:07d710",
+   "ptr:07d76c"
+  ]
+ },
+ {
+  "id": "boot:08551c",
+  "end": "085528",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：２９",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d704"
+  ]
+ },
+ {
+  "id": "boot:085528",
+  "end": "085534",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：３９",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d708"
+  ]
+ },
+ {
+  "id": "boot:085534",
+  "end": "085540",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：５０",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d70c"
+  ]
+ },
+ {
+  "id": "boot:085540",
+  "end": "08554c",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：３６",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d714"
+  ]
+ },
+ {
+  "id": "boot:08554c",
+  "end": "085558",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "２：０２",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d718",
+   "ptr:07d728"
+  ]
+ },
+ {
+  "id": "boot:085558",
+  "end": "085564",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：３５",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d71c"
+  ]
+ },
+ {
+  "id": "boot:085564",
+  "end": "085570",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：１４",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d724"
+  ]
+ },
+ {
+  "id": "boot:085570",
+  "end": "08557c",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "２：０９",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d72c",
+   "ptr:07d754"
+  ]
+ },
+ {
+  "id": "boot:08557c",
+  "end": "085588",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：４９",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d730"
+  ]
+ },
+ {
+  "id": "boot:085588",
+  "end": "085594",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "３：０６",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d734"
+  ]
+ },
+ {
+  "id": "boot:085594",
+  "end": "0855a0",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：１３",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d738"
+  ]
+ },
+ {
+  "id": "boot:0855a0",
+  "end": "0855ac",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "２：１１",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d73c"
+  ]
+ },
+ {
+  "id": "boot:0855ac",
+  "end": "0855b8",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "５：２１",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d740"
+  ]
+ },
+ {
+  "id": "boot:0855b8",
+  "end": "0855c4",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "２：２３",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d744"
+  ]
+ },
+ {
+  "id": "boot:0855c4",
+  "end": "0855d0",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：３１",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d748",
+   "ptr:07d784"
+  ]
+ },
+ {
+  "id": "boot:0855d0",
+  "end": "0855dc",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：１９",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d750"
+  ]
+ },
+ {
+  "id": "boot:0855dc",
+  "end": "0855e8",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "２：１４",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d758",
+   "ptr:07d774"
+  ]
+ },
+ {
+  "id": "boot:0855e8",
+  "end": "0855f4",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "２：３１",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d75c"
+  ]
+ },
+ {
+  "id": "boot:0855f4",
+  "end": "085600",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "２：４０",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d760"
+  ]
+ },
+ {
+  "id": "boot:085600",
+  "end": "08560c",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "２：５３",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d764"
+  ]
+ },
+ {
+  "id": "boot:08560c",
+  "end": "085618",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：２６",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d768"
+  ]
+ },
+ {
+  "id": "boot:085618",
+  "end": "085624",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "２：４９",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d778"
+  ]
+ },
+ {
+  "id": "boot:085624",
+  "end": "085630",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "２：２８",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d77c"
+  ]
+ },
+ {
+  "id": "boot:085630",
+  "end": "08563c",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "１：１８",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d780"
+  ]
+ },
+ {
+  "id": "boot:08563c",
+  "end": "085648",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "３：０２",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d788"
+  ]
+ },
+ {
+  "id": "boot:085648",
+  "end": "085654",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "２：３４",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d78c"
+  ]
+ },
+ {
+  "id": "boot:085654",
+  "end": "085660",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "４：５１",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d790"
+  ]
+ },
+ {
+  "id": "boot:085660",
+  "end": "08566c",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "５：１５",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d794"
+  ]
+ },
+ {
+  "id": "boot:08566c",
+  "end": "085678",
+  "box": "sound_time",
+  "max": 11,
+  "jp": "－：－－",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "ptr:07d798"
+  ]
+ },
+ {
+  "id": "boot:085678",
+  "end": "08567c",
+  "box": "sound_time",
+  "max": 3,
+  "jp": "：",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "refs": [
+   "pair:0730c8/0730d4"
+  ]
+ }
+]

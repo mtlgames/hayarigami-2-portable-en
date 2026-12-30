@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started. Phase 3 (identity build) passed 2026-12-30.
+- **Phase:** 5. Engine spike and marker build, not started. Phase 4 passed 2026-12-30.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `tools/check.py`, `tools/smoke.py`), dump pinned in `rom.sha1`, PPSSPP v2.0.2
     and xdelta3 in `tools/`, headless fork qa-4 boots to the title menu and takes input.
@@ -16,9 +16,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
       uses the exact same bytecode as the DS version with **99.3% text overlap** against
       `../hayarigami-2-ds-toshidensetsu-kaii-jiken-en/script/*.tsv`; `keyword.dat` (432/432), `Selecter.dat` (10/10),
       `OccultFile.dat` (200/200 titles), and `logic.dat` (8 boards) also match DS formats.
-    - `BOOT.BIN` holds ~260 CP932 UI/save/Sound Room strings (incl. a 10-entry 24-byte menu struct table at `0x835B4`
-      and two copies of default names `風海`/`純也`), 3 UTF-8 savedata strings, and a 3,016-entry name-entry grid with
-      0 Latin letters (needs English keyboard in phase 5).
+    - Phase 4 corrected the BOOT inventory to 339 CP932 strings (including three copies of `風海`/`純也`),
+      3 UTF-8 savedata strings and 3,441 name-entry cells, including fullwidth Latin upper and lowercase.
     - `FontA`/`FontB` (`.fnt`/`.ftd`/`.ftx`) already have 32×32 4bpp antialiased ASCII (`0x20..0x7E`) + proportional
       VWF bearings (`.ftd`), but the draw/measure loops (`0x0883DF10`, `0x0883ECF0`) currently step 2 bytes at a time
       and cap queued strings at `0x40` (64) bytes.
@@ -42,9 +41,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
     unchanged. `build/hayarigami2_portable_en.iso` is byte-identical to the Japanese dump (397,377,536 bytes,
     SHA-1 `b7f3343b5e6daf3d02bbffcbd9b6a7f84c9e3d30`). PPSSPPHeadless cold boot and title input passed.
     `python -X utf8 tools/build.py --verify-identity` and `tests/test_identity.py` use temporary outputs.
-- **Next:** phase 4 (extract). Use `tools/archives.py`, `docs/re/script.md` and `docs/re/text-sources.md` to extract
-  the scenario, other resident text, BOOT.BIN and PARAM.SFO into `script/`. Prove byte-exact roundtrips and full
-  coverage of original text ranges, including jump targets and fixed-width fields.
+  - Phase 4 (extraction) passed `python -X utf8 tools/extract.py --check` on the pinned ISO.
+    `script/*.json` holds 30,967 rows, including 917 data rows. All 27,415 message IDs, 2,120 label targets,
+    non-scenario fields, 806 logic topic slots and keyboard arrays are checked. See `docs/re/extraction.md`
+    for the row format and `docs/re/text-sources.md` for corrected layouts. All 18 tests passed.
+- **Next:** phase 5. Decide the English encoding and VWF path, rebuild with markers in every text group,
+  cold-boot and measure the boxes for `boxes.py`. Rebuild story label offsets across split messages.
+  Try the existing `英数` grid at BOOT offset `0x833D0` in-game, including mixed-case saved names.
+  Check BOOT reference candidates before moving strings. The current build is still the Japanese identity ISO.
 - **Open bugs:** none.
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`, default settings), because the run is unattended.
   Input through `emu.py` is proven.

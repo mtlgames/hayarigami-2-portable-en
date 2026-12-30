@@ -1,0 +1,11693 @@
+[
+ {
+  "id": "keyword:002f60",
+  "end": "002f64",
+  "box": "keyword",
+  "jp": "　",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002f64",
+  "end": "002f66",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002f66",
+  "end": "002f68",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002f68",
+  "end": "002f74",
+  "box": "keyword",
+  "jp": "小暮宗一郎",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002f74",
+  "end": "002f7c",
+  "box": "family",
+  "jp": "こぐれ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002f7c",
+  "end": "002f8a",
+  "box": "given",
+  "jp": "そういちろう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002f8a",
+  "end": "002f96",
+  "box": "keyword",
+  "jp": "ギャンブル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002f96",
+  "end": "002f98",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002f98",
+  "end": "002f9a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002f9a",
+  "end": "002fa2",
+  "box": "keyword",
+  "jp": "同級生",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fa2",
+  "end": "002fa4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fa4",
+  "end": "002fa6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fa6",
+  "end": "002fac",
+  "box": "keyword",
+  "jp": "初恋",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fac",
+  "end": "002fae",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fae",
+  "end": "002fb0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fb0",
+  "end": "002fba",
+  "box": "keyword",
+  "jp": "春日雪乃",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fba",
+  "end": "002fc2",
+  "box": "family",
+  "jp": "かすが",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fc2",
+  "end": "002fca",
+  "box": "given",
+  "jp": "ゆきの",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fca",
+  "end": "002fd0",
+  "box": "keyword",
+  "jp": "自殺",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fd0",
+  "end": "002fd2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fd2",
+  "end": "002fd4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fd4",
+  "end": "002fe2",
+  "box": "keyword",
+  "jp": "ファンクラブ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fe2",
+  "end": "002fe4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fe4",
+  "end": "002fe6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fe6",
+  "end": "002fee",
+  "box": "keyword",
+  "jp": "美術部",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002fee",
+  "end": "002ff0",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002ff0",
+  "end": "002ff2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002ff2",
+  "end": "002ffa",
+  "box": "keyword",
+  "jp": "柔道部",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002ffa",
+  "end": "002ffc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002ffc",
+  "end": "002ffe",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:002ffe",
+  "end": "003006",
+  "box": "keyword",
+  "jp": "日本画",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003006",
+  "end": "003008",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003008",
+  "end": "00300a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00300a",
+  "end": "003010",
+  "box": "keyword",
+  "jp": "画廊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003010",
+  "end": "003012",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003012",
+  "end": "003014",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003014",
+  "end": "003024",
+  "box": "keyword",
+  "jp": "蕎麦アレルギー",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003024",
+  "end": "00302a",
+  "box": "family",
+  "jp": "そば",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00302a",
+  "end": "00302c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00302c",
+  "end": "003032",
+  "box": "keyword",
+  "jp": "御札",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003032",
+  "end": "003034",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003034",
+  "end": "003036",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003036",
+  "end": "003044",
+  "box": "keyword",
+  "jp": "女を描いた絵",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003044",
+  "end": "003046",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003046",
+  "end": "003048",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003048",
+  "end": "003052",
+  "box": "keyword",
+  "jp": "犬童蘭子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003052",
+  "end": "00305c",
+  "box": "family",
+  "jp": "いんどう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00305c",
+  "end": "003064",
+  "box": "given",
+  "jp": "らんこ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003064",
+  "end": "00306e",
+  "box": "keyword",
+  "jp": "雨月霜苑",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00306e",
+  "end": "003076",
+  "box": "family",
+  "jp": "うづき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003076",
+  "end": "003080",
+  "box": "given",
+  "jp": "そうえん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003080",
+  "end": "00308a",
+  "box": "keyword",
+  "jp": "春日圭一",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00308a",
+  "end": "003092",
+  "box": "family",
+  "jp": "かすが",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003092",
+  "end": "00309c",
+  "box": "given",
+  "jp": "けいいち",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00309c",
+  "end": "0030aa",
+  "box": "keyword",
+  "jp": "賀茂泉かごめ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030aa",
+  "end": "0030b6",
+  "box": "family",
+  "jp": "かもいずみ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030b6",
+  "end": "0030b8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030b8",
+  "end": "0030be",
+  "box": "keyword",
+  "jp": "貧血",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030be",
+  "end": "0030c0",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030c0",
+  "end": "0030c2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030c2",
+  "end": "0030c8",
+  "box": "keyword",
+  "jp": "幽霊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030c8",
+  "end": "0030ca",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030ca",
+  "end": "0030cc",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030cc",
+  "end": "0030d4",
+  "box": "keyword",
+  "jp": "観測者",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030d4",
+  "end": "0030d6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030d6",
+  "end": "0030d8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030d8",
+  "end": "0030e0",
+  "box": "keyword",
+  "jp": "科捜研",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030e0",
+  "end": "0030e2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030e2",
+  "end": "0030e4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030e4",
+  "end": "0030f6",
+  "box": "keyword",
+  "jp": "プロファイリング",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030f6",
+  "end": "0030f8",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030f8",
+  "end": "0030fa",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0030fa",
+  "end": "003104",
+  "box": "keyword",
+  "jp": "お隣さん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003104",
+  "end": "003106",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003106",
+  "end": "003108",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003108",
+  "end": "00311a",
+  "box": "keyword",
+  "jp": "古関さんの娘さん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00311a",
+  "end": "00311c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00311c",
+  "end": "00311e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00311e",
+  "end": "003128",
+  "box": "keyword",
+  "jp": "今村浩二",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003128",
+  "end": "003132",
+  "box": "family",
+  "jp": "いまむら",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003132",
+  "end": "00313a",
+  "box": "given",
+  "jp": "こうじ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00313a",
+  "end": "003144",
+  "box": "keyword",
+  "jp": "古関静江",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003144",
+  "end": "00314c",
+  "box": "family",
+  "jp": "こぜき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00314c",
+  "end": "003154",
+  "box": "given",
+  "jp": "しずえ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003154",
+  "end": "00315e",
+  "box": "keyword",
+  "jp": "古関和子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00315e",
+  "end": "003166",
+  "box": "family",
+  "jp": "こぜき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003166",
+  "end": "00316e",
+  "box": "given",
+  "jp": "かずこ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00316e",
+  "end": "003178",
+  "box": "keyword",
+  "jp": "シュウ君",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003178",
+  "end": "00317a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00317a",
+  "end": "00317c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00317c",
+  "end": "003182",
+  "box": "keyword",
+  "jp": "呪い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003182",
+  "end": "003184",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003184",
+  "end": "003186",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003186",
+  "end": "00318e",
+  "box": "keyword",
+  "jp": "心不全",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00318e",
+  "end": "003190",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003190",
+  "end": "003192",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003192",
+  "end": "003198",
+  "box": "keyword",
+  "jp": "餓死",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003198",
+  "end": "00319a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00319a",
+  "end": "00319c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00319c",
+  "end": "0031a2",
+  "box": "keyword",
+  "jp": "失踪",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031a2",
+  "end": "0031a4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031a4",
+  "end": "0031a6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031a6",
+  "end": "0031b0",
+  "box": "keyword",
+  "jp": "無理心中",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031b0",
+  "end": "0031b2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031b2",
+  "end": "0031b4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031b4",
+  "end": "0031bc",
+  "box": "keyword",
+  "jp": "黒闇天",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031bc",
+  "end": "0031ca",
+  "box": "family",
+  "jp": "こくあんてん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031ca",
+  "end": "0031cc",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031cc",
+  "end": "0031d4",
+  "box": "keyword",
+  "jp": "吉祥天",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031d4",
+  "end": "0031e4",
+  "box": "family",
+  "jp": "きっしょうてん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031e4",
+  "end": "0031e6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031e6",
+  "end": "0031ee",
+  "box": "keyword",
+  "jp": "貧乏神",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031ee",
+  "end": "0031f0",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031f0",
+  "end": "0031f2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031f2",
+  "end": "0031f8",
+  "box": "keyword",
+  "jp": "恋人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031f8",
+  "end": "0031fa",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031fa",
+  "end": "0031fc",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0031fc",
+  "end": "003202",
+  "box": "keyword",
+  "jp": "隠匿",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003202",
+  "end": "00320c",
+  "box": "family",
+  "jp": "いんとく",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00320c",
+  "end": "00320e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00320e",
+  "end": "003212",
+  "box": "keyword",
+  "jp": "噂",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003212",
+  "end": "003214",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003214",
+  "end": "003216",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003216",
+  "end": "003222",
+  "box": "keyword",
+  "jp": "腎臓に病気",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003222",
+  "end": "003224",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003224",
+  "end": "003226",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003226",
+  "end": "00322c",
+  "box": "keyword",
+  "jp": "右腕",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00322c",
+  "end": "00322e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00322e",
+  "end": "003230",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003230",
+  "end": "00323c",
+  "box": "keyword",
+  "jp": "２０２号室",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00323c",
+  "end": "00323e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00323e",
+  "end": "003240",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003240",
+  "end": "00324c",
+  "box": "keyword",
+  "jp": "中上リツ子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00324c",
+  "end": "003256",
+  "box": "family",
+  "jp": "なかがみ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003256",
+  "end": "003258",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003258",
+  "end": "003262",
+  "box": "keyword",
+  "jp": "小野畑晶",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003262",
+  "end": "00326c",
+  "box": "family",
+  "jp": "おのはた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00326c",
+  "end": "003274",
+  "box": "given",
+  "jp": "あきら",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003274",
+  "end": "003280",
+  "box": "keyword",
+  "jp": "小野畑昭江",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003280",
+  "end": "00328a",
+  "box": "family",
+  "jp": "おのはた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00328a",
+  "end": "003292",
+  "box": "given",
+  "jp": "あきえ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003292",
+  "end": "00329a",
+  "box": "keyword",
+  "jp": "城崎豊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00329a",
+  "end": "0032a4",
+  "box": "family",
+  "jp": "しろさき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032a4",
+  "end": "0032ac",
+  "box": "given",
+  "jp": "ゆたか",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032ac",
+  "end": "0032ba",
+  "box": "keyword",
+  "jp": "保険金目当て",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032ba",
+  "end": "0032bc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032bc",
+  "end": "0032be",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032be",
+  "end": "0032c4",
+  "box": "keyword",
+  "jp": "ＤＶ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032c4",
+  "end": "0032c6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032c6",
+  "end": "0032c8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032c8",
+  "end": "0032d0",
+  "box": "keyword",
+  "jp": "ケンカ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032d0",
+  "end": "0032d2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032d2",
+  "end": "0032d4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032d4",
+  "end": "0032da",
+  "box": "keyword",
+  "jp": "事故",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032da",
+  "end": "0032dc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032dc",
+  "end": "0032de",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032de",
+  "end": "0032e4",
+  "box": "keyword",
+  "jp": "胃薬",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032e4",
+  "end": "0032e6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032e6",
+  "end": "0032e8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032e8",
+  "end": "0032ee",
+  "box": "keyword",
+  "jp": "戦後",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032ee",
+  "end": "0032f0",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032f0",
+  "end": "0032f2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032f2",
+  "end": "0032fe",
+  "box": "keyword",
+  "jp": "デリケート",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0032fe",
+  "end": "003300",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003300",
+  "end": "003302",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003302",
+  "end": "003308",
+  "box": "keyword",
+  "jp": "幻聴",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003308",
+  "end": "00330a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00330a",
+  "end": "00330c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00330c",
+  "end": "003314",
+  "box": "keyword",
+  "jp": "恋煩い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003314",
+  "end": "003320",
+  "box": "family",
+  "jp": "こいわずら",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003320",
+  "end": "003322",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003322",
+  "end": "00332a",
+  "box": "keyword",
+  "jp": "黒い女",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00332a",
+  "end": "00332c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00332c",
+  "end": "00332e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00332e",
+  "end": "003334",
+  "box": "keyword",
+  "jp": "絵具",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003334",
+  "end": "003336",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003336",
+  "end": "003338",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003338",
+  "end": "00333e",
+  "box": "keyword",
+  "jp": "贋作",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00333e",
+  "end": "003340",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003340",
+  "end": "003342",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003342",
+  "end": "003348",
+  "box": "keyword",
+  "jp": "毒素",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003348",
+  "end": "00334a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00334a",
+  "end": "00334c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00334c",
+  "end": "003352",
+  "box": "keyword",
+  "jp": "願い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003352",
+  "end": "003354",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003354",
+  "end": "003356",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003356",
+  "end": "00335a",
+  "box": "keyword",
+  "jp": "痣",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00335a",
+  "end": "003360",
+  "box": "family",
+  "jp": "あざ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003360",
+  "end": "003362",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003362",
+  "end": "003368",
+  "box": "keyword",
+  "jp": "死神",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003368",
+  "end": "00336a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00336a",
+  "end": "00336c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00336c",
+  "end": "003370",
+  "box": "keyword",
+  "jp": "巴",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003370",
+  "end": "003378",
+  "box": "family",
+  "jp": "ともえ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003378",
+  "end": "00337a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00337a",
+  "end": "003382",
+  "box": "keyword",
+  "jp": "人間性",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003382",
+  "end": "003384",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003384",
+  "end": "003386",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003386",
+  "end": "00338e",
+  "box": "keyword",
+  "jp": "鬼哭寺",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00338e",
+  "end": "003398",
+  "box": "family",
+  "jp": "きこくじ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003398",
+  "end": "00339a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00339a",
+  "end": "0033a0",
+  "box": "keyword",
+  "jp": "血液",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033a0",
+  "end": "0033a2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033a2",
+  "end": "0033a4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033a4",
+  "end": "0033a8",
+  "box": "keyword",
+  "jp": "魂",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033a8",
+  "end": "0033aa",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033aa",
+  "end": "0033ac",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033ac",
+  "end": "0033b2",
+  "box": "keyword",
+  "jp": "他殺",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033b2",
+  "end": "0033b4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033b4",
+  "end": "0033b6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033b6",
+  "end": "0033bc",
+  "box": "keyword",
+  "jp": "住職",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033bc",
+  "end": "0033be",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033be",
+  "end": "0033c0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033c0",
+  "end": "0033c6",
+  "box": "keyword",
+  "jp": "小暮",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033c6",
+  "end": "0033c8",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033c8",
+  "end": "0033ca",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033ca",
+  "end": "0033d2",
+  "box": "keyword",
+  "jp": "予知夢",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033d2",
+  "end": "0033d4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033d4",
+  "end": "0033d6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033d6",
+  "end": "0033dc",
+  "box": "keyword",
+  "jp": "犬童",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033dc",
+  "end": "0033de",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033de",
+  "end": "0033e0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033e0",
+  "end": "0033ee",
+  "box": "keyword",
+  "jp": "賀茂泉かごめ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033ee",
+  "end": "0033f0",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033f0",
+  "end": "0033f2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033f2",
+  "end": "0033fa",
+  "box": "keyword",
+  "jp": "心配性",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033fa",
+  "end": "0033fc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033fc",
+  "end": "0033fe",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0033fe",
+  "end": "003408",
+  "box": "keyword",
+  "jp": "ビクビク",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003408",
+  "end": "00340a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00340a",
+  "end": "00340c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00340c",
+  "end": "00341c",
+  "box": "keyword",
+  "jp": "ストーカー被害",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00341c",
+  "end": "00341e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00341e",
+  "end": "003420",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003420",
+  "end": "00342a",
+  "box": "keyword",
+  "jp": "動物観察",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00342a",
+  "end": "00342c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00342c",
+  "end": "00342e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00342e",
+  "end": "003434",
+  "box": "keyword",
+  "jp": "手紙",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003434",
+  "end": "003436",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003436",
+  "end": "003438",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003438",
+  "end": "003444",
+  "box": "keyword",
+  "jp": "独り暮らし",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003444",
+  "end": "003446",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003446",
+  "end": "003448",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003448",
+  "end": "003450",
+  "box": "keyword",
+  "jp": "血文字",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003450",
+  "end": "003452",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003452",
+  "end": "003454",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003454",
+  "end": "003460",
+  "box": "keyword",
+  "jp": "血液恐怖症",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003460",
+  "end": "003462",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003462",
+  "end": "003464",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003464",
+  "end": "00346e",
+  "box": "keyword",
+  "jp": "お父さん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00346e",
+  "end": "003470",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003470",
+  "end": "003472",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003472",
+  "end": "00347e",
+  "box": "keyword",
+  "jp": "ストーカー",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00347e",
+  "end": "003480",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003480",
+  "end": "003482",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003482",
+  "end": "00348a",
+  "box": "keyword",
+  "jp": "夢占い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00348a",
+  "end": "00348c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00348c",
+  "end": "00348e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00348e",
+  "end": "003496",
+  "box": "keyword",
+  "jp": "宮本舞",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003496",
+  "end": "0034a0",
+  "box": "family",
+  "jp": "みやもと",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034a0",
+  "end": "0034a6",
+  "box": "given",
+  "jp": "まい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034a6",
+  "end": "0034ae",
+  "box": "keyword",
+  "jp": "管理人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034ae",
+  "end": "0034b0",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034b0",
+  "end": "0034b2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034b2",
+  "end": "0034b8",
+  "box": "keyword",
+  "jp": "おじ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034b8",
+  "end": "0034ba",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034ba",
+  "end": "0034bc",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034bc",
+  "end": "0034c6",
+  "box": "keyword",
+  "jp": "曽我哲治",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034c6",
+  "end": "0034cc",
+  "box": "family",
+  "jp": "そが",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034cc",
+  "end": "0034d4",
+  "box": "given",
+  "jp": "てつじ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034d4",
+  "end": "0034da",
+  "box": "keyword",
+  "jp": "双子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034da",
+  "end": "0034dc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034dc",
+  "end": "0034de",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034de",
+  "end": "0034e8",
+  "box": "keyword",
+  "jp": "幼馴染み",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034e8",
+  "end": "0034ea",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034ea",
+  "end": "0034ec",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034ec",
+  "end": "0034f4",
+  "box": "keyword",
+  "jp": "従姉妹",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034f4",
+  "end": "0034f6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034f6",
+  "end": "0034f8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0034f8",
+  "end": "003500",
+  "box": "keyword",
+  "jp": "男性客",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003500",
+  "end": "003502",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003502",
+  "end": "003504",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003504",
+  "end": "00350a",
+  "box": "keyword",
+  "jp": "名士",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00350a",
+  "end": "00350c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00350c",
+  "end": "00350e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00350e",
+  "end": "003514",
+  "box": "keyword",
+  "jp": "狂言",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003514",
+  "end": "003516",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003516",
+  "end": "003518",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003518",
+  "end": "00351c",
+  "box": "keyword",
+  "jp": "嘘",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00351c",
+  "end": "00351e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00351e",
+  "end": "003520",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003520",
+  "end": "00352a",
+  "box": "keyword",
+  "jp": "野上和志",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00352a",
+  "end": "003532",
+  "box": "family",
+  "jp": "のがみ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003532",
+  "end": "00353a",
+  "box": "given",
+  "jp": "かずし",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00353a",
+  "end": "003546",
+  "box": "keyword",
+  "jp": "都議会議員",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003546",
+  "end": "003548",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003548",
+  "end": "00354a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00354a",
+  "end": "003552",
+  "box": "keyword",
+  "jp": "宮本篤",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003552",
+  "end": "00355c",
+  "box": "family",
+  "jp": "みやもと",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00355c",
+  "end": "003564",
+  "box": "given",
+  "jp": "あつし",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003564",
+  "end": "00356a",
+  "box": "keyword",
+  "jp": "親子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00356a",
+  "end": "00356c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00356c",
+  "end": "00356e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00356e",
+  "end": "00357c",
+  "box": "keyword",
+  "jp": "スキャンダル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00357c",
+  "end": "00357e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00357e",
+  "end": "003580",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003580",
+  "end": "003588",
+  "box": "keyword",
+  "jp": "脅迫状",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003588",
+  "end": "00358a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00358a",
+  "end": "00358c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00358c",
+  "end": "003594",
+  "box": "keyword",
+  "jp": "ペット",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003594",
+  "end": "003596",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003596",
+  "end": "003598",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003598",
+  "end": "0035a2",
+  "box": "keyword",
+  "jp": "式部人見",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0035a2",
+  "end": "0035aa",
+  "box": "family",
+  "jp": "しきぶ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0035aa",
+  "end": "0035b2",
+  "box": "given",
+  "jp": "ひとみ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0035b2",
+  "end": "0035be",
+  "box": "keyword",
+  "jp": "間宮ゆうか",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0035be",
+  "end": "0035c6",
+  "box": "family",
+  "jp": "まみや",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0035c6",
+  "end": "0035c8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0035c8",
+  "end": "0035d2",
+  "box": "keyword",
+  "jp": "霧崎水明",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0035d2",
+  "end": "0035dc",
+  "box": "family",
+  "jp": "きりさき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0035dc",
+  "end": "0035e6",
+  "box": "given",
+  "jp": "すいめい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0035e6",
+  "end": "0035f0",
+  "box": "keyword",
+  "jp": "強迫観念",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0035f0",
+  "end": "0035f2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0035f2",
+  "end": "0035f4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0035f4",
+  "end": "0035fa",
+  "box": "keyword",
+  "jp": "盗聴",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0035fa",
+  "end": "0035fc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0035fc",
+  "end": "0035fe",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0035fe",
+  "end": "003608",
+  "box": "keyword",
+  "jp": "草壁太一",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003608",
+  "end": "003612",
+  "box": "family",
+  "jp": "くさかべ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003612",
+  "end": "00361a",
+  "box": "given",
+  "jp": "たいち",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00361a",
+  "end": "003620",
+  "box": "keyword",
+  "jp": "若菜",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003620",
+  "end": "003622",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003622",
+  "end": "003624",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003624",
+  "end": "00362a",
+  "box": "keyword",
+  "jp": "目撃",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00362a",
+  "end": "00362c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00362c",
+  "end": "00362e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00362e",
+  "end": "003638",
+  "box": "keyword",
+  "jp": "殺人事件",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003638",
+  "end": "00363a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00363a",
+  "end": "00363c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00363c",
+  "end": "00364e",
+  "box": "keyword",
+  "jp": "友人以上恋人未満",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00364e",
+  "end": "003650",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003650",
+  "end": "003652",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003652",
+  "end": "00365e",
+  "box": "keyword",
+  "jp": "ＪＯＦ事件",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00365e",
+  "end": "003660",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003660",
+  "end": "003662",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003662",
+  "end": "003668",
+  "box": "keyword",
+  "jp": "中断",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003668",
+  "end": "00366a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00366a",
+  "end": "00366c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00366c",
+  "end": "003672",
+  "box": "keyword",
+  "jp": "時効",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003672",
+  "end": "003674",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003674",
+  "end": "003676",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003676",
+  "end": "003688",
+  "box": "keyword",
+  "jp": "黒いレインコート",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003688",
+  "end": "00368a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00368a",
+  "end": "00368c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00368c",
+  "end": "003694",
+  "box": "keyword",
+  "jp": "元刑事",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003694",
+  "end": "003696",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003696",
+  "end": "003698",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003698",
+  "end": "00369e",
+  "box": "keyword",
+  "jp": "辞職",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00369e",
+  "end": "0036a0",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036a0",
+  "end": "0036a2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036a2",
+  "end": "0036a8",
+  "box": "keyword",
+  "jp": "御札",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036a8",
+  "end": "0036aa",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036aa",
+  "end": "0036ac",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036ac",
+  "end": "0036b2",
+  "box": "keyword",
+  "jp": "選挙",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036b2",
+  "end": "0036b4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036b4",
+  "end": "0036b6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036b6",
+  "end": "0036bc",
+  "box": "keyword",
+  "jp": "恋心",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036bc",
+  "end": "0036be",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036be",
+  "end": "0036c0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036c0",
+  "end": "0036d0",
+  "box": "keyword",
+  "jp": "演技性人格障害",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036d0",
+  "end": "0036d2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036d2",
+  "end": "0036d4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036d4",
+  "end": "0036dc",
+  "box": "keyword",
+  "jp": "テニス",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036dc",
+  "end": "0036de",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036de",
+  "end": "0036e0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036e0",
+  "end": "0036ec",
+  "box": "keyword",
+  "jp": "道明寺秋彦",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036ec",
+  "end": "0036fa",
+  "box": "family",
+  "jp": "どうみょうじ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0036fa",
+  "end": "003704",
+  "box": "given",
+  "jp": "あきひこ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003704",
+  "end": "00370a",
+  "box": "keyword",
+  "jp": "憑依",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00370a",
+  "end": "00370c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00370c",
+  "end": "00370e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00370e",
+  "end": "003718",
+  "box": "keyword",
+  "jp": "記憶喪失",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003718",
+  "end": "00371a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00371a",
+  "end": "00371c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00371c",
+  "end": "003726",
+  "box": "keyword",
+  "jp": "二重人格",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003726",
+  "end": "003728",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003728",
+  "end": "00372a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00372a",
+  "end": "003734",
+  "box": "keyword",
+  "jp": "正体不明",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003734",
+  "end": "003736",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003736",
+  "end": "003738",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003738",
+  "end": "00373e",
+  "box": "keyword",
+  "jp": "監視",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00373e",
+  "end": "003740",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003740",
+  "end": "003742",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003742",
+  "end": "003748",
+  "box": "keyword",
+  "jp": "圧力",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003748",
+  "end": "00374a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00374a",
+  "end": "00374c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00374c",
+  "end": "003754",
+  "box": "keyword",
+  "jp": "無関心",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003754",
+  "end": "003756",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003756",
+  "end": "003758",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003758",
+  "end": "003764",
+  "box": "keyword",
+  "jp": "入れ替わり",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003764",
+  "end": "003766",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003766",
+  "end": "003768",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003768",
+  "end": "003772",
+  "box": "keyword",
+  "jp": "自作自演",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003772",
+  "end": "003774",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003774",
+  "end": "003776",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003776",
+  "end": "00377c",
+  "box": "keyword",
+  "jp": "犯人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00377c",
+  "end": "00377e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00377e",
+  "end": "003780",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003780",
+  "end": "003784",
+  "box": "keyword",
+  "jp": "姪",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003784",
+  "end": "003786",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003786",
+  "end": "003788",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003788",
+  "end": "00378e",
+  "box": "keyword",
+  "jp": "殺害",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00378e",
+  "end": "003790",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003790",
+  "end": "003792",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003792",
+  "end": "003798",
+  "box": "keyword",
+  "jp": "小暮",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003798",
+  "end": "0037a0",
+  "box": "family",
+  "jp": "こぐれ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0037a0",
+  "end": "0037a2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0037a2",
+  "end": "0037ac",
+  "box": "keyword",
+  "jp": "犬童蘭子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0037ac",
+  "end": "0037b6",
+  "box": "family",
+  "jp": "いんどう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0037b6",
+  "end": "0037be",
+  "box": "given",
+  "jp": "らんこ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0037be",
+  "end": "0037cc",
+  "box": "keyword",
+  "jp": "賀茂泉かごめ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0037cc",
+  "end": "0037d8",
+  "box": "family",
+  "jp": "かもいずみ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0037d8",
+  "end": "0037da",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0037da",
+  "end": "0037e6",
+  "box": "keyword",
+  "jp": "佐々木規行",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0037e6",
+  "end": "0037ee",
+  "box": "family",
+  "jp": "ささき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0037ee",
+  "end": "0037f8",
+  "box": "given",
+  "jp": "のりゆき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0037f8",
+  "end": "003804",
+  "box": "keyword",
+  "jp": "劇団千年紀",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003804",
+  "end": "00380e",
+  "box": "family",
+  "jp": "げきだん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00380e",
+  "end": "00381a",
+  "box": "given",
+  "jp": "せんねんき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00381a",
+  "end": "003822",
+  "box": "keyword",
+  "jp": "安藤誠",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003822",
+  "end": "00382c",
+  "box": "family",
+  "jp": "あんどう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00382c",
+  "end": "003834",
+  "box": "given",
+  "jp": "まこと",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003834",
+  "end": "00383a",
+  "box": "keyword",
+  "jp": "盲目",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00383a",
+  "end": "00383c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00383c",
+  "end": "00383e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00383e",
+  "end": "003846",
+  "box": "keyword",
+  "jp": "演出家",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003846",
+  "end": "003848",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003848",
+  "end": "00384a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00384a",
+  "end": "003854",
+  "box": "keyword",
+  "jp": "心霊写真",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003854",
+  "end": "003856",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003856",
+  "end": "003858",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003858",
+  "end": "003864",
+  "box": "keyword",
+  "jp": "五十嵐理緒",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003864",
+  "end": "00386e",
+  "box": "family",
+  "jp": "いがらし",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00386e",
+  "end": "003874",
+  "box": "given",
+  "jp": "りお",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003874",
+  "end": "00387e",
+  "box": "keyword",
+  "jp": "主演女優",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00387e",
+  "end": "003880",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003880",
+  "end": "003882",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003882",
+  "end": "00388c",
+  "box": "keyword",
+  "jp": "佐伯竜彦",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00388c",
+  "end": "003894",
+  "box": "family",
+  "jp": "さえき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003894",
+  "end": "00389e",
+  "box": "given",
+  "jp": "たつひこ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00389e",
+  "end": "0038a4",
+  "box": "keyword",
+  "jp": "他殺",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038a4",
+  "end": "0038a6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038a6",
+  "end": "0038a8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038a8",
+  "end": "0038b8",
+  "box": "keyword",
+  "jp": "ＵＳＢメモリー",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038b8",
+  "end": "0038ba",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038ba",
+  "end": "0038bc",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038bc",
+  "end": "0038c4",
+  "box": "keyword",
+  "jp": "スノコ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038c4",
+  "end": "0038c6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038c6",
+  "end": "0038c8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038c8",
+  "end": "0038d4",
+  "box": "keyword",
+  "jp": "ストーカー",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038d4",
+  "end": "0038d6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038d6",
+  "end": "0038d8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038d8",
+  "end": "0038ee",
+  "box": "keyword",
+  "jp": "セキュリティーカード",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038ee",
+  "end": "0038f0",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038f0",
+  "end": "0038f2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038f2",
+  "end": "0038fe",
+  "box": "keyword",
+  "jp": "高所恐怖症",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0038fe",
+  "end": "003900",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003900",
+  "end": "003902",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003902",
+  "end": "003908",
+  "box": "keyword",
+  "jp": "相性",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003908",
+  "end": "00390a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00390a",
+  "end": "00390c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00390c",
+  "end": "003916",
+  "box": "keyword",
+  "jp": "初芝貴子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003916",
+  "end": "003920",
+  "box": "family",
+  "jp": "はつしば",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003920",
+  "end": "003928",
+  "box": "given",
+  "jp": "たかこ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003928",
+  "end": "00392e",
+  "box": "keyword",
+  "jp": "制作",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00392e",
+  "end": "003930",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003930",
+  "end": "003932",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003932",
+  "end": "003938",
+  "box": "keyword",
+  "jp": "内気",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003938",
+  "end": "00393a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00393a",
+  "end": "00393c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00393c",
+  "end": "003946",
+  "box": "keyword",
+  "jp": "瀬戸礼人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003946",
+  "end": "00394c",
+  "box": "family",
+  "jp": "せと",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00394c",
+  "end": "003954",
+  "box": "given",
+  "jp": "れいと",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003954",
+  "end": "00395a",
+  "box": "keyword",
+  "jp": "恋人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00395a",
+  "end": "00395c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00395c",
+  "end": "00395e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00395e",
+  "end": "003962",
+  "box": "keyword",
+  "jp": "血",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003962",
+  "end": "003964",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003964",
+  "end": "003966",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003966",
+  "end": "003970",
+  "box": "keyword",
+  "jp": "辻さやか",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003970",
+  "end": "003976",
+  "box": "family",
+  "jp": "つじ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003976",
+  "end": "003978",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003978",
+  "end": "003982",
+  "box": "keyword",
+  "jp": "交通事故",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003982",
+  "end": "003984",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003984",
+  "end": "003986",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003986",
+  "end": "00398c",
+  "box": "keyword",
+  "jp": "祟り",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00398c",
+  "end": "00398e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00398e",
+  "end": "003990",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003990",
+  "end": "003998",
+  "box": "keyword",
+  "jp": "民俗学",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003998",
+  "end": "00399a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00399a",
+  "end": "00399c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00399c",
+  "end": "0039b4",
+  "box": "keyword",
+  "jp": "オカルトジャーナリスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039b4",
+  "end": "0039b6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039b6",
+  "end": "0039b8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039b8",
+  "end": "0039c2",
+  "box": "keyword",
+  "jp": "多重露出",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039c2",
+  "end": "0039c4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039c4",
+  "end": "0039c6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039c6",
+  "end": "0039cc",
+  "box": "keyword",
+  "jp": "論文",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039cc",
+  "end": "0039ce",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039ce",
+  "end": "0039d0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039d0",
+  "end": "0039da",
+  "box": "keyword",
+  "jp": "捜査一課",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039da",
+  "end": "0039dc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039dc",
+  "end": "0039de",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039de",
+  "end": "0039e4",
+  "box": "keyword",
+  "jp": "霧崎",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039e4",
+  "end": "0039e6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039e6",
+  "end": "0039e8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039e8",
+  "end": "0039f0",
+  "box": "keyword",
+  "jp": "ゆうか",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039f0",
+  "end": "0039f2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039f2",
+  "end": "0039f4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039f4",
+  "end": "0039fa",
+  "box": "keyword",
+  "jp": "呪い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039fa",
+  "end": "0039fc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039fc",
+  "end": "0039fe",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0039fe",
+  "end": "003a0a",
+  "box": "keyword",
+  "jp": "自己顕示欲",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a0a",
+  "end": "003a0c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a0c",
+  "end": "003a0e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a0e",
+  "end": "003a14",
+  "box": "keyword",
+  "jp": "セリ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a14",
+  "end": "003a16",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a16",
+  "end": "003a18",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a18",
+  "end": "003a22",
+  "box": "keyword",
+  "jp": "岩永陽一",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a22",
+  "end": "003a2c",
+  "box": "family",
+  "jp": "いわなが",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a2c",
+  "end": "003a36",
+  "box": "given",
+  "jp": "よういち",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a36",
+  "end": "003a3c",
+  "box": "keyword",
+  "jp": "人見",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a3c",
+  "end": "003a3e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a3e",
+  "end": "003a40",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a40",
+  "end": "003a48",
+  "box": "keyword",
+  "jp": "失血死",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a48",
+  "end": "003a4a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a4a",
+  "end": "003a4c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a4c",
+  "end": "003a58",
+  "box": "keyword",
+  "jp": "アルコール",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a58",
+  "end": "003a5a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a5a",
+  "end": "003a5c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a5c",
+  "end": "003a68",
+  "box": "keyword",
+  "jp": "ヘアブラシ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a68",
+  "end": "003a6a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a6a",
+  "end": "003a6c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a6c",
+  "end": "003a74",
+  "box": "keyword",
+  "jp": "見返り",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a74",
+  "end": "003a76",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a76",
+  "end": "003a78",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a78",
+  "end": "003a84",
+  "box": "keyword",
+  "jp": "惚れっぽい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a84",
+  "end": "003a86",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a86",
+  "end": "003a88",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a88",
+  "end": "003a96",
+  "box": "keyword",
+  "jp": "痴情のもつれ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003a96",
+  "end": "003aa0",
+  "box": "family",
+  "jp": "ちじょう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003aa0",
+  "end": "003aa2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003aa2",
+  "end": "003aac",
+  "box": "keyword",
+  "jp": "職務怠慢",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003aac",
+  "end": "003aae",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003aae",
+  "end": "003ab0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ab0",
+  "end": "003abc",
+  "box": "keyword",
+  "jp": "ストライキ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003abc",
+  "end": "003abe",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003abe",
+  "end": "003ac0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ac0",
+  "end": "003ace",
+  "box": "keyword",
+  "jp": "ライバル関係",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ace",
+  "end": "003ad0",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ad0",
+  "end": "003ad2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ad2",
+  "end": "003ad8",
+  "box": "keyword",
+  "jp": "視力",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ad8",
+  "end": "003ada",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ada",
+  "end": "003adc",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003adc",
+  "end": "003ae2",
+  "box": "keyword",
+  "jp": "天才",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ae2",
+  "end": "003ae4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ae4",
+  "end": "003ae6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ae6",
+  "end": "003aec",
+  "box": "keyword",
+  "jp": "秘密",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003aec",
+  "end": "003aee",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003aee",
+  "end": "003af0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003af0",
+  "end": "003af8",
+  "box": "keyword",
+  "jp": "客寄せ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003af8",
+  "end": "003afa",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003afa",
+  "end": "003afc",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003afc",
+  "end": "003b02",
+  "box": "keyword",
+  "jp": "親友",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b02",
+  "end": "003b04",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b04",
+  "end": "003b06",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b06",
+  "end": "003b0c",
+  "box": "keyword",
+  "jp": "復讐",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b0c",
+  "end": "003b0e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b0e",
+  "end": "003b10",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b10",
+  "end": "003b16",
+  "box": "keyword",
+  "jp": "延期",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b16",
+  "end": "003b18",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b18",
+  "end": "003b1a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b1a",
+  "end": "003b20",
+  "box": "keyword",
+  "jp": "中止",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b20",
+  "end": "003b22",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b22",
+  "end": "003b24",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b24",
+  "end": "003b2c",
+  "box": "keyword",
+  "jp": "メール",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b2c",
+  "end": "003b2e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b2e",
+  "end": "003b30",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b30",
+  "end": "003b36",
+  "box": "keyword",
+  "jp": "憑依",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b36",
+  "end": "003b38",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b38",
+  "end": "003b3a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b3a",
+  "end": "003b3e",
+  "box": "keyword",
+  "jp": "恋",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b3e",
+  "end": "003b40",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b40",
+  "end": "003b42",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b42",
+  "end": "003b48",
+  "box": "keyword",
+  "jp": "公演",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b48",
+  "end": "003b4a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b4a",
+  "end": "003b4c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b4c",
+  "end": "003b54",
+  "box": "keyword",
+  "jp": "常世島",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b54",
+  "end": "003b60",
+  "box": "family",
+  "jp": "とこよじま",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b60",
+  "end": "003b62",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b62",
+  "end": "003b6e",
+  "box": "keyword",
+  "jp": "ストライキ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b6e",
+  "end": "003b70",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b70",
+  "end": "003b72",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b72",
+  "end": "003b7a",
+  "box": "keyword",
+  "jp": "マスク",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b7a",
+  "end": "003b7c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b7c",
+  "end": "003b7e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b7e",
+  "end": "003b8e",
+  "box": "keyword",
+  "jp": "リゾートホテル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b8e",
+  "end": "003b90",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b90",
+  "end": "003b92",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b92",
+  "end": "003b98",
+  "box": "keyword",
+  "jp": "幽霊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b98",
+  "end": "003b9a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b9a",
+  "end": "003b9c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003b9c",
+  "end": "003ba2",
+  "box": "keyword",
+  "jp": "病院",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ba2",
+  "end": "003ba4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ba4",
+  "end": "003ba6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ba6",
+  "end": "003bb0",
+  "box": "keyword",
+  "jp": "患者の霊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003bb0",
+  "end": "003bb2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003bb2",
+  "end": "003bb4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003bb4",
+  "end": "003bbe",
+  "box": "keyword",
+  "jp": "土着宗教",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003bbe",
+  "end": "003bc0",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003bc0",
+  "end": "003bc2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003bc2",
+  "end": "003bca",
+  "box": "keyword",
+  "jp": "支配人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003bca",
+  "end": "003bcc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003bcc",
+  "end": "003bce",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003bce",
+  "end": "003bd4",
+  "box": "keyword",
+  "jp": "楡枝",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003bd4",
+  "end": "003bde",
+  "box": "family",
+  "jp": "にれえだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003bde",
+  "end": "003be0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003be0",
+  "end": "003bec",
+  "box": "keyword",
+  "jp": "柿崎幸之助",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003bec",
+  "end": "003bf6",
+  "box": "family",
+  "jp": "かきざき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003bf6",
+  "end": "003c02",
+  "box": "given",
+  "jp": "こうのすけ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c02",
+  "end": "003c0a",
+  "box": "keyword",
+  "jp": "常連客",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c0a",
+  "end": "003c0c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c0c",
+  "end": "003c0e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c0e",
+  "end": "003c12",
+  "box": "keyword",
+  "jp": "谷",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c12",
+  "end": "003c14",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c14",
+  "end": "003c16",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c16",
+  "end": "003c1c",
+  "box": "keyword",
+  "jp": "作家",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c1c",
+  "end": "003c1e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c1e",
+  "end": "003c20",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c20",
+  "end": "003c30",
+  "box": "keyword",
+  "jp": "シングルルーム",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c30",
+  "end": "003c32",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c32",
+  "end": "003c34",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c34",
+  "end": "003c3a",
+  "box": "keyword",
+  "jp": "別館",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c3a",
+  "end": "003c3c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c3c",
+  "end": "003c3e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c3e",
+  "end": "003c46",
+  "box": "keyword",
+  "jp": "ビーチ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c46",
+  "end": "003c48",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c48",
+  "end": "003c4a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c4a",
+  "end": "003c54",
+  "box": "keyword",
+  "jp": "臓器移植",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c54",
+  "end": "003c56",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c56",
+  "end": "003c58",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c58",
+  "end": "003c60",
+  "box": "keyword",
+  "jp": "看護師",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c60",
+  "end": "003c62",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c62",
+  "end": "003c64",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c64",
+  "end": "003c70",
+  "box": "keyword",
+  "jp": "七原のぞみ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c70",
+  "end": "003c7a",
+  "box": "family",
+  "jp": "ななはら",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c7a",
+  "end": "003c7c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c7c",
+  "end": "003c82",
+  "box": "keyword",
+  "jp": "福井",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c82",
+  "end": "003c84",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c84",
+  "end": "003c86",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c86",
+  "end": "003c8c",
+  "box": "keyword",
+  "jp": "医師",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c8c",
+  "end": "003c8e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c8e",
+  "end": "003c90",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003c90",
+  "end": "003ca6",
+  "box": "keyword",
+  "jp": "刑事部機動捜査隊隊長",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ca6",
+  "end": "003ca8",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ca8",
+  "end": "003caa",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003caa",
+  "end": "003cb6",
+  "box": "keyword",
+  "jp": "道明寺警視",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003cb6",
+  "end": "003cb8",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003cb8",
+  "end": "003cba",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003cba",
+  "end": "003cc0",
+  "box": "keyword",
+  "jp": "便宜",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003cc0",
+  "end": "003cc2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003cc2",
+  "end": "003cc4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003cc4",
+  "end": "003cce",
+  "box": "keyword",
+  "jp": "大野原剛",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003cce",
+  "end": "003cda",
+  "box": "family",
+  "jp": "おおのはら",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003cda",
+  "end": "003ce2",
+  "box": "given",
+  "jp": "つよし",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ce2",
+  "end": "003cf0",
+  "box": "keyword",
+  "jp": "ダブルルーム",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003cf0",
+  "end": "003cf2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003cf2",
+  "end": "003cf4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003cf4",
+  "end": "003cfa",
+  "box": "keyword",
+  "jp": "忠犬",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003cfa",
+  "end": "003cfc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003cfc",
+  "end": "003cfe",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003cfe",
+  "end": "003d06",
+  "box": "keyword",
+  "jp": "火蜥蜴",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d06",
+  "end": "003d10",
+  "box": "family",
+  "jp": "ひとかげ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d10",
+  "end": "003d12",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d12",
+  "end": "003d18",
+  "box": "keyword",
+  "jp": "電話",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d18",
+  "end": "003d1a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d1a",
+  "end": "003d1c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d1c",
+  "end": "003d24",
+  "box": "keyword",
+  "jp": "手術跡",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d24",
+  "end": "003d26",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d26",
+  "end": "003d28",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d28",
+  "end": "003d2e",
+  "box": "keyword",
+  "jp": "臓器",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d2e",
+  "end": "003d30",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d30",
+  "end": "003d32",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d32",
+  "end": "003d3c",
+  "box": "keyword",
+  "jp": "青山医院",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d3c",
+  "end": "003d3e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d3e",
+  "end": "003d40",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d40",
+  "end": "003d4c",
+  "box": "keyword",
+  "jp": "ホテルマン",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d4c",
+  "end": "003d4e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d4e",
+  "end": "003d50",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d50",
+  "end": "003d5a",
+  "box": "keyword",
+  "jp": "副支配人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d5a",
+  "end": "003d5c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d5c",
+  "end": "003d5e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d5e",
+  "end": "003d62",
+  "box": "keyword",
+  "jp": "鳳",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d62",
+  "end": "003d6c",
+  "box": "family",
+  "jp": "おおとり",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d6c",
+  "end": "003d6e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d6e",
+  "end": "003d78",
+  "box": "keyword",
+  "jp": "海千山千",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d78",
+  "end": "003d7a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d7a",
+  "end": "003d7c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d7c",
+  "end": "003d82",
+  "box": "keyword",
+  "jp": "中畑",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d82",
+  "end": "003d84",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d84",
+  "end": "003d86",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d86",
+  "end": "003d90",
+  "box": "keyword",
+  "jp": "商売の女",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d90",
+  "end": "003d92",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d92",
+  "end": "003d94",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d94",
+  "end": "003d9a",
+  "box": "keyword",
+  "jp": "犯人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d9a",
+  "end": "003d9c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d9c",
+  "end": "003d9e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003d9e",
+  "end": "003da8",
+  "box": "keyword",
+  "jp": "都市伝説",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003da8",
+  "end": "003daa",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003daa",
+  "end": "003dac",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003dac",
+  "end": "003dbc",
+  "box": "keyword",
+  "jp": "臓器ブローカー",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003dbc",
+  "end": "003dbe",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003dbe",
+  "end": "003dc0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003dc0",
+  "end": "003dca",
+  "box": "keyword",
+  "jp": "茂原義和",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003dca",
+  "end": "003dd2",
+  "box": "family",
+  "jp": "もはら",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003dd2",
+  "end": "003ddc",
+  "box": "given",
+  "jp": "よしかず",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ddc",
+  "end": "003de6",
+  "box": "keyword",
+  "jp": "豊島達志",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003de6",
+  "end": "003df0",
+  "box": "family",
+  "jp": "とよしま",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003df0",
+  "end": "003df8",
+  "box": "given",
+  "jp": "たつし",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003df8",
+  "end": "003e02",
+  "box": "keyword",
+  "jp": "河西真人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e02",
+  "end": "003e0a",
+  "box": "family",
+  "jp": "かさい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e0a",
+  "end": "003e12",
+  "box": "given",
+  "jp": "まさと",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e12",
+  "end": "003e1a",
+  "box": "keyword",
+  "jp": "天羽修",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e1a",
+  "end": "003e22",
+  "box": "family",
+  "jp": "あもう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e22",
+  "end": "003e2a",
+  "box": "given",
+  "jp": "おさむ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e2a",
+  "end": "003e32",
+  "box": "keyword",
+  "jp": "お飾り",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e32",
+  "end": "003e34",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e34",
+  "end": "003e36",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e36",
+  "end": "003e46",
+  "box": "keyword",
+  "jp": "人目を避けた宿",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e46",
+  "end": "003e48",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e48",
+  "end": "003e4a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e4a",
+  "end": "003e5c",
+  "box": "keyword",
+  "jp": "鴨根大学付属病院",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e5c",
+  "end": "003e5e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e5e",
+  "end": "003e60",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e60",
+  "end": "003e6e",
+  "box": "keyword",
+  "jp": "マスコミ対策",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e6e",
+  "end": "003e70",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e70",
+  "end": "003e72",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e72",
+  "end": "003e78",
+  "box": "keyword",
+  "jp": "新宿",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e78",
+  "end": "003e7a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e7a",
+  "end": "003e7c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e7c",
+  "end": "003e82",
+  "box": "keyword",
+  "jp": "蘇生",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e82",
+  "end": "003e84",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e84",
+  "end": "003e86",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e86",
+  "end": "003e98",
+  "box": "keyword",
+  "jp": "フィールドワーク",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e98",
+  "end": "003e9a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e9a",
+  "end": "003e9c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003e9c",
+  "end": "003ea2",
+  "box": "keyword",
+  "jp": "恋人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ea2",
+  "end": "003ea4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ea4",
+  "end": "003ea6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ea6",
+  "end": "003eaa",
+  "box": "keyword",
+  "jp": "妹",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003eaa",
+  "end": "003eac",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003eac",
+  "end": "003eae",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003eae",
+  "end": "003eb6",
+  "box": "keyword",
+  "jp": "ゾンビ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003eb6",
+  "end": "003eb8",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003eb8",
+  "end": "003eba",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003eba",
+  "end": "003ec4",
+  "box": "keyword",
+  "jp": "医療事故",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ec4",
+  "end": "003ec6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ec6",
+  "end": "003ec8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ec8",
+  "end": "003ece",
+  "box": "keyword",
+  "jp": "治療",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ece",
+  "end": "003ed0",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ed0",
+  "end": "003ed2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ed2",
+  "end": "003edc",
+  "box": "keyword",
+  "jp": "スクープ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003edc",
+  "end": "003ede",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ede",
+  "end": "003ee0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ee0",
+  "end": "003ee6",
+  "box": "keyword",
+  "jp": "偽証",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ee6",
+  "end": "003ee8",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ee8",
+  "end": "003eea",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003eea",
+  "end": "003ef2",
+  "box": "keyword",
+  "jp": "流星号",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ef2",
+  "end": "003ef4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ef4",
+  "end": "003ef6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ef6",
+  "end": "003efe",
+  "box": "keyword",
+  "jp": "目論見",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003efe",
+  "end": "003f08",
+  "box": "family",
+  "jp": "もくろみ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f08",
+  "end": "003f0a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f0a",
+  "end": "003f1a",
+  "box": "keyword",
+  "jp": "スイートルーム",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f1a",
+  "end": "003f1c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f1c",
+  "end": "003f1e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f1e",
+  "end": "003f24",
+  "box": "keyword",
+  "jp": "人見",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f24",
+  "end": "003f26",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f26",
+  "end": "003f28",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f28",
+  "end": "003f2e",
+  "box": "keyword",
+  "jp": "阻害",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f2e",
+  "end": "003f30",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f30",
+  "end": "003f32",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f32",
+  "end": "003f3a",
+  "box": "keyword",
+  "jp": "安曇優",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f3a",
+  "end": "003f42",
+  "box": "family",
+  "jp": "あずみ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f42",
+  "end": "003f4a",
+  "box": "given",
+  "jp": "すぐる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f4a",
+  "end": "003f54",
+  "box": "keyword",
+  "jp": "落合圭三",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f54",
+  "end": "003f5e",
+  "box": "family",
+  "jp": "おちあい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f5e",
+  "end": "003f68",
+  "box": "given",
+  "jp": "けいぞう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f68",
+  "end": "003f70",
+  "box": "keyword",
+  "jp": "野良犬",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f70",
+  "end": "003f72",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f72",
+  "end": "003f74",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f74",
+  "end": "003f7c",
+  "box": "keyword",
+  "jp": "お一人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f7c",
+  "end": "003f7e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f7e",
+  "end": "003f80",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f80",
+  "end": "003f8a",
+  "box": "keyword",
+  "jp": "徳増健二",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f8a",
+  "end": "003f94",
+  "box": "family",
+  "jp": "とくます",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f94",
+  "end": "003f9c",
+  "box": "given",
+  "jp": "けんじ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003f9c",
+  "end": "003fa2",
+  "box": "keyword",
+  "jp": "青山",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fa2",
+  "end": "003fa4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fa4",
+  "end": "003fa6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fa6",
+  "end": "003fac",
+  "box": "keyword",
+  "jp": "警部",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fac",
+  "end": "003fae",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fae",
+  "end": "003fb0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fb0",
+  "end": "003fba",
+  "box": "keyword",
+  "jp": "小暮さん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fba",
+  "end": "003fbc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fbc",
+  "end": "003fbe",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fbe",
+  "end": "003fcc",
+  "box": "keyword",
+  "jp": "賀茂泉警部補",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fcc",
+  "end": "003fce",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fce",
+  "end": "003fd0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fd0",
+  "end": "003fd8",
+  "box": "keyword",
+  "jp": "兄さん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fd8",
+  "end": "003fda",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fda",
+  "end": "003fdc",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fdc",
+  "end": "003fe8",
+  "box": "keyword",
+  "jp": "ゆうかさん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fe8",
+  "end": "003fea",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fea",
+  "end": "003fec",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003fec",
+  "end": "003ff2",
+  "box": "keyword",
+  "jp": "手記",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ff2",
+  "end": "003ff4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ff4",
+  "end": "003ff6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ff6",
+  "end": "003ffe",
+  "box": "keyword",
+  "jp": "風土病",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:003ffe",
+  "end": "004000",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004000",
+  "end": "004002",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004002",
+  "end": "004008",
+  "box": "keyword",
+  "jp": "感染",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004008",
+  "end": "00400a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00400a",
+  "end": "00400c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00400c",
+  "end": "004012",
+  "box": "keyword",
+  "jp": "故郷",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004012",
+  "end": "00401c",
+  "box": "family",
+  "jp": "ふるさと",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00401c",
+  "end": "00401e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00401e",
+  "end": "004028",
+  "box": "keyword",
+  "jp": "賀茂泉家",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004028",
+  "end": "00402a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00402a",
+  "end": "00402c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00402c",
+  "end": "004034",
+  "box": "keyword",
+  "jp": "お父様",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004034",
+  "end": "004036",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004036",
+  "end": "004038",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004038",
+  "end": "004040",
+  "box": "keyword",
+  "jp": "お母様",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004040",
+  "end": "004042",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004042",
+  "end": "004044",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004044",
+  "end": "00404c",
+  "box": "keyword",
+  "jp": "お友達",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00404c",
+  "end": "00404e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00404e",
+  "end": "004050",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004050",
+  "end": "004056",
+  "box": "keyword",
+  "jp": "千鶴",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004056",
+  "end": "00405e",
+  "box": "family",
+  "jp": "ちづる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00405e",
+  "end": "004060",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004060",
+  "end": "00406e",
+  "box": "keyword",
+  "jp": "お手伝いさん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00406e",
+  "end": "004070",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004070",
+  "end": "004072",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004072",
+  "end": "00407c",
+  "box": "keyword",
+  "jp": "跡取り娘",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00407c",
+  "end": "00407e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00407e",
+  "end": "004080",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004080",
+  "end": "00408e",
+  "box": "keyword",
+  "jp": "おばあちゃん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00408e",
+  "end": "004090",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004090",
+  "end": "004092",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004092",
+  "end": "00409e",
+  "box": "keyword",
+  "jp": "座敷わらし",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00409e",
+  "end": "0040a6",
+  "box": "family",
+  "jp": "ざしき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040a6",
+  "end": "0040a8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040a8",
+  "end": "0040ac",
+  "box": "keyword",
+  "jp": "妹",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040ac",
+  "end": "0040ae",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040ae",
+  "end": "0040b0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040b0",
+  "end": "0040bc",
+  "box": "keyword",
+  "jp": "お姉ちゃん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040bc",
+  "end": "0040be",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040be",
+  "end": "0040c0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040c0",
+  "end": "0040c6",
+  "box": "keyword",
+  "jp": "双子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040c6",
+  "end": "0040c8",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040c8",
+  "end": "0040ca",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040ca",
+  "end": "0040d0",
+  "box": "keyword",
+  "jp": "恋人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040d0",
+  "end": "0040d2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040d2",
+  "end": "0040d4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040d4",
+  "end": "0040dc",
+  "box": "keyword",
+  "jp": "おばけ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040dc",
+  "end": "0040de",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040de",
+  "end": "0040e0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040e0",
+  "end": "0040e6",
+  "box": "keyword",
+  "jp": "火事",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040e6",
+  "end": "0040e8",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040e8",
+  "end": "0040ea",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040ea",
+  "end": "0040f0",
+  "box": "keyword",
+  "jp": "放火",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040f0",
+  "end": "0040f2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040f2",
+  "end": "0040f4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040f4",
+  "end": "0040fa",
+  "box": "keyword",
+  "jp": "小倉",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040fa",
+  "end": "0040fc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040fc",
+  "end": "0040fe",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0040fe",
+  "end": "004106",
+  "box": "keyword",
+  "jp": "封建的",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004106",
+  "end": "004108",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004108",
+  "end": "00410a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00410a",
+  "end": "004110",
+  "box": "keyword",
+  "jp": "老婆",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004110",
+  "end": "004112",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004112",
+  "end": "004114",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004114",
+  "end": "004118",
+  "box": "keyword",
+  "jp": "鬼",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004118",
+  "end": "00411a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00411a",
+  "end": "00411c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00411c",
+  "end": "004132",
+  "box": "keyword",
+  "jp": "ちーちゃんのお母さん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004132",
+  "end": "004134",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004134",
+  "end": "004136",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004136",
+  "end": "00413c",
+  "box": "keyword",
+  "jp": "犯人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00413c",
+  "end": "00413e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00413e",
+  "end": "004140",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004140",
+  "end": "004148",
+  "box": "keyword",
+  "jp": "いい人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004148",
+  "end": "00414a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00414a",
+  "end": "00414c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00414c",
+  "end": "004154",
+  "box": "keyword",
+  "jp": "抱っこ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004154",
+  "end": "004156",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004156",
+  "end": "004158",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004158",
+  "end": "004160",
+  "box": "keyword",
+  "jp": "お人形",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004160",
+  "end": "004162",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004162",
+  "end": "004164",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004164",
+  "end": "004170",
+  "box": "keyword",
+  "jp": "お巡りさん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004170",
+  "end": "004172",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004172",
+  "end": "004174",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004174",
+  "end": "00417e",
+  "box": "keyword",
+  "jp": "時代錯誤",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00417e",
+  "end": "004180",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004180",
+  "end": "004182",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004182",
+  "end": "004188",
+  "box": "keyword",
+  "jp": "厳格",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004188",
+  "end": "00418a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00418a",
+  "end": "00418c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00418c",
+  "end": "004192",
+  "box": "keyword",
+  "jp": "指輪",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004192",
+  "end": "004194",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004194",
+  "end": "004196",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004196",
+  "end": "00419c",
+  "box": "keyword",
+  "jp": "血縁",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00419c",
+  "end": "00419e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00419e",
+  "end": "0041a0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041a0",
+  "end": "0041a4",
+  "box": "keyword",
+  "jp": "仇",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041a4",
+  "end": "0041ac",
+  "box": "family",
+  "jp": "かたき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041ac",
+  "end": "0041ae",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041ae",
+  "end": "0041b4",
+  "box": "keyword",
+  "jp": "山姥",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041b4",
+  "end": "0041b6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041b6",
+  "end": "0041b8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041b8",
+  "end": "0041be",
+  "box": "keyword",
+  "jp": "親子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041be",
+  "end": "0041c0",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041c0",
+  "end": "0041c2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041c2",
+  "end": "0041c8",
+  "box": "keyword",
+  "jp": "写真",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041c8",
+  "end": "0041ca",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041ca",
+  "end": "0041cc",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041cc",
+  "end": "0041d2",
+  "box": "keyword",
+  "jp": "子宝",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041d2",
+  "end": "0041d4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041d4",
+  "end": "0041d6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041d6",
+  "end": "0041e0",
+  "box": "keyword",
+  "jp": "政略結婚",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041e0",
+  "end": "0041e2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041e2",
+  "end": "0041e4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041e4",
+  "end": "0041f0",
+  "box": "keyword",
+  "jp": "不要なもの",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041f0",
+  "end": "0041f2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041f2",
+  "end": "0041f4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041f4",
+  "end": "0041fa",
+  "box": "keyword",
+  "jp": "復讐",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041fa",
+  "end": "0041fc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041fc",
+  "end": "0041fe",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0041fe",
+  "end": "004206",
+  "box": "keyword",
+  "jp": "捨てた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004206",
+  "end": "004208",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004208",
+  "end": "00420a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00420a",
+  "end": "004210",
+  "box": "keyword",
+  "jp": "宮司",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004210",
+  "end": "004212",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004212",
+  "end": "004214",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004214",
+  "end": "00421e",
+  "box": "keyword",
+  "jp": "そっくり",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00421e",
+  "end": "004220",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004220",
+  "end": "004222",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004222",
+  "end": "00422e",
+  "box": "keyword",
+  "jp": "ちーちゃん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00422e",
+  "end": "004230",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004230",
+  "end": "004232",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004232",
+  "end": "004238",
+  "box": "keyword",
+  "jp": "父親",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004238",
+  "end": "00423a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00423a",
+  "end": "00423c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00423c",
+  "end": "004246",
+  "box": "keyword",
+  "jp": "ピリピリ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004246",
+  "end": "004248",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004248",
+  "end": "00424a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00424a",
+  "end": "004254",
+  "box": "keyword",
+  "jp": "言いなり",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004254",
+  "end": "004256",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004256",
+  "end": "004258",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004258",
+  "end": "004272",
+  "box": "keyword",
+  "jp": "いなくなってしまえばいい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004272",
+  "end": "004274",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004274",
+  "end": "004276",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004276",
+  "end": "004284",
+  "box": "keyword",
+  "jp": "忌むべきもの",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004284",
+  "end": "004286",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004286",
+  "end": "004288",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004288",
+  "end": "004298",
+  "box": "keyword",
+  "jp": "歴史のある神社",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004298",
+  "end": "00429a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00429a",
+  "end": "00429c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00429c",
+  "end": "0042b2",
+  "box": "keyword",
+  "jp": "なくなっちゃえばいい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042b2",
+  "end": "0042b4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042b4",
+  "end": "0042b6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042b6",
+  "end": "0042ba",
+  "box": "keyword",
+  "jp": "妾",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042ba",
+  "end": "0042c2",
+  "box": "family",
+  "jp": "めかけ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042c2",
+  "end": "0042c4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042c4",
+  "end": "0042ca",
+  "box": "keyword",
+  "jp": "遺産",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042ca",
+  "end": "0042cc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042cc",
+  "end": "0042ce",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042ce",
+  "end": "0042d4",
+  "box": "keyword",
+  "jp": "愛人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042d4",
+  "end": "0042d6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042d6",
+  "end": "0042d8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042d8",
+  "end": "0042e2",
+  "box": "keyword",
+  "jp": "お母さん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042e2",
+  "end": "0042e4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042e4",
+  "end": "0042e6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042e6",
+  "end": "0042ec",
+  "box": "keyword",
+  "jp": "乾署",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042ec",
+  "end": "0042f8",
+  "box": "family",
+  "jp": "いぬいしょ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042f8",
+  "end": "0042fa",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0042fa",
+  "end": "004300",
+  "box": "keyword",
+  "jp": "新人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004300",
+  "end": "004302",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004302",
+  "end": "004304",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004304",
+  "end": "00430a",
+  "box": "keyword",
+  "jp": "幽霊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00430a",
+  "end": "00430c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00430c",
+  "end": "00430e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00430e",
+  "end": "00431c",
+  "box": "keyword",
+  "jp": "エレベーター",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00431c",
+  "end": "00431e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00431e",
+  "end": "004320",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004320",
+  "end": "004328",
+  "box": "keyword",
+  "jp": "大流血",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004328",
+  "end": "00432a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00432a",
+  "end": "00432c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00432c",
+  "end": "004338",
+  "box": "keyword",
+  "jp": "血液恐怖症",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004338",
+  "end": "00433a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00433a",
+  "end": "00433c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00433c",
+  "end": "004342",
+  "box": "keyword",
+  "jp": "血糊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004342",
+  "end": "00434a",
+  "box": "family",
+  "jp": "ちのり",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00434a",
+  "end": "00434c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00434c",
+  "end": "004356",
+  "box": "keyword",
+  "jp": "奇妙な客",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004356",
+  "end": "004358",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004358",
+  "end": "00435a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00435a",
+  "end": "004362",
+  "box": "keyword",
+  "jp": "警視庁",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004362",
+  "end": "004364",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004364",
+  "end": "004366",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004366",
+  "end": "00436e",
+  "box": "keyword",
+  "jp": "墓石屋",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00436e",
+  "end": "004370",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004370",
+  "end": "004372",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004372",
+  "end": "004378",
+  "box": "keyword",
+  "jp": "美人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004378",
+  "end": "00437a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00437a",
+  "end": "00437c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00437c",
+  "end": "004384",
+  "box": "keyword",
+  "jp": "嫁さん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004384",
+  "end": "004386",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004386",
+  "end": "004388",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004388",
+  "end": "004390",
+  "box": "keyword",
+  "jp": "管理官",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004390",
+  "end": "004392",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004392",
+  "end": "004394",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004394",
+  "end": "00439e",
+  "box": "keyword",
+  "jp": "御園雛子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00439e",
+  "end": "0043a6",
+  "box": "family",
+  "jp": "みその",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043a6",
+  "end": "0043ae",
+  "box": "given",
+  "jp": "ひなこ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043ae",
+  "end": "0043b8",
+  "box": "keyword",
+  "jp": "警察手帳",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043b8",
+  "end": "0043ba",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043ba",
+  "end": "0043bc",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043bc",
+  "end": "0043c6",
+  "box": "keyword",
+  "jp": "捜査一課",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043c6",
+  "end": "0043c8",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043c8",
+  "end": "0043ca",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043ca",
+  "end": "0043d6",
+  "box": "keyword",
+  "jp": "佐々木課長",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043d6",
+  "end": "0043d8",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043d8",
+  "end": "0043da",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043da",
+  "end": "0043e6",
+  "box": "keyword",
+  "jp": "内密な捜査",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043e6",
+  "end": "0043e8",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043e8",
+  "end": "0043ea",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043ea",
+  "end": "0043f0",
+  "box": "keyword",
+  "jp": "殺人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043f0",
+  "end": "0043f2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043f2",
+  "end": "0043f4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043f4",
+  "end": "0043fe",
+  "box": "keyword",
+  "jp": "内部告発",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0043fe",
+  "end": "004400",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004400",
+  "end": "004402",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004402",
+  "end": "004408",
+  "box": "keyword",
+  "jp": "犯人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004408",
+  "end": "00440a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00440a",
+  "end": "00440c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00440c",
+  "end": "00441c",
+  "box": "keyword",
+  "jp": "証拠品保管倉庫",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00441c",
+  "end": "00441e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00441e",
+  "end": "004420",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004420",
+  "end": "004428",
+  "box": "keyword",
+  "jp": "協力者",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004428",
+  "end": "00442a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00442a",
+  "end": "00442c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00442c",
+  "end": "004438",
+  "box": "keyword",
+  "jp": "年若い刑事",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004438",
+  "end": "00443a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00443a",
+  "end": "00443c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00443c",
+  "end": "004444",
+  "box": "keyword",
+  "jp": "原朋子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004444",
+  "end": "00444a",
+  "box": "family",
+  "jp": "はら",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00444a",
+  "end": "004452",
+  "box": "given",
+  "jp": "ともこ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004452",
+  "end": "004458",
+  "box": "keyword",
+  "jp": "施設",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004458",
+  "end": "00445a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00445a",
+  "end": "00445c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00445c",
+  "end": "004464",
+  "box": "keyword",
+  "jp": "研究所",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004464",
+  "end": "004466",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004466",
+  "end": "004468",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004468",
+  "end": "004470",
+  "box": "keyword",
+  "jp": "超能力",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004470",
+  "end": "004472",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004472",
+  "end": "004474",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004474",
+  "end": "004484",
+  "box": "keyword",
+  "jp": "サイコメトリー",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004484",
+  "end": "004486",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004486",
+  "end": "004488",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004488",
+  "end": "004492",
+  "box": "keyword",
+  "jp": "協力要請",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004492",
+  "end": "004494",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004494",
+  "end": "004496",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004496",
+  "end": "00449e",
+  "box": "keyword",
+  "jp": "ミイラ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00449e",
+  "end": "0044a0",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044a0",
+  "end": "0044a2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044a2",
+  "end": "0044ac",
+  "box": "keyword",
+  "jp": "腐乱死体",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044ac",
+  "end": "0044ae",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044ae",
+  "end": "0044b0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044b0",
+  "end": "0044ba",
+  "box": "keyword",
+  "jp": "誘拐事件",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044ba",
+  "end": "0044bc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044bc",
+  "end": "0044be",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044be",
+  "end": "0044c4",
+  "box": "keyword",
+  "jp": "失踪",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044c4",
+  "end": "0044c6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044c6",
+  "end": "0044c8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044c8",
+  "end": "0044da",
+  "box": "keyword",
+  "jp": "連続猟奇殺人事件",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044da",
+  "end": "0044dc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044dc",
+  "end": "0044de",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044de",
+  "end": "0044e8",
+  "box": "keyword",
+  "jp": "爆発事故",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044e8",
+  "end": "0044ea",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044ea",
+  "end": "0044ec",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044ec",
+  "end": "0044f6",
+  "box": "keyword",
+  "jp": "同一人物",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044f6",
+  "end": "0044f8",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044f8",
+  "end": "0044fa",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0044fa",
+  "end": "004502",
+  "box": "keyword",
+  "jp": "被害者",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004502",
+  "end": "004504",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004504",
+  "end": "004506",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004506",
+  "end": "00450e",
+  "box": "keyword",
+  "jp": "１０階",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00450e",
+  "end": "004510",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004510",
+  "end": "004512",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004512",
+  "end": "00451a",
+  "box": "keyword",
+  "jp": "１２階",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00451a",
+  "end": "00451c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00451c",
+  "end": "00451e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00451e",
+  "end": "00452c",
+  "box": "keyword",
+  "jp": "大きな裂け目",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00452c",
+  "end": "00452e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00452e",
+  "end": "004530",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004530",
+  "end": "00453c",
+  "box": "keyword",
+  "jp": "ＪＯＦ事件",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00453c",
+  "end": "00453e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00453e",
+  "end": "004540",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004540",
+  "end": "004546",
+  "box": "keyword",
+  "jp": "資料",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004546",
+  "end": "004548",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004548",
+  "end": "00454a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00454a",
+  "end": "004554",
+  "box": "keyword",
+  "jp": "殺害現場",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004554",
+  "end": "004556",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004556",
+  "end": "004558",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004558",
+  "end": "00455e",
+  "box": "keyword",
+  "jp": "証拠",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00455e",
+  "end": "004560",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004560",
+  "end": "004562",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004562",
+  "end": "004568",
+  "box": "keyword",
+  "jp": "死体",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004568",
+  "end": "00456a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00456a",
+  "end": "00456c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00456c",
+  "end": "004578",
+  "box": "keyword",
+  "jp": "神隠し事件",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004578",
+  "end": "00457a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00457a",
+  "end": "00457c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00457c",
+  "end": "004580",
+  "box": "keyword",
+  "jp": "薫",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004580",
+  "end": "004588",
+  "box": "family",
+  "jp": "かおる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004588",
+  "end": "00458a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00458a",
+  "end": "004594",
+  "box": "keyword",
+  "jp": "佐倉先輩",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004594",
+  "end": "00459c",
+  "box": "family",
+  "jp": "さくら",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00459c",
+  "end": "00459e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00459e",
+  "end": "0045a4",
+  "box": "keyword",
+  "jp": "ミキ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0045a4",
+  "end": "0045a6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0045a6",
+  "end": "0045a8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0045a8",
+  "end": "0045b2",
+  "box": "keyword",
+  "jp": "霧崎水明",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0045b2",
+  "end": "0045bc",
+  "box": "family",
+  "jp": "きりさき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0045bc",
+  "end": "0045c6",
+  "box": "given",
+  "jp": "すいめい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0045c6",
+  "end": "0045d0",
+  "box": "keyword",
+  "jp": "留年確定",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0045d0",
+  "end": "0045d2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0045d2",
+  "end": "0045d4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0045d4",
+  "end": "0045de",
+  "box": "keyword",
+  "jp": "湯川果歩",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0045de",
+  "end": "0045e6",
+  "box": "family",
+  "jp": "ゆがわ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0045e6",
+  "end": "0045ec",
+  "box": "given",
+  "jp": "かほ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0045ec",
+  "end": "0045f6",
+  "box": "keyword",
+  "jp": "レポート",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0045f6",
+  "end": "0045f8",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0045f8",
+  "end": "0045fa",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0045fa",
+  "end": "004604",
+  "box": "keyword",
+  "jp": "藤原朝希",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004604",
+  "end": "00460e",
+  "box": "family",
+  "jp": "ふじわら",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00460e",
+  "end": "004616",
+  "box": "given",
+  "jp": "あさき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004616",
+  "end": "004626",
+  "box": "keyword",
+  "jp": "オカルトマニア",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004626",
+  "end": "004628",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004628",
+  "end": "00462a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00462a",
+  "end": "004632",
+  "box": "keyword",
+  "jp": "メル友",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004632",
+  "end": "004634",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004634",
+  "end": "004636",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004636",
+  "end": "00463c",
+  "box": "keyword",
+  "jp": "訛り",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00463c",
+  "end": "004642",
+  "box": "family",
+  "jp": "なま",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004642",
+  "end": "004644",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004644",
+  "end": "00464e",
+  "box": "keyword",
+  "jp": "トラウマ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00464e",
+  "end": "004650",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004650",
+  "end": "004652",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004652",
+  "end": "00465e",
+  "box": "keyword",
+  "jp": "狗山女学校",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00465e",
+  "end": "004660",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004660",
+  "end": "004662",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004662",
+  "end": "004668",
+  "box": "keyword",
+  "jp": "偏屈",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004668",
+  "end": "00466a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00466a",
+  "end": "00466c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00466c",
+  "end": "004672",
+  "box": "keyword",
+  "jp": "親友",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004672",
+  "end": "004674",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004674",
+  "end": "004676",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004676",
+  "end": "00467c",
+  "box": "keyword",
+  "jp": "遺体",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00467c",
+  "end": "00467e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00467e",
+  "end": "004680",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004680",
+  "end": "004688",
+  "box": "keyword",
+  "jp": "猟奇的",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004688",
+  "end": "00468a",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00468a",
+  "end": "00468c",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00468c",
+  "end": "004692",
+  "box": "keyword",
+  "jp": "妊娠",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004692",
+  "end": "004694",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004694",
+  "end": "004696",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004696",
+  "end": "00469e",
+  "box": "keyword",
+  "jp": "焼却炉",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00469e",
+  "end": "0046a0",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046a0",
+  "end": "0046a2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046a2",
+  "end": "0046a8",
+  "box": "keyword",
+  "jp": "学生",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046a8",
+  "end": "0046aa",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046aa",
+  "end": "0046ac",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046ac",
+  "end": "0046b2",
+  "box": "keyword",
+  "jp": "胎児",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046b2",
+  "end": "0046b4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046b4",
+  "end": "0046b6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046b6",
+  "end": "0046be",
+  "box": "keyword",
+  "jp": "Ｂ事件",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046be",
+  "end": "0046c0",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046c0",
+  "end": "0046c2",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046c2",
+  "end": "0046ca",
+  "box": "keyword",
+  "jp": "悪趣味",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046ca",
+  "end": "0046cc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046cc",
+  "end": "0046ce",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046ce",
+  "end": "0046d8",
+  "box": "keyword",
+  "jp": "都市伝説",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046d8",
+  "end": "0046da",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046da",
+  "end": "0046dc",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046dc",
+  "end": "0046f4",
+  "box": "keyword",
+  "jp": "オカルトジャーナリスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046f4",
+  "end": "0046f6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046f6",
+  "end": "0046f8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0046f8",
+  "end": "004704",
+  "box": "keyword",
+  "jp": "もみ消した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004704",
+  "end": "004706",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004706",
+  "end": "004708",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004708",
+  "end": "00470e",
+  "box": "keyword",
+  "jp": "便乗",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00470e",
+  "end": "004710",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004710",
+  "end": "004712",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004712",
+  "end": "00471c",
+  "box": "keyword",
+  "jp": "トラブル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00471c",
+  "end": "00471e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00471e",
+  "end": "004720",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004720",
+  "end": "004726",
+  "box": "keyword",
+  "jp": "魅力",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004726",
+  "end": "004728",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004728",
+  "end": "00472a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00472a",
+  "end": "004730",
+  "box": "keyword",
+  "jp": "憎悪",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004730",
+  "end": "004732",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004732",
+  "end": "004734",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004734",
+  "end": "004742",
+  "box": "keyword",
+  "jp": "清桜女子大学",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004742",
+  "end": "004744",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004744",
+  "end": "004746",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004746",
+  "end": "00474e",
+  "box": "keyword",
+  "jp": "編纂室",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00474e",
+  "end": "004750",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004750",
+  "end": "004752",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004752",
+  "end": "00475a",
+  "box": "keyword",
+  "jp": "同一犯",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00475a",
+  "end": "00475c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00475c",
+  "end": "00475e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00475e",
+  "end": "004764",
+  "box": "keyword",
+  "jp": "小暮",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004764",
+  "end": "004766",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004766",
+  "end": "004768",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004768",
+  "end": "004770",
+  "box": "keyword",
+  "jp": "かごめ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004770",
+  "end": "004772",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004772",
+  "end": "004774",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004774",
+  "end": "00477c",
+  "box": "keyword",
+  "jp": "仏頂面",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00477c",
+  "end": "00477e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00477e",
+  "end": "004780",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004780",
+  "end": "00478a",
+  "box": "keyword",
+  "jp": "女たらし",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00478a",
+  "end": "00478c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00478c",
+  "end": "00478e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00478e",
+  "end": "00479a",
+  "box": "keyword",
+  "jp": "須未乃大学",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00479a",
+  "end": "00479c",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00479c",
+  "end": "00479e",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00479e",
+  "end": "0047a8",
+  "box": "keyword",
+  "jp": "西京大学",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047a8",
+  "end": "0047aa",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047aa",
+  "end": "0047ac",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047ac",
+  "end": "0047b2",
+  "box": "keyword",
+  "jp": "本命",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047b2",
+  "end": "0047b4",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047b4",
+  "end": "0047b6",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047b6",
+  "end": "0047bc",
+  "box": "keyword",
+  "jp": "婚約",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047bc",
+  "end": "0047be",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047be",
+  "end": "0047c0",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047c0",
+  "end": "0047c6",
+  "box": "keyword",
+  "jp": "恋人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047c6",
+  "end": "0047c8",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047c8",
+  "end": "0047ca",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047ca",
+  "end": "0047d0",
+  "box": "keyword",
+  "jp": "練習",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047d0",
+  "end": "0047d2",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047d2",
+  "end": "0047d4",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047d4",
+  "end": "0047da",
+  "box": "keyword",
+  "jp": "抹消",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047da",
+  "end": "0047dc",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047dc",
+  "end": "0047de",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047de",
+  "end": "0047ea",
+  "box": "keyword",
+  "jp": "妄想や幻覚",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047ea",
+  "end": "0047ec",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047ec",
+  "end": "0047ee",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047ee",
+  "end": "0047f4",
+  "box": "keyword",
+  "jp": "言霊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047f4",
+  "end": "0047f6",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047f6",
+  "end": "0047f8",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:0047f8",
+  "end": "004802",
+  "box": "keyword",
+  "jp": "穂坂和臣",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004802",
+  "end": "00480a",
+  "box": "family",
+  "jp": "ほさか",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00480a",
+  "end": "004814",
+  "box": "given",
+  "jp": "かずおみ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004814",
+  "end": "00481e",
+  "box": "keyword",
+  "jp": "菱田桃代",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00481e",
+  "end": "004826",
+  "box": "family",
+  "jp": "ひしだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004826",
+  "end": "00482e",
+  "box": "given",
+  "jp": "ももよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00482e",
+  "end": "004834",
+  "box": "keyword",
+  "jp": "捜査",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004834",
+  "end": "004836",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004836",
+  "end": "004838",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004838",
+  "end": "004842",
+  "box": "keyword",
+  "jp": "行方不明",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004842",
+  "end": "004844",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004844",
+  "end": "004846",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004846",
+  "end": "00484e",
+  "box": "keyword",
+  "jp": "ファン",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00484e",
+  "end": "004850",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004850",
+  "end": "004852",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004852",
+  "end": "00485c",
+  "box": "keyword",
+  "jp": "人見知り",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00485c",
+  "end": "00485e",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00485e",
+  "end": "004860",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004860",
+  "end": "004866",
+  "box": "keyword",
+  "jp": "復讐",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004866",
+  "end": "004868",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004868",
+  "end": "00486a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:00486a",
+  "end": "004876",
+  "box": "keyword",
+  "jp": "言いがかり",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004876",
+  "end": "004878",
+  "box": "family",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyword:004878",
+  "end": "00487a",
+  "box": "given",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

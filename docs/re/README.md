@@ -14,6 +14,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | [archive-and-eboot.md](archive-and-eboot.md) | ISO layout, `EBOOT.BIN`/`BOOT.BIN` static ELF, `DATA.DAT` 1,538-entry container, `NISPACK` 46-file resident archive, compression, prior work | verified (parsed all entries, disassembled loaders, `pyeboot` sign/decrypt roundtrip) |
 | [script.md](script.md) | `NISPACK/story.dat` bytecode, XOR-0xFF CP932 encoding, label table, string-bearing opcodes, `story.did`, DS overlap (99.3%) | verified (full walk to EOF, 0 CP932 errors, all 2,120 labels checked) |
+| [extraction.md](extraction.md) | JSON fields, control tags, coverage, unused records and limits of static checks | verified against the original ISO by `tools/extract.py --check` |
 | [text-sources.md](text-sources.md) | `OccultFile.dat`, `logic.dat`, `keyword.dat`, `Selecter.dat`, `BOOT.BIN` CP932/UTF-8 strings & name-entry grid, `PARAM.SFO` | verified by parse, string scan, and xrefs |
 | [fonts.md](fonts.md) | `FontA`/`FontB` (`.fnt`, `.ftd`, `.ftx` 32×32 4bpp), built-in VWF bearings, ASCII support, 2-byte stepping & 64-byte buffer limits | verified from MIPS disassembly (`0x0883D79C..0x0883EEB8`) and glyph renders |
 | [graphics.md](graphics.md) | TXP/ANM/TRP1 texture formats and complete static sweep of all 1,294 unique images + `OP01.PMF` captions | verified (all 1,394 slots decoded, UI/ANM/DXT5/pack/DS-art sheets visually inspected, remaining 592 BGs/CGs scanned with RapidOCR) |

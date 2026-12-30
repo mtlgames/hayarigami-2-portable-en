@@ -1,0 +1,9772 @@
+[
+ {
+  "id": "logic:0007a8",
+  "end": "0007e8",
+  "box": "logic_profile",
+  "jp": "小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0007ec",
+  "end": "000868",
+  "box": "logic_profile",
+  "jp": "小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n]ごつい外見とは裏腹に、血や怪談が大の苦手。[n]そのくせ霊感は強い。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00086c",
+  "end": "0008c4",
+  "box": "logic_profile",
+  "jp": "春日雪乃（かすが・ゆきの）[n]旧姓・橘（たちばな）[n]高校時代の同級生で、ぼくの初恋の人。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0008c8",
+  "end": "000930",
+  "box": "logic_profile",
+  "jp": "春日雪乃（かすが・ゆきの）[n]旧姓・橘（たちばな）[n]高校時代の同級生で、ぼくの初恋の人。[n]夫を自殺で亡くす。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000934",
+  "end": "000954",
+  "box": "logic_profile",
+  "jp": "春日雪乃。[n]死んでしまった。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000958",
+  "end": "00098c",
+  "box": "logic_profile",
+  "jp": "雪乃さんの隣人。[n]三雲荘２０１号室に住んでいる。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000990",
+  "end": "0009f4",
+  "box": "logic_profile",
+  "jp": "雪乃さんの隣人。[n]三雲荘２０１号室に住んでいる。[n]２０２号室に幽霊が出ると[n]信じているらしいが……？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0009f8",
+  "end": "000a7c",
+  "box": "logic_profile",
+  "jp": "賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。[n]科学捜査研究所プロファイリングチームに所属。[n]一言では形容しがたい性格の持ち主のようだ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000a80",
+  "end": "000b20",
+  "box": "logic_profile",
+  "jp": "賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。科捜研のプロファイリングチームに[n]所属し、春日圭一の自殺事件を追っている。[n]性格に難あり。どうにもやりにくい相手だ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000b24",
+  "end": "000b58",
+  "box": "logic_profile",
+  "jp": "犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000b5c",
+  "end": "000be4",
+  "box": "logic_profile",
+  "jp": "犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を持つ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000be8",
+  "end": "000c10",
+  "box": "logic_profile",
+  "jp": "春日さん。雪乃さんの夫。[n]自殺で死亡。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000c14",
+  "end": "000c74",
+  "box": "logic_profile",
+  "jp": "雪乃さんの夫。６月１日に自宅の[n]三雲荘２０２号室にて首吊り自殺。[n]銀座で画商をしていたが倒産。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000c78",
+  "end": "000cd0",
+  "box": "logic_profile",
+  "jp": "雪乃さんの夫。[n]三雲荘２０２号室にて首吊り自殺。[n]だが、その死には不審な点が見られる。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000cd4",
+  "end": "000cf4",
+  "box": "logic_profile",
+  "jp": "雪乃の住むアパートの大家。[n][n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000cf8",
+  "end": "000d38",
+  "box": "logic_profile",
+  "jp": "古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]突然の死を遂げる。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000d3c",
+  "end": "000d64",
+  "box": "logic_profile",
+  "jp": "雪乃のアパートの大家である古関の娘。[n][n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000d68",
+  "end": "000dec",
+  "box": "logic_profile",
+  "jp": "雨月霜苑（うづき・そうえん）[n]戦前から戦後にかけて活動していた女流画家。[n]幽霊画、地獄絵図など変わったモチーフばかりを[n]描いていた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000df0",
+  "end": "000e7c",
+  "box": "logic_profile",
+  "jp": "雨月霜苑（うづき・そうえん）[n]戦前から戦後にかけて活動していた女流画家。[n]この世に相当な怒りや恨みを抱いて、[n]２０２号室の絵を描いたようだ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000e80",
+  "end": "000eb8",
+  "box": "logic_profile",
+  "jp": "今村浩二（いまむら・こうじ）[n]雪乃のアパートの隣人。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000ebc",
+  "end": "000f04",
+  "box": "logic_profile",
+  "jp": "古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]何か隠しているように見える。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000f08",
+  "end": "000f70",
+  "box": "logic_profile",
+  "jp": "古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]２０２号室の怪異を知りながらも[n]アパートの賃貸を続けていた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000f74",
+  "end": "000fd4",
+  "box": "logic_profile",
+  "jp": "古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]具合が悪くなり、床に伏せている。[n]黒い女を見たらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:000fd8",
+  "end": "001038",
+  "box": "logic_profile",
+  "jp": "古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]具合が悪くなり、床に伏せている。[n]首筋に黒々とした痣。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00103c",
+  "end": "001090",
+  "box": "logic_profile",
+  "jp": "古関和子（こぜき・かずこ）[n]三雲荘の大家の娘。[n]急に具合を悪くした母を心配している。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001094",
+  "end": "0010e4",
+  "box": "logic_profile",
+  "jp": "古関和子（こぜき・かずこ）[n]三雲荘の大家の娘。[n]突然の母の死に憔悴しきった様子。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0010e8",
+  "end": "001160",
+  "box": "logic_profile",
+  "jp": "城崎豊（しろさき・ゆたか）[n]三雲荘２０２号室の元住人。[n]生活苦からくる餓死。[n]遺体の胃袋からは大量の新聞紙が検出された。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001164",
+  "end": "0011d0",
+  "box": "logic_profile",
+  "jp": "小野畑晶（おのはた・あきら）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年１１月１８日、[n]ガスによる無理心中で死亡。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0011d4",
+  "end": "001244",
+  "box": "logic_profile",
+  "jp": "小野畑昭江（おのはた・あきえ）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年１１月１８日、[n]ガスによる無理心中で死亡。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001248",
+  "end": "0012c8",
+  "box": "logic_profile",
+  "jp": "中上リツ子（なかがみ・りつこ）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年２月４日　失踪期間７年が経過した為、[n]失踪として認定される。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0012cc",
+  "end": "00132c",
+  "box": "logic_profile",
+  "jp": "鬼哭寺の住職。[n]古くから鬼子母神を祭っている。[n]非公認事件記録あ－１１『㊨』でお世話になった。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:001330",
+  "end": "0013b0",
+  "box": "logic_profile",
+  "jp": "鬼哭寺の住職。[n]古くから鬼子母神を祭っている。[n]非公認事件記録あ－１１『㊨』でお世話になった。[n]犬童警部と奇妙な縁があるらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00210a",
+  "end": "002138",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00213a",
+  "end": "002168",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "隣人は春日圭一をギャンブルに誘った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00216a",
+  "end": "002198",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "隣人は春日圭一を自殺に追い込んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00219a",
+  "end": "0021c8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "春日圭一の幽霊の噂を知っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0021ca",
+  "end": "0021f8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "隣人は圭一に噂を吹き込んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0021fe",
+  "end": "00222c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00222e",
+  "end": "00225c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃は圭一を自殺へ追い込んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00225e",
+  "end": "00228c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃は圭一に日本画を教えた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00228e",
+  "end": "0022bc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃は黒闇天の力で圭一を呪い殺した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0022be",
+  "end": "0022ec",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃は圭一の死を願った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0022ee",
+  "end": "00231c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃は圭一を殺した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002322",
+  "end": "002350",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002352",
+  "end": "002380",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一は雪乃にギャンブルを教えた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002382",
+  "end": "0023b0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一の初恋は雪乃だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0023b2",
+  "end": "0023e0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一は雪乃の為に御札を買った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0023e2",
+  "end": "002410",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一は雪乃に女の絵を描かせた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002412",
+  "end": "002440",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一は雪乃との無理心中を図った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002442",
+  "end": "002470",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一は雪乃にＤＶをはたらいていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002472",
+  "end": "0024a0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一は雪乃に贋作を作らせていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0024a6",
+  "end": "0024d4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0024d6",
+  "end": "002504",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "賀茂泉警部補は蕎麦アレルギーだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002506",
+  "end": "002534",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "賀茂泉警部補は幽霊だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002536",
+  "end": "002564",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "賀茂泉警部補は観測者だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002566",
+  "end": "002594",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "賀茂泉警部補はプロファイリングが得意だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00259a",
+  "end": "0025c8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0025ca",
+  "end": "0025f8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一の自殺に関して雪乃を疑っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0025fa",
+  "end": "002628",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃が美術部であったことを疑っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00262a",
+  "end": "002658",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃は幽霊ではないかと疑っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00265a",
+  "end": "002688",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃が情報隠匿していると疑っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00268e",
+  "end": "0026bc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0026be",
+  "end": "0026ec",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家は雪乃のファンクラブ会員だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0026ee",
+  "end": "00271c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家は雪乃の美術部の顧問だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00271e",
+  "end": "00274c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家は画廊の客だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00274e",
+  "end": "00277c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家は雪乃の隣の部屋に暮らしている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00277e",
+  "end": "0027ac",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃の部屋の過去のことを黙っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0027b2",
+  "end": "0027e0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0027e2",
+  "end": "002810",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家の家系は自殺者が多い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002812",
+  "end": "002840",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家は画廊を経営している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002842",
+  "end": "002870",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家の家系は貧血が多い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002872",
+  "end": "0028a0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家は雪乃のアパートを観測していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0028a2",
+  "end": "0028d0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "古関家はシュウ君を救いたかった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0028d2",
+  "end": "002900",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "古関家は全員心不全で亡くなった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002902",
+  "end": "002930",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "先天性の病気の孫で悩んでいた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002932",
+  "end": "002960",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "古関家はアパートが建て替えられずにいる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002966",
+  "end": "002994",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002996",
+  "end": "0029c4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雨月は雪乃に日本画を教えた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0029c6",
+  "end": "0029f4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雨月は雪乃に画廊へ誘った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0029f6",
+  "end": "002a24",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雨月は雪乃のアパートで女の絵を描いた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002a26",
+  "end": "002a54",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雨月は雪乃に呪いをかけた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002a5a",
+  "end": "002a88",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002a8a",
+  "end": "002ab8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部はギャンブルが大好きだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002aba",
+  "end": "002ae8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部は日本画が大好きだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002aea",
+  "end": "002b18",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部は御札を持っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002b1a",
+  "end": "002b48",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部は呪いをかけれる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002b4a",
+  "end": "002b78",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部はぼくに貧乏神をなすりつけた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002b7a",
+  "end": "002ba8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部はぼくに死神をなすりつけた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002bae",
+  "end": "002bdc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002bde",
+  "end": "002c0c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は美術部で出会った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002c0e",
+  "end": "002c3c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は柔道部で出会った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002c3e",
+  "end": "002c6c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は画廊を経営していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002c6e",
+  "end": "002c9c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は雨月霜苑のファンだった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002c9e",
+  "end": "002ccc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は２０２号室で出会った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002cd2",
+  "end": "002d00",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002d02",
+  "end": "002d30",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "とあるアイドルのファンクラブ会員だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002d32",
+  "end": "002d60",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "小暮さんは学生時代、美術部だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002d62",
+  "end": "002d90",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "小暮さんは学生時代、柔道部だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002d92",
+  "end": "002dc0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "小暮さんは貧血気味だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002dc2",
+  "end": "002df0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "小暮さんは恋人募集中だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002df2",
+  "end": "002e20",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "小暮さんは血液が苦手だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002e26",
+  "end": "002e54",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002e56",
+  "end": "002e84",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "霜苑は呪いを込めて描いた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002e86",
+  "end": "002eb4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "霜苑は巴の死から、この絵を描いた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002eb6",
+  "end": "002ee4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "霜苑は血液を使ってこの絵を描いた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002ee6",
+  "end": "002f14",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "霜苑は自分の魂をこの絵に込めた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002f1a",
+  "end": "002f48",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002f4a",
+  "end": "002f78",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒闇天をモチーフに描かれた絵",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002f7a",
+  "end": "002fa8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "吉祥天をモチーフに描かれた絵",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002faa",
+  "end": "002fd8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "貧乏神をモチーフに描かれた絵",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:002fda",
+  "end": "003008",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒い女というタイトルの絵",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00300a",
+  "end": "003038",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "死神をモチーフに描かれた絵",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00303a",
+  "end": "003068",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "巴をモチーフに描かれた絵",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00306e",
+  "end": "00309c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00309e",
+  "end": "0030cc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵が住人をギャンブルに走らせた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0030ce",
+  "end": "0030fc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵が住人を自殺に追い込んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0030fe",
+  "end": "00312c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵が住人に呪いをかけた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00312e",
+  "end": "00315c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵が住人を心不全にした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00315e",
+  "end": "00318c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵が住人を餓死に追い込んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00318e",
+  "end": "0031bc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵が住人を失踪させた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0031be",
+  "end": "0031ec",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵によって住人は無理心中した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0031ee",
+  "end": "00321c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵から出る毒素に住人はやられた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00321e",
+  "end": "00324c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵は住人の願いをかなえた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003252",
+  "end": "003280",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003282",
+  "end": "0032b0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "御札は住職が作ったものだった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0032b2",
+  "end": "0032e0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "住職は御札の贋作を売っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0032e2",
+  "end": "003310",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "住職は鬼哭寺を私物化している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003316",
+  "end": "003344",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003346",
+  "end": "003374",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部補は圭一に恋をしてしまった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003376",
+  "end": "0033a4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部補は画廊経営に興味があった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0033a6",
+  "end": "0033d4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部補は圭一が失踪したと考えている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0033d6",
+  "end": "003404",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部補は贋作の捜査をしていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003c34",
+  "end": "003c74",
+  "box": "logic_profile",
+  "jp": "小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003c78",
+  "end": "003cf4",
+  "box": "logic_profile",
+  "jp": "小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n]ごつい外見とは裏腹に、血や怪談が大の苦手。[n]そのくせ霊感は強い。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003cf8",
+  "end": "003d50",
+  "box": "logic_profile",
+  "jp": "春日雪乃（かすが・ゆきの）[n]旧姓・橘（たちばな）[n]高校時代の同級生で、ぼくの初恋の人。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003d54",
+  "end": "003dbc",
+  "box": "logic_profile",
+  "jp": "春日雪乃（かすが・ゆきの）[n]旧姓・橘（たちばな）[n]高校時代の同級生で、ぼくの初恋の人。[n]夫を自殺で亡くす。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003dc0",
+  "end": "003de0",
+  "box": "logic_profile",
+  "jp": "春日雪乃。[n]死んでしまった。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003de4",
+  "end": "003e18",
+  "box": "logic_profile",
+  "jp": "雪乃さんの隣人。[n]三雲荘２０１号室に住んでいる。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003e1c",
+  "end": "003e80",
+  "box": "logic_profile",
+  "jp": "雪乃さんの隣人。[n]三雲荘２０１号室に住んでいる。[n]２０２号室に幽霊が出ると[n]信じているらしいが……？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003e84",
+  "end": "003f08",
+  "box": "logic_profile",
+  "jp": "賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。[n]科学捜査研究所プロファイリングチームに所属。[n]一言では形容しがたい性格の持ち主のようだ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003f0c",
+  "end": "003fac",
+  "box": "logic_profile",
+  "jp": "賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。科捜研のプロファイリングチームに[n]所属し、春日圭一の自殺事件を追っている。[n]性格に難あり。どうにもやりにくい相手だ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003fb0",
+  "end": "003fe4",
+  "box": "logic_profile",
+  "jp": "犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:003fe8",
+  "end": "004070",
+  "box": "logic_profile",
+  "jp": "犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を持つ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004074",
+  "end": "00409c",
+  "box": "logic_profile",
+  "jp": "春日さん。雪乃さんの夫。[n]自殺で死亡。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0040a0",
+  "end": "004100",
+  "box": "logic_profile",
+  "jp": "雪乃さんの夫。６月１日に自宅の[n]三雲荘２０２号室にて首吊り自殺。[n]銀座で画商をしていたが倒産。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004104",
+  "end": "00415c",
+  "box": "logic_profile",
+  "jp": "雪乃さんの夫。[n]三雲荘２０２号室にて首吊り自殺。[n]だが、その死には不審な点が見られる。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004160",
+  "end": "004180",
+  "box": "logic_profile",
+  "jp": "雪乃の住むアパートの大家。[n][n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004184",
+  "end": "0041c4",
+  "box": "logic_profile",
+  "jp": "古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]突然の死を遂げる。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0041c8",
+  "end": "0041f0",
+  "box": "logic_profile",
+  "jp": "雪乃のアパートの大家である古関の娘。[n][n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0041f4",
+  "end": "004278",
+  "box": "logic_profile",
+  "jp": "雨月霜苑（うづき・そうえん）[n]戦前から戦後にかけて活動していた女流画家。[n]幽霊画、地獄絵図など変わったモチーフばかりを[n]描いていた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00427c",
+  "end": "004308",
+  "box": "logic_profile",
+  "jp": "雨月霜苑（うづき・そうえん）[n]戦前から戦後にかけて活動していた女流画家。[n]この世に相当な怒りや恨みを抱いて、[n]２０２号室の絵を描いたようだ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00430c",
+  "end": "004344",
+  "box": "logic_profile",
+  "jp": "今村浩二（いまむら・こうじ）[n]雪乃のアパートの隣人。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004348",
+  "end": "004390",
+  "box": "logic_profile",
+  "jp": "古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]何か隠しているように見える。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004394",
+  "end": "0043fc",
+  "box": "logic_profile",
+  "jp": "古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]２０２号室の怪異を知りながらも[n]アパートの賃貸を続けていた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004400",
+  "end": "004460",
+  "box": "logic_profile",
+  "jp": "古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]具合が悪くなり、床に伏せている。[n]黒い女を見たらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004464",
+  "end": "0044c4",
+  "box": "logic_profile",
+  "jp": "古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]具合が悪くなり、床に伏せている。[n]首筋に黒々とした痣。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0044c8",
+  "end": "00451c",
+  "box": "logic_profile",
+  "jp": "古関和子（こぜき・かずこ）[n]三雲荘の大家の娘。[n]急に具合を悪くした母を心配している。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004520",
+  "end": "004570",
+  "box": "logic_profile",
+  "jp": "古関和子（こぜき・かずこ）[n]三雲荘の大家の娘。[n]突然の母の死に憔悴しきった様子。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004574",
+  "end": "0045ec",
+  "box": "logic_profile",
+  "jp": "城崎豊（しろさき・ゆたか）[n]三雲荘２０２号室の元住人。[n]生活苦からくる餓死。[n]遺体の胃袋からは大量の新聞紙が検出された。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0045f0",
+  "end": "00465c",
+  "box": "logic_profile",
+  "jp": "小野畑晶（おのはた・あきら）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年１１月１８日、[n]ガスによる無理心中で死亡。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004660",
+  "end": "0046d0",
+  "box": "logic_profile",
+  "jp": "小野畑昭江（おのはた・あきえ）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年１１月１８日、[n]ガスによる無理心中で死亡。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0046d4",
+  "end": "004754",
+  "box": "logic_profile",
+  "jp": "中上リツ子（なかがみ・りつこ）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年２月４日　失踪期間７年が経過した為、[n]失踪として認定される。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:004758",
+  "end": "0047b8",
+  "box": "logic_profile",
+  "jp": "鬼哭寺の住職。[n]古くから鬼子母神を祭っている。[n]非公認事件記録あ－１１『㊨』でお世話になった。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0047bc",
+  "end": "00483c",
+  "box": "logic_profile",
+  "jp": "鬼哭寺の住職。[n]古くから鬼子母神を祭っている。[n]非公認事件記録あ－１１『㊨』でお世話になった。[n]犬童警部と奇妙な縁があるらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005596",
+  "end": "0055c4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0055c6",
+  "end": "0055f4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "隣人は春日圭一をギャンブルに誘った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0055f6",
+  "end": "005624",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "隣人は春日圭一を自殺に追い込んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005626",
+  "end": "005654",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "春日圭一の幽霊の噂を知っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005656",
+  "end": "005684",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "隣人は圭一に噂を吹き込んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00568a",
+  "end": "0056b8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0056ba",
+  "end": "0056e8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃は圭一を自殺へ追い込んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0056ea",
+  "end": "005718",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃は圭一に日本画を教えた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00571a",
+  "end": "005748",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃は黒闇天の力で圭一を呪い殺した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00574a",
+  "end": "005778",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃は圭一の死を願った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00577a",
+  "end": "0057a8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃は圭一を殺した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0057ae",
+  "end": "0057dc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0057de",
+  "end": "00580c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一は雪乃にギャンブルを教えた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00580e",
+  "end": "00583c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一の初恋は雪乃だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00583e",
+  "end": "00586c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一は雪乃の為に御札を買った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00586e",
+  "end": "00589c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一は雪乃に女の絵を描かせた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00589e",
+  "end": "0058cc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一は雪乃との無理心中を図った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0058ce",
+  "end": "0058fc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一は雪乃にＤＶをはたらいていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0058fe",
+  "end": "00592c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一は雪乃に贋作を作らせていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005932",
+  "end": "005960",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005962",
+  "end": "005990",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "賀茂泉警部補は蕎麦アレルギーだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005992",
+  "end": "0059c0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "賀茂泉警部補は幽霊だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0059c2",
+  "end": "0059f0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "賀茂泉警部補は観測者だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0059f2",
+  "end": "005a20",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "賀茂泉警部補はプロファイリングが得意だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005a26",
+  "end": "005a54",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005a56",
+  "end": "005a84",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "圭一の自殺に関して雪乃を疑っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005a86",
+  "end": "005ab4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃が美術部であったことを疑っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005ab6",
+  "end": "005ae4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃は幽霊ではないかと疑っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005ae6",
+  "end": "005b14",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃が情報隠匿していると疑っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005b1a",
+  "end": "005b48",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005b4a",
+  "end": "005b78",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家は雪乃のファンクラブ会員だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005b7a",
+  "end": "005ba8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家は雪乃の美術部の顧問だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005baa",
+  "end": "005bd8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家は画廊の客だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005bda",
+  "end": "005c08",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家は雪乃の隣の部屋に暮らしている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005c0a",
+  "end": "005c38",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雪乃の部屋の過去のことを黙っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005c3e",
+  "end": "005c6c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005c6e",
+  "end": "005c9c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家の家系は自殺者が多い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005c9e",
+  "end": "005ccc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家は画廊を経営している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005cce",
+  "end": "005cfc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家の家系は貧血が多い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005cfe",
+  "end": "005d2c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大家は雪乃のアパートを観測していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005d2e",
+  "end": "005d5c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "古関家はシュウ君を救いたかった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005d5e",
+  "end": "005d8c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "古関家は全員心不全で亡くなった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005d8e",
+  "end": "005dbc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "先天性の病気の孫で悩んでいた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005dbe",
+  "end": "005dec",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "古関家はアパートが建て替えられずにいる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005df2",
+  "end": "005e20",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005e22",
+  "end": "005e50",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雨月は雪乃に日本画を教えた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005e52",
+  "end": "005e80",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雨月は雪乃に画廊へ誘った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005e82",
+  "end": "005eb0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雨月は雪乃のアパートで女の絵を描いた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005eb2",
+  "end": "005ee0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "雨月は雪乃に呪いをかけた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005ee6",
+  "end": "005f14",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005f16",
+  "end": "005f44",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部はギャンブルが大好きだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005f46",
+  "end": "005f74",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部は日本画が大好きだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005f76",
+  "end": "005fa4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部は御札を持っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005fa6",
+  "end": "005fd4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部は呪いをかけれる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:005fd6",
+  "end": "006004",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部はぼくに貧乏神をなすりつけた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006006",
+  "end": "006034",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部はぼくに死神をなすりつけた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00603a",
+  "end": "006068",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00606a",
+  "end": "006098",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は美術部で出会った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00609a",
+  "end": "0060c8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は柔道部で出会った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0060ca",
+  "end": "0060f8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は画廊を経営していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0060fa",
+  "end": "006128",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は雨月霜苑のファンだった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00612a",
+  "end": "006158",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は２０２号室で出会った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00615e",
+  "end": "00618c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00618e",
+  "end": "0061bc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "とあるアイドルのファンクラブ会員だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0061be",
+  "end": "0061ec",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "小暮さんは学生時代、美術部だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0061ee",
+  "end": "00621c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "小暮さんは学生時代、柔道部だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00621e",
+  "end": "00624c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "小暮さんは貧血気味だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00624e",
+  "end": "00627c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "小暮さんは恋人募集中だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00627e",
+  "end": "0062ac",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "小暮さんは血液が苦手だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0062b2",
+  "end": "0062e0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0062e2",
+  "end": "006310",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "霜苑は呪いを込めて描いた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006312",
+  "end": "006340",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "霜苑は巴の死から、この絵を描いた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006342",
+  "end": "006370",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "霜苑は血液を使ってこの絵を描いた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006372",
+  "end": "0063a0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "霜苑は自分の魂をこの絵に込めた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0063a6",
+  "end": "0063d4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0063d6",
+  "end": "006404",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒闇天をモチーフに描かれた絵",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006406",
+  "end": "006434",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "吉祥天をモチーフに描かれた絵",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006436",
+  "end": "006464",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "貧乏神をモチーフに描かれた絵",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006466",
+  "end": "006494",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒い女というタイトルの絵",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006496",
+  "end": "0064c4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "死神をモチーフに描かれた絵",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0064c6",
+  "end": "0064f4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "巴をモチーフに描かれた絵",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0064fa",
+  "end": "006528",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00652a",
+  "end": "006558",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵が住人をギャンブルに走らせた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00655a",
+  "end": "006588",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵が住人を自殺に追い込んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00658a",
+  "end": "0065b8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵が住人に呪いをかけた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0065ba",
+  "end": "0065e8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵が住人を心不全にした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0065ea",
+  "end": "006618",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵が住人を餓死に追い込んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00661a",
+  "end": "006648",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵が住人を失踪させた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00664a",
+  "end": "006678",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵によって住人は無理心中した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00667a",
+  "end": "0066a8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵から出る毒素に住人はやられた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0066aa",
+  "end": "0066d8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "女の絵は住人の願いをかなえた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0066de",
+  "end": "00670c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00670e",
+  "end": "00673c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "御札は住職が作ったものだった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00673e",
+  "end": "00676c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "住職は御札の贋作を売っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00676e",
+  "end": "00679c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "住職は鬼哭寺を私物化している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0067a2",
+  "end": "0067d0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0067d2",
+  "end": "006800",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部補は圭一に恋をしてしまった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006802",
+  "end": "006830",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部補は画廊経営に興味があった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006832",
+  "end": "006860",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部補は圭一が失踪したと考えている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:006862",
+  "end": "006890",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部補は贋作の捜査をしていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0072a4",
+  "end": "007320",
+  "box": "logic_profile",
+  "jp": "宮本舞（みやもと・まい）[n]ストーカー被害に遭っている女性。[n]庁内をたらい回しにされているところを[n]賀茂泉警部補が連れてきた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007324",
+  "end": "00739c",
+  "box": "logic_profile",
+  "jp": "宮本舞（みやもと・まい）[n]ストーカー被害に遭っている女性。[n]占い師。夢の中で見たストーカーに[n]狙われていると言うが……。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0073a0",
+  "end": "007424",
+  "box": "logic_profile",
+  "jp": "宮本舞（みやもと・まい）[n]ストーカー被害に遭っている女性。[n]ＪＯＦ事件の唯一の目撃者であり、[n]夢の中で見たストーカーに狙われている。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007428",
+  "end": "0074b8",
+  "box": "logic_profile",
+  "jp": "宮本舞（みやもと・まい）[n]ストーカー被害に遭っている女性。[n]ＪＯＦ事件の唯一の目撃者。本人は夢の中で[n]見たストーカーに狙われていると言うが……。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0074bc",
+  "end": "007544",
+  "box": "logic_profile",
+  "jp": "宮本篤（みやもと・あつし）[n]都議会議員。宮本舞の父親。[n]威圧的で、警察が娘の周囲をうろつくのを[n]嫌っている。国政に打って出る予定らしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007548",
+  "end": "00756c",
+  "box": "logic_profile",
+  "jp": "宮本篤（みやもと・あつし）[n]死亡。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007570",
+  "end": "0075b0",
+  "box": "logic_profile",
+  "jp": "曽我若菜（そが・わかな）[n]舞さんは本当は若菜さんだったのだ。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0075b4",
+  "end": "007634",
+  "box": "logic_profile",
+  "jp": "曽我哲治（そが・てつじ）[n]宮本舞が住むマンションの管理人。[n]亡くなった奥さんは宮本舞の母と双子の姉妹。[n]宮本舞の実の叔父にあたる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007638",
+  "end": "0076bc",
+  "box": "logic_profile",
+  "jp": "曽我哲治（そが・てつじ）[n]宮本舞の叔父で、マンションの管理人。[n]ＪＯＦ事件で娘の若菜を失っており、[n]舞を実の娘のように可愛がっている。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0076c0",
+  "end": "0076e4",
+  "box": "logic_profile",
+  "jp": "曽我哲治（そが・てつじ）[n]死亡。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0076e8",
+  "end": "007754",
+  "box": "logic_profile",
+  "jp": "草壁太一（くさかべ・たいち）[n]宮本舞の幼馴染み。[n]幼い頃に引っ越したきりになっていたが、[n]３ヶ月前に帰国した。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007758",
+  "end": "0077f4",
+  "box": "logic_profile",
+  "jp": "草壁太一（くさかべ・たいち）[n]宮本舞の幼馴染み。初恋の相手である舞に心を[n]寄せている。幼い頃に引っ越したきりになって[n]いたが、３ヶ月前に帰国した。元・左利き。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0077f8",
+  "end": "007820",
+  "box": "logic_profile",
+  "jp": "草壁太一（くさかべ・たいち）[n]死亡。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007824",
+  "end": "007884",
+  "box": "logic_profile",
+  "jp": "野上和志（のがみ・かずし）[n]占い師の宮本舞にしつこく付きまとう人物。[n]彼がストーカーなのか……？[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007888",
+  "end": "0078f0",
+  "box": "logic_profile",
+  "jp": "野上和志（のがみ・かずし）[n]占い師の宮本舞にしつこく付きまとう人物。[n]元刑事で、ＪＯＦ事件を追っていた。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0078f4",
+  "end": "007988",
+  "box": "logic_profile",
+  "jp": "野上和志（のがみ・かずし）[n]占い師の宮本舞にしつこく付きまとっていた人物。[n]元刑事で、ＪＯＦ事件を追っていた。[n]自宅アパートにて無残な最期を遂げる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00798c",
+  "end": "0079c8",
+  "box": "logic_profile",
+  "jp": "ＪＯＦ事件で目撃されたと言われる[n]黒いレインコートの人物。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0079cc",
+  "end": "007a48",
+  "box": "logic_profile",
+  "jp": "アーミーナイフで、ぼくらに襲いかかってきた人物。[n]『これいじょう　みやもとまいに　ちかづくな』[n]と書いた紙を残していった。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007a4c",
+  "end": "007ad0",
+  "box": "logic_profile",
+  "jp": "アーミーナイフで、ぼくらに襲いかかってきた人物。[n]『これいじょう　みやもとまいに　ちかづくな』[n]と書いた紙を残していった。左利き。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007ad4",
+  "end": "007b50",
+  "box": "logic_profile",
+  "jp": "小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n]ごつい外見とは裏腹に、血や怪談が大の苦手。[n]そのくせ霊感は強い。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007b54",
+  "end": "007bf0",
+  "box": "logic_profile",
+  "jp": "賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。編纂室のメンバーとして配属される。[n]プロファイラーとしての能力以外にも[n]多彩な才能を持つが、性格に大いに難あり。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007bf4",
+  "end": "007c7c",
+  "box": "logic_profile",
+  "jp": "間宮ゆうか（まみや・ゆうか）[n]須未乃大学の学生で、霧崎の教え子。[n]自称・オカルトジャーナリスト。[n]何かと編纂室の事件に首を突っ込みたがる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007c80",
+  "end": "007d08",
+  "box": "logic_profile",
+  "jp": "霧崎水明（きりさき・すいめい）[n]須未乃大学で講師を務める民俗学者。[n]ぼくの義理の兄。怪異事件の捜査では[n]貴重な知識・情報を提供してくれる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007d0c",
+  "end": "007db8",
+  "box": "logic_profile",
+  "jp": "式部人見（しきぶ・ひとみ）[n]鴨根大学付属病院の監察医にして、同大学の助教[n]授として教鞭をとっている。法医学のプロフェッショナル[n]で、彼女の意見は捜査方針の決定に欠かせない。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007dbc",
+  "end": "007e44",
+  "box": "logic_profile",
+  "jp": "犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を持つ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007e48",
+  "end": "007eec",
+  "box": "logic_profile",
+  "jp": "道明寺秋彦（どうみょうじ・あきひこ）[n]あ－１１号『㊨』事件で、情報提供してくれた捜査[n]一課の刑事。だが、実際にはそのような刑事は[n]存在せず、正体は謎に包まれている。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007ef0",
+  "end": "007f2c",
+  "box": "logic_profile",
+  "jp": "宮本舞（みやもと・まい）[n]実は彼女が宮本舞さんだったのだ。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007f30",
+  "end": "007f84",
+  "box": "logic_profile",
+  "jp": "曽我若菜（そが・わかな）[n]曽我哲治の娘で宮本舞の従姉妹。[n]何者かに殺されたらしい。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:007f88",
+  "end": "007ff0",
+  "box": "logic_profile",
+  "jp": "曽我若菜（そが・わかな）[n]曽我哲治の娘で宮本舞の従姉妹。[n]１０年前、ＪＯＦ事件で殺された[n]最後の犠牲者。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008cba",
+  "end": "008ce8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008cea",
+  "end": "008d18",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は親子の関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008d1a",
+  "end": "008d48",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は叔父と姪の関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008d4a",
+  "end": "008d78",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女は曽我さんに殺された",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008d7e",
+  "end": "008dac",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008dae",
+  "end": "008ddc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "曽我さんは舞さんを心配しすぎる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008dde",
+  "end": "008e0c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "曽我さんは舞さんの夢占いに反対している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008e0e",
+  "end": "008e3c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は親子の関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008e3e",
+  "end": "008e6c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "曽我さんは舞さんを監視している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008e6e",
+  "end": "008e9c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は叔父と姪の関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008ea2",
+  "end": "008ed0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008ed2",
+  "end": "008f00",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は親子の関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008f02",
+  "end": "008f30",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は叔父と姪の関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008f32",
+  "end": "008f60",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "曽我さんは舞さんの仕事の客だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008f62",
+  "end": "008f90",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "舞さんは曽我さんのせいで記憶を失った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008f92",
+  "end": "008fc0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "舞さんは曽我さんを監視していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008fc6",
+  "end": "008ff4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:008ff6",
+  "end": "009024",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は予知夢で繋がっている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009026",
+  "end": "009054",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は夢占いで繋がっている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009056",
+  "end": "009084",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は双子の関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009086",
+  "end": "0090b4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は幼馴染みの関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0090b6",
+  "end": "0090e4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は従姉妹の関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0090e6",
+  "end": "009114",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "舞さんは若菜さんに憑依されている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009116",
+  "end": "009144",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "舞さんは若菜さんと入れ替わっている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009146",
+  "end": "009174",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "舞さんは人格を自作自演している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00917a",
+  "end": "0091a8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0091aa",
+  "end": "0091d8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "宮本篤は心配性だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0091da",
+  "end": "009208",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "宮本篤は夢占い師だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00920a",
+  "end": "009238",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "宮本篤はマンションの管理人をしている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00923a",
+  "end": "009268",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "宮本篤は地元の名士だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00926a",
+  "end": "009298",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "宮本篤は都議会議員",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00929a",
+  "end": "0092c8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "宮本篤は元刑事だ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0092ca",
+  "end": "0092f8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "宮本篤は選挙に出る予定だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0092fe",
+  "end": "00932c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00932e",
+  "end": "00935c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は親子の関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00935e",
+  "end": "00938c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人はスキャンダルを恐れている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00938e",
+  "end": "0093bc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "舞さんを盗聴したのは宮本篤だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0093be",
+  "end": "0093ec",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人はテニスで世界一を目指していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0093ee",
+  "end": "00941c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は叔父と姪の関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009422",
+  "end": "009450",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009452",
+  "end": "009480",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上さんは曽我さんの予知夢を見た",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009482",
+  "end": "0094b0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上さんは曽我さんをストーキングした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0094b2",
+  "end": "0094e0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "曽我さんのスキャンダルが欲しかった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0094e2",
+  "end": "009510",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上さんは曽我さんの何かを見てしまった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009512",
+  "end": "009540",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上さんは曽我さんを監視していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009546",
+  "end": "009574",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009576",
+  "end": "0095a4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートは野上さんに恋していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0095a6",
+  "end": "0095d4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートは野上さんに憑依した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0095d6",
+  "end": "009604",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートは野上さんを監視していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009606",
+  "end": "009634",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートは野上さんに圧力をかけた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009636",
+  "end": "009664",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートは野上さんに興味は無い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009666",
+  "end": "009694",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートは野上さんを殺害した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00969a",
+  "end": "0096c8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0096ca",
+  "end": "0096f8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "草壁さんは舞さんを心配していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0096fa",
+  "end": "009728",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "草壁さんは舞さんに手紙を送っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00972a",
+  "end": "009758",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "草壁さんは舞さんの独り暮らしをサポートする",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00975a",
+  "end": "009788",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "草壁さんは舞さんをストーキングしていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00978a",
+  "end": "0097b8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は幼馴染みだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0097ba",
+  "end": "0097e8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は友人以上恋人未満といったところ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0097ea",
+  "end": "009818",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は恋心を抱いている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00981a",
+  "end": "009848",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は実はお互いに関心が無い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00984e",
+  "end": "00987c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00987e",
+  "end": "0098ac",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "事件のせいで舞さんは血液恐怖症になった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0098ae",
+  "end": "0098dc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "舞さんは夢占いでＪＯＦ事件を知った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0098de",
+  "end": "00990c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "ＪＯＦ事件は舞さんの狂言だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00990e",
+  "end": "00993c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "舞さんがＪＯＦ事件を目撃したというのは嘘",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00993e",
+  "end": "00996c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "舞さんはＪＯＦ事件の一部を目撃した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00996e",
+  "end": "00999c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "ＪＯＦ事件後、テニスをしなくなった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00999e",
+  "end": "0099cc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "舞さんはＪＯＦ事件の犯人を知っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0099d2",
+  "end": "009a00",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009a02",
+  "end": "009a30",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上はＪＯＦ事件の予知夢を見た",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009a32",
+  "end": "009a60",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上はＪＯＦ事件と夢占いを関連付けた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009a62",
+  "end": "009a90",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上はＪＯＦ事件を狂言だと思っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009a92",
+  "end": "009ac0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上はＪＯＦ事件を目撃した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009ac2",
+  "end": "009af0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上はＪＯＦ事件の捜査を中断していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009af2",
+  "end": "009b20",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上はＪＯＦ事件の時効を待っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009b22",
+  "end": "009b50",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上は元刑事だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009b52",
+  "end": "009b80",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "刑事を辞めてまでＪＯＦ事件に固執した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009b86",
+  "end": "009bb4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009bb6",
+  "end": "009be4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートの正体は舞さんだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009be6",
+  "end": "009c14",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートの正体は曽我さんだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009c16",
+  "end": "009c44",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートの正体は宮本さんだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009c46",
+  "end": "009c74",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートの正体は草壁さんだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009c76",
+  "end": "009ca4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートの正体は若菜さんだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009caa",
+  "end": "009cd8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009cda",
+  "end": "009d08",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートはＪＯＦ事件の目撃者だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009d0a",
+  "end": "009d38",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートはＪＯＦ事件を監視していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009d3a",
+  "end": "009d68",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートはＪＯＦ事件をもみ消した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009d6a",
+  "end": "009d98",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートはＪＯＦ事件に興味が無い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009d9a",
+  "end": "009dc8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートはＪＯＦ事件の犯人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009dce",
+  "end": "009dfc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009dfe",
+  "end": "009e2c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上は彼女に対して心配性だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009e2e",
+  "end": "009e5c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上は彼女に手紙を送った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009e5e",
+  "end": "009e8c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女の部屋に血文字を書いたのは野上だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009e8e",
+  "end": "009ebc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上は彼女のストーカーだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009ebe",
+  "end": "009eec",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上は彼女に夢占いを頼んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009eee",
+  "end": "009f1c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上は彼女のスキャンダルを追っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009f1e",
+  "end": "009f4c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上は彼女に脅迫状を送った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009f4e",
+  "end": "009f7c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上は彼女を盗聴していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009f7e",
+  "end": "009fac",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上は彼女の部屋に御札を貼った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009fae",
+  "end": "009fdc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "野上は彼女を記憶喪失だと思っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:009fe2",
+  "end": "00a010",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a012",
+  "end": "00a040",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "黒いレインコートの人物は実は道明寺",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a042",
+  "end": "00a070",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "道明寺は正体不明としか言いようが無い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a072",
+  "end": "00a0a0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "道明寺も監視しているのかもしれない",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a0a2",
+  "end": "00a0d0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "道明寺の中身は入れ替わっている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a0d2",
+  "end": "00a100",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "犯人は道明寺",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a106",
+  "end": "00a134",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a136",
+  "end": "00a164",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は友人以上恋人未満？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a166",
+  "end": "00a194",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人とも演技性人格障害の疑いがある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a196",
+  "end": "00a1c4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人はプレッシャーをかけあっている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a1ca",
+  "end": "00a1f8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a1fa",
+  "end": "00a228",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部補は小暮さんが心配でたまらない",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a22a",
+  "end": "00a258",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部補は小暮さんをビクビクさせるのが趣味",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a25a",
+  "end": "00a288",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部補は小動物を見るかのように・・・・・・",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a28a",
+  "end": "00a2b8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部補は小暮さんをストーキングしている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a2ba",
+  "end": "00a2e8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "小暮さんは警部補のペットだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a2ea",
+  "end": "00a318",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部補は小暮さんを監視している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a31a",
+  "end": "00a348",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "警部補は小暮さんに関心が無い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a34e",
+  "end": "00a37c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a37e",
+  "end": "00a3ac",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "草壁さんは彼女を心配していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a3ae",
+  "end": "00a3dc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "草壁さんは彼女に手紙を送っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a3de",
+  "end": "00a40c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "草壁さんは彼女の独り暮らしをサポートする",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a40e",
+  "end": "00a43c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "草壁さんは彼女をストーキングしていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a43e",
+  "end": "00a46c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は幼馴染みだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a46e",
+  "end": "00a49c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は友達以上恋人未満といったとこ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a49e",
+  "end": "00a4cc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は恋心を抱いている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a4ce",
+  "end": "00a4fc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は実はお互いに関心が無い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a502",
+  "end": "00a530",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a532",
+  "end": "00a560",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は親子の関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a562",
+  "end": "00a590",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は叔父と姪の関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a592",
+  "end": "00a5c0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "曽我さんは彼女の仕事の客だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a5c2",
+  "end": "00a5f0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女は曽我さんのせいで記憶を失った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a5f2",
+  "end": "00a620",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女は曽我さんを監視していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a626",
+  "end": "00a654",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a656",
+  "end": "00a684",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "曽我さんは彼女に対して心配性だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a686",
+  "end": "00a6b4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "曽我さんは彼女の夢占いに反対している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a6b6",
+  "end": "00a6e4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は親子の関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a6e6",
+  "end": "00a714",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "曽我さんは彼女に強迫観念を植え付けた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a716",
+  "end": "00a744",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "曽我さんは彼女を監視している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00a746",
+  "end": "00a774",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は叔父と姪の関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ae14",
+  "end": "00ae74",
+  "box": "logic_profile",
+  "jp": "安藤誠（あんどう・まこと）[n]劇団千年紀の代表。[n]盲目でありながら舞台という芸術を作り上げる天才。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ae78",
+  "end": "00aef8",
+  "box": "logic_profile",
+  "jp": "安藤誠（あんどう・まこと）[n]劇団千年紀の代表。[n]盲目でありながら舞台という芸術を作り上げる天才。[n]実は目が見えている可能性が……。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00aefc",
+  "end": "00af64",
+  "box": "logic_profile",
+  "jp": "岩永陽一（いわなが・よういち）[n]劇団千年紀の大道具。根っからの職人気質。[n]瀬戸礼人の遺体の第一発見者。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00af68",
+  "end": "00afec",
+  "box": "logic_profile",
+  "jp": "岩永陽一（いわなが・よういち）[n]劇団千年紀の大道具。根っからの職人気質。[n]瀬戸礼人の遺体の第一発見者。[n]よそ見運転の車にはねられる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00aff0",
+  "end": "00b070",
+  "box": "logic_profile",
+  "jp": "五十嵐理緒（いがらし・りお）[n]劇団千年紀の看板女優。[n]舞台初日を目前に控え、死亡。死因は不明。[n]他殺と事故の両方の可能性がある。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b074",
+  "end": "00b0c8",
+  "box": "logic_profile",
+  "jp": "佐伯竜彦（さえき・たつひこ）[n]劇団千年紀の制作担当。[n]五十嵐理緒の遺体の第一発見者。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b0cc",
+  "end": "00b148",
+  "box": "logic_profile",
+  "jp": "佐伯竜彦（さえき・たつひこ）[n]劇団千年紀の制作担当。[n]五十嵐理緒の遺体の第一発見者。[n]代表の安藤とは大学時代からの付き合い。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b14c",
+  "end": "00b1a0",
+  "box": "logic_profile",
+  "jp": "初芝貴子（はつしば・たかこ）[n]劇団千年紀の女優。[n]心霊写真のことが気がかりな様子。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b1a4",
+  "end": "00b210",
+  "box": "logic_profile",
+  "jp": "瀬戸礼人（せと・れいと）[n]劇団千年紀の俳優。[n]死んだ五十嵐理緒とは恋人同士だった。[n]彼女の死に取り乱している。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b214",
+  "end": "00b284",
+  "box": "logic_profile",
+  "jp": "瀬戸礼人（せと・れいと）[n]劇団千年紀の俳優。[n]死んだ五十嵐理緒とは恋人同士だった。[n]彼自身も後を追うように死亡。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b288",
+  "end": "00b308",
+  "box": "logic_profile",
+  "jp": "瀬戸礼人（せと・れいと）[n]死んだ五十嵐理緒とは恋人同士だった。[n]可動式の床と舞台の間に挟まれて[n]なかば胴体が切断され、死に至る。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b30c",
+  "end": "00b390",
+  "box": "logic_profile",
+  "jp": "瀬戸礼人（せと・れいと）[n]可動式の床と舞台の間に挟まれて[n]なかば胴体が切断され、死に至る。[n]遺体からは大量のアルコールが検出された。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b394",
+  "end": "00b3e8",
+  "box": "logic_profile",
+  "jp": "辻さやか（つじ・さやか）[n]劇団千年紀の元看板女優。[n]舞台初日の前日に交通事故で死亡。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b3ec",
+  "end": "00b468",
+  "box": "logic_profile",
+  "jp": "小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n]ごつい外見とは裏腹に、血や怪談が大の苦手。[n]そのくせ霊感は強い。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b46c",
+  "end": "00b508",
+  "box": "logic_profile",
+  "jp": "賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。編纂室のメンバーとして配属される。[n]プロファイラーとしての能力以外にも[n]多彩な才能を持つが、性格に大いに難あり。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b50c",
+  "end": "00b594",
+  "box": "logic_profile",
+  "jp": "間宮ゆうか（まみや・ゆうか）[n]須未乃大学の学生で、霧崎の教え子。[n]自称・オカルトジャーナリスト。[n]何かと編纂室の事件に首を突っ込みたがる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b598",
+  "end": "00b620",
+  "box": "logic_profile",
+  "jp": "霧崎水明（きりさき・すいめい）[n]須未乃大学で講師を務める民俗学者。[n]ぼくの義理の兄。怪異事件の捜査では[n]貴重な知識・情報を提供してくれる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b624",
+  "end": "00b6c8",
+  "box": "logic_profile",
+  "jp": "式部人見（しきぶ・ひとみ）[n]鴨根大学付属病院の監察医にして、同大学の助教[n]授として教鞭もとる。法医学のプロフェッショナルで、[n]彼女の意見は捜査方針の決定に欠かせない。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b6cc",
+  "end": "00b754",
+  "box": "logic_profile",
+  "jp": "犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を持つ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00b758",
+  "end": "00b7b8",
+  "box": "logic_profile",
+  "jp": "佐々木規行（ささき・のりゆき）[n]警視庁捜査一課の課長。階級は警視正。[n]元・ぼくの上司でもある。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c362",
+  "end": "00c390",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c392",
+  "end": "00c3c0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼らは劇団を創立時から支えてきた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c3c2",
+  "end": "00c3f0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼らは相性抜群だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c3f2",
+  "end": "00c420",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼らは自己顕示欲が強い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c422",
+  "end": "00c450",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼らはライバル関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c452",
+  "end": "00c480",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼らは親友だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c486",
+  "end": "00c4b4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c4b6",
+  "end": "00c4e4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんは目が見えない",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c4e6",
+  "end": "00c514",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんは演出家だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c516",
+  "end": "00c544",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんがパソコンで心霊写真を作った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c546",
+  "end": "00c574",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんは高所恐怖症だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c576",
+  "end": "00c5a4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんはアルコールに依存している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c5a6",
+  "end": "00c5d4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんは視力が回復している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c5da",
+  "end": "00c608",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c60a",
+  "end": "00c638",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐々木課長は演出家だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c63a",
+  "end": "00c668",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐々木課長は心霊写真を信じている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c66a",
+  "end": "00c698",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐々木課長はセキュリティーカードを盗んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c69a",
+  "end": "00c6c8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐々木課長は捜査一課所属だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c6ca",
+  "end": "00c6f8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐々木課長は自己顕示欲が無い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c6fa",
+  "end": "00c728",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐々木課長は職務怠慢だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c72e",
+  "end": "00c75c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c75e",
+  "end": "00c78c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんは『死の道行』を呪っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c78e",
+  "end": "00c7bc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんは『死の道行』をストライキした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c7be",
+  "end": "00c7ec",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんは『死の道行』を復讐に使った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c7ee",
+  "end": "00c81c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんは『死の道行』を延期したい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c81e",
+  "end": "00c84c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんは『死の道行』を中止したい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c84e",
+  "end": "00c87c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんは『死の道行』を公演したい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c882",
+  "end": "00c8b0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c8b2",
+  "end": "00c8e0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんは初芝さんを主演として認めている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c8e2",
+  "end": "00c910",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は見返りを求める関係だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c912",
+  "end": "00c940",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人には秘密の場所がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c942",
+  "end": "00c970",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんと初芝さんはメル友だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c972",
+  "end": "00c9a0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は恋をしている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c9a6",
+  "end": "00c9d4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00c9d6",
+  "end": "00ca04",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "辻さんは安藤さんにとって主演女優だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ca06",
+  "end": "00ca34",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんと辻さんは恋人同士だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ca36",
+  "end": "00ca64",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんは辻さんを天才と評している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ca66",
+  "end": "00ca94",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんと辻さんの間には秘密がある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ca96",
+  "end": "00cac4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんは辻さんの為に復讐している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cac6",
+  "end": "00caf4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安藤さんは辻さんの霊に憑依されている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cafa",
+  "end": "00cb28",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cb2a",
+  "end": "00cb58",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人はセキュリティーカードを貸し借りしていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cb5a",
+  "end": "00cb88",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "初芝さんは辻さんのヘアブラシを貰った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cb8a",
+  "end": "00cbb8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "初芝さんと辻さんはライバルだった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cbba",
+  "end": "00cbe8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "初芝さんと辻さんは親友だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cbea",
+  "end": "00cc18",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "初芝さんと辻さんはメル友だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cc1e",
+  "end": "00cc4c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cc4e",
+  "end": "00cc7c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "この写真は心霊写真だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cc7e",
+  "end": "00ccac",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "この写真は祟られている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ccae",
+  "end": "00ccdc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "この写真は自己顕示欲の表れだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ccde",
+  "end": "00cd0c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "この写真は客寄せの為だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cd0e",
+  "end": "00cd3c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "この写真は復讐のサインだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cd42",
+  "end": "00cd70",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cd72",
+  "end": "00cda0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は相性が良かった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cda2",
+  "end": "00cdd0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "辻の死は五十嵐が仕組んだものだった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cdd2",
+  "end": "00ce00",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "五十嵐は辻に呪われた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ce02",
+  "end": "00ce30",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人はライバル関係だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ce32",
+  "end": "00ce60",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人には秘密があった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ce62",
+  "end": "00ce90",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "五十嵐は辻の死を客寄せに使った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ce96",
+  "end": "00cec4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cec6",
+  "end": "00cef4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "ゆうかさんは心霊写真を求めている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cef6",
+  "end": "00cf24",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "ゆうかさんはスノコを求めている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cf26",
+  "end": "00cf54",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "ゆうかさんはストーカーだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cf56",
+  "end": "00cf84",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "ゆうかさんはぼくの恋人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cf86",
+  "end": "00cfb4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "ゆうかさんはオカルトジャーナリストだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cfb6",
+  "end": "00cfe4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "ゆうかさんは呪いを求めている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00cfe6",
+  "end": "00d014",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "ゆうかさんと小暮さんはライバル関係にある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d016",
+  "end": "00d044",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "ゆうかさんは恋の季節だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d04a",
+  "end": "00d078",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d07a",
+  "end": "00d0a8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "兄さんは高所恐怖症だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d0aa",
+  "end": "00d0d8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "兄さんは恋人募集中だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d0da",
+  "end": "00d108",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "兄さんは祟りを調査中だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d10a",
+  "end": "00d138",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "兄さんは民俗学に没頭している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d13a",
+  "end": "00d168",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "兄さんは警部の論文を読んだことがある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d16e",
+  "end": "00d19c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d19e",
+  "end": "00d1cc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "五十嵐さんが主演女優になる為協力した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d1ce",
+  "end": "00d1fc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は恋人同士だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d1fe",
+  "end": "00d22c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人ともセリに挟まれて死亡した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d22e",
+  "end": "00d25c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は痴情のもつれで事件に遭った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d262",
+  "end": "00d290",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d292",
+  "end": "00d2c0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "五十嵐さんはスノコから転落した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d2c2",
+  "end": "00d2f0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "五十嵐さんは内気な人だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d2f2",
+  "end": "00d320",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "五十嵐さんは自己顕示欲の塊だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d322",
+  "end": "00d350",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "五十嵐さんの死因は失血死だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d352",
+  "end": "00d380",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "五十嵐さんは天才と呼ばれていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d382",
+  "end": "00d3b0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "五十嵐さんは客寄せが上手い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d3b6",
+  "end": "00d3e4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d3e6",
+  "end": "00d414",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐伯さんが五十嵐さんを殺害した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d416",
+  "end": "00d444",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐伯さんは五十嵐さんをストーキングしてた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d446",
+  "end": "00d474",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐伯さんは制作側として思うところがあった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d476",
+  "end": "00d4a4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐伯さんは五十嵐さんの恋人になった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00d4a6",
+  "end": "00d4d4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐伯さんは五十嵐さんに惚れていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e0a4",
+  "end": "00e124",
+  "box": "logic_profile",
+  "jp": "安曇優（あずみ・すぐる）[n]兄さん、人見さんの大学時代の親友。[n]人見さんとは恋人同士だった。[n]１０年前に死んだはずだというが……？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e128",
+  "end": "00e1b0",
+  "box": "logic_profile",
+  "jp": "安曇優（あずみ・すぐる）[n]人見さんとは恋人同士だった。[n]彼女の証言では１０年前に死んだはずの人物。[n]谷さんとともに海に沈み、行方不明に。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e1b4",
+  "end": "00e244",
+  "box": "logic_profile",
+  "jp": "安曇優（あずみ・すぐる）[n]人見さんの証言では１０年前に死んだはずの人物。[n]常世島ホテルの一連の事件の犯人？[n]谷さんとともに海に沈み、行方不明に。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e248",
+  "end": "00e284",
+  "box": "logic_profile",
+  "jp": "七原のぞみ（ななはら・のぞみ）[n]常世島ホテル専属の医師。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e288",
+  "end": "00e314",
+  "box": "logic_profile",
+  "jp": "七原のぞみ（ななはら・のぞみ）[n]常世島ホテル専属の医師。[n]青山医師の証言によると、かつて医療事故を起こし、[n]患者を死なせたことがあるらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e318",
+  "end": "00e3a0",
+  "box": "logic_profile",
+  "jp": "七原のぞみ（ななはら・のぞみ）[n]常世島ホテル専属の医師。[n]かつて医療事故を起こし、患者を死なせたが、[n]それは濡れ衣だった可能性が出てきた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e3a4",
+  "end": "00e428",
+  "box": "logic_profile",
+  "jp": "青山正純（あおやま・まさずみ）[n]常世島ホテルの非常勤医師。[n]島内で青山医院を経営している。[n]一連の事件は七原さんの仕業だと思っている。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e42c",
+  "end": "00e4ac",
+  "box": "logic_profile",
+  "jp": "青山正純（あおやま・まさずみ）[n]常世島ホテルの非常勤医師。[n]一連の事件は七原さんの仕業だと思っている。[n]犯人に襲われ、負傷する。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e4b0",
+  "end": "00e4e8",
+  "box": "logic_profile",
+  "jp": "福井佳奈美（ふくい・かなみ）[n]常世島ホテルの看護師。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e4ec",
+  "end": "00e554",
+  "box": "logic_profile",
+  "jp": "福井佳奈美（ふくい・かなみ）[n]常世島ホテルの看護師。[n]なぜか、人見さんとともに、ゆうかさんを連れ去る。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e558",
+  "end": "00e5e4",
+  "box": "logic_profile",
+  "jp": "福井佳奈美（ふくい・かなみ）[n]常世島ホテルの看護師。[n]なぜか、人見さんとともに、ゆうかさんを連れ去る。[n]元は鴨根大学付属病院の看護師だった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e5e8",
+  "end": "00e640",
+  "box": "logic_profile",
+  "jp": "楡枝澄子（にれえだ・すみこ）[n]常世島ホテルの支配人。[n]物腰柔らかい女性だが、気は弱そう。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e644",
+  "end": "00e69c",
+  "box": "logic_profile",
+  "jp": "鳳基晴（おおとり・もとはる）[n]常世島ホテルの副支配人。[n]威圧的で、事件の解決に非協力的。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e6a0",
+  "end": "00e704",
+  "box": "logic_profile",
+  "jp": "谷圭一郎（たに・けいいちろう）[n]にこやかな笑顔のホテルマン。[n]気難しい柿崎さんにも気に入られている。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e708",
+  "end": "00e754",
+  "box": "logic_profile",
+  "jp": "柿崎幸之助（かきざき・こうのすけ）[n]気難しい作家。[n]常世島ホテルの常連客。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e758",
+  "end": "00e7cc",
+  "box": "logic_profile",
+  "jp": "落合圭三（おちあい・けいぞう）[n]三流スポーツ誌『東東スポーツ』の記者。[n]常世島ホテルの事件をかぎまわっている様子。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e7d0",
+  "end": "00e824",
+  "box": "logic_profile",
+  "jp": "大野原剛（おおのはら・つよし）[n]常世島駐在所勤務の巡査。[n]なんとも形容しがたい風貌。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e828",
+  "end": "00e8a8",
+  "box": "logic_profile",
+  "jp": "式部人見（しきぶ・ひとみ）[n]鴨根大学付属病院の監察医にして、[n]同大学の助教授として教鞭をとっている。[n]法医学のプロフェッショナル。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e8ac",
+  "end": "00e924",
+  "box": "logic_profile",
+  "jp": "式部人見（しきぶ・ひとみ）[n]鴨根大学付属病院の監察医にして、[n]法医学のプロフェッショナル。[n]安曇優とは恋人関係にあった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e928",
+  "end": "00e9ac",
+  "box": "logic_profile",
+  "jp": "式部人見（しきぶ・ひとみ）[n]鴨根大学付属病院の監察医。[n]安曇優とは恋人関係にあった。[n]なぜか、福井さんとともに、ゆうかさんを連れ去る。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00e9b0",
+  "end": "00ea3c",
+  "box": "logic_profile",
+  "jp": "間宮ゆうか（まみや・ゆうか）[n]須未乃大学の学生で、兄さんの教え子。[n]自称・オカルトジャーナリスト。[n]何かと編纂室の事件に首を突っ込みたがる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ea40",
+  "end": "00ead0",
+  "box": "logic_profile",
+  "jp": "間宮ゆうか（まみや・ゆうか）[n]須未乃大学の学生で、兄さんの教え子。[n]自称・オカルトジャーナリスト。[n]突如豹変して、ぼくを襲ってきた。原因は不明。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ead4",
+  "end": "00eb6c",
+  "box": "logic_profile",
+  "jp": "間宮ゆうか（まみや・ゆうか）[n]須未乃大学の学生で、兄さんの教え子。[n]突如豹変して、ぼくを襲ってきた。原因は不明。[n]なぜか人見さんと福井さんに連れ去られる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00eb70",
+  "end": "00ebf8",
+  "box": "logic_profile",
+  "jp": "霧崎水明（きりさき・すいめい）[n]須未乃大学で講師を務める民俗学者。[n]ぼくの義理の兄。怪異事件の捜査では[n]貴重な知識・情報を提供してくれる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ebfc",
+  "end": "00ec78",
+  "box": "logic_profile",
+  "jp": "小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n]ごつい外見とは裏腹に、血や怪談が大の苦手。[n]そのくせ霊感は強い。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ec7c",
+  "end": "00ed18",
+  "box": "logic_profile",
+  "jp": "賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。編纂室のメンバーとして配属される。[n]プロファイラーとしての能力以外にも[n]多彩な才能を持つが、性格に大いに難あり。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ed1c",
+  "end": "00eda4",
+  "box": "logic_profile",
+  "jp": "犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を持つ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00eda8",
+  "end": "00ee48",
+  "box": "logic_profile",
+  "jp": "道明寺秋彦（どうみょうじ・あきひこ）[n]警視庁の人間を名乗っているが、その正体は謎に[n]包まれた男。ぼく達が捜査に加われるよう便宜を[n]図るが、その真意は分からない。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ee4c",
+  "end": "00eeb0",
+  "box": "logic_profile",
+  "jp": "豊島達志（とよしま・たつし）[n]４０代男性。事件の２番目の犠牲者。[n]島に住む知り合いを訪ねて来ていた。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00eeb4",
+  "end": "00ef10",
+  "box": "logic_profile",
+  "jp": "茂原義和（もはら・よしかず）[n]３０代男性。事件の最初の被害者。[n]単身、重機の営業に来ていた。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ef14",
+  "end": "00ef74",
+  "box": "logic_profile",
+  "jp": "天羽修（あもう・おさむ）[n]２０代男性客。事件の４番目の犠牲者。[n]マリンスポーツをしに来た行楽客。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00ef78",
+  "end": "00efcc",
+  "box": "logic_profile",
+  "jp": "河西真人（かさい・まさと）[n]３０代男性。事件の３番目の犠牲者。[n]旅行ジャーナリスト。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00efd0",
+  "end": "00f02c",
+  "box": "logic_profile",
+  "jp": "中畑友哉（なかはた・ともや）[n]事件の５番目の犠牲者。[n]常世島に営業に来ていたサラリーマン。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f030",
+  "end": "00f07c",
+  "box": "logic_profile",
+  "jp": "徳増健二（とくます・けんじ）[n]事件の６番目の犠牲者。[n]連れのいない行楽客。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f080",
+  "end": "00f0e0",
+  "box": "logic_profile",
+  "jp": "谷圭一郎（たに・けいいちろう）[n]常世島ホテルの一連の事件の犯人？[n]崖から転落し、海に沈み、死亡。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:00f0e4",
+  "end": "00f170",
+  "box": "logic_profile",
+  "jp": "谷圭一郎（たに・けいいちろう）[n]常世島ホテルの一連の事件の重要参考人。[n]崖から転落し、海に沈み、死亡。[n]その死体からは内臓が抜き取られていた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01007a",
+  "end": "0100a8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0100aa",
+  "end": "0100d8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "楡枝さんは支配人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0100da",
+  "end": "010108",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "楡枝さんは何かの商売をしている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01010a",
+  "end": "010138",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "楡枝さんは実質お飾りだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01013e",
+  "end": "01016c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01016e",
+  "end": "01019c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "青山先生は七原さんがいる為仕事をしない",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01019e",
+  "end": "0101cc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "青山先生は七原先生に仕事を便宜した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0101ce",
+  "end": "0101fc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "青山先生は七原先生に医院を譲りたい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0101fe",
+  "end": "01022c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "青山先生は七原先生を疑っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010232",
+  "end": "010260",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010262",
+  "end": "010290",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "鳳さんはストライキ中だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010292",
+  "end": "0102c0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "鳳さんは別館に住み込んでいる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0102c2",
+  "end": "0102f0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "鳳さんはホテルの忠犬だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0102f2",
+  "end": "010320",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "鳳さんは副支配人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010322",
+  "end": "010350",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "鳳さんは海千山千のつわものだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010352",
+  "end": "010380",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "鳳さんはマスコミ対策に敏感だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010386",
+  "end": "0103b4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0103b6",
+  "end": "0103e4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は常世島出身だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0103e6",
+  "end": "010414",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人はストライキを画策している",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010416",
+  "end": "010444",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人はリゾートホテルを盛り上げたい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010446",
+  "end": "010474",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は土着宗教を復興させたい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010476",
+  "end": "0104a4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "ビーチは二人のものだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0104a6",
+  "end": "0104d4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は恋人だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0104d6",
+  "end": "010504",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は医療事故を起こした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01050a",
+  "end": "010538",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01053a",
+  "end": "010568",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "柿崎氏は谷さんに幽霊の話を聞かせた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01056a",
+  "end": "010598",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "柿崎氏は谷さんから土着宗教の話を聞いた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01059a",
+  "end": "0105c8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "柿崎氏は谷さんがいるから常連客になった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0105ca",
+  "end": "0105f8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "柿崎氏は谷さんの為に本を書く",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0105fa",
+  "end": "010628",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "柿崎氏は谷さんに仕事の便宜を図った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01062e",
+  "end": "01065c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01065e",
+  "end": "01068c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は生贄を求めた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01068e",
+  "end": "0106bc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は臓器移植を目的としていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0106be",
+  "end": "0106ec",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は火蜥蜴に操られていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0106ee",
+  "end": "01071c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は臓器売買を目的としていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010722",
+  "end": "010750",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010752",
+  "end": "010780",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "谷さんは幽霊だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010782",
+  "end": "0107b0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "谷さんは土着宗教にはまっている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0107b2",
+  "end": "0107e0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "谷さんは看護師だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0107e2",
+  "end": "010810",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "谷さんが犯人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010816",
+  "end": "010844",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010846",
+  "end": "010874",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は被害者達に臓器を移植した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010876",
+  "end": "0108a4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は被害者達から臓器を奪った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0108a6",
+  "end": "0108d4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は被害者達の治療をした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0108da",
+  "end": "010908",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01090a",
+  "end": "010938",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "落合は七原先生が幽霊だと疑っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01093a",
+  "end": "010968",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "落合は七原先生の別の仕事を調べていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01096a",
+  "end": "010998",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "落合は七原先生が犯人だと見ていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01099a",
+  "end": "0109c8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "落合は七原先生のスクープを狙っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0109ca",
+  "end": "0109f8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "落合は医療ミスの真相を追っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0109fe",
+  "end": "010a2c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010a2e",
+  "end": "010a5c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼らはリゾートホテルの関係者だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010a5e",
+  "end": "010a8c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼らは土着宗教の関係者だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010a8e",
+  "end": "010abc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼らは常連客だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010abe",
+  "end": "010aec",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼らの共通点はシングルルームだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010aee",
+  "end": "010b1c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼らの共通点はビーチだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010b1e",
+  "end": "010b4c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼らの共通点はダブルルームだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010b4e",
+  "end": "010b7c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼らは全員臓器ブローカーだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010b7e",
+  "end": "010bac",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼らの共通点はスイートルームだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010bae",
+  "end": "010bdc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼らの共通点は一人客であることだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010be2",
+  "end": "010c10",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010c12",
+  "end": "010c40",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大野原巡査は警部補の言いなりだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010c42",
+  "end": "010c70",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大野原巡査は警部補の電話番だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010c72",
+  "end": "010ca0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大野原巡査は警部補の運転手だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010ca2",
+  "end": "010cd0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "大野原巡査は警部補に噛み付いた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010cd6",
+  "end": "010d04",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010d06",
+  "end": "010d34",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "七原先生は安曇さんに臓器移植を施したい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010d36",
+  "end": "010d64",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安曇さんは七原先生の言うがままだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010d66",
+  "end": "010d94",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "七原先生は安曇さんに手術をした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010d96",
+  "end": "010dc4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "七原先生は安曇さんが犯人だと考えた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010dc6",
+  "end": "010df4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安曇さんは七原先生のお兄さんだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010dfa",
+  "end": "010e28",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010e2a",
+  "end": "010e58",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安曇さんは幽霊だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010e5a",
+  "end": "010e88",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安曇さんは臓器を求めている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010e8a",
+  "end": "010eb8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安曇さんが犯人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010eba",
+  "end": "010ee8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安曇さんは一度死んでいる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010eea",
+  "end": "010f18",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安曇さんはゾンビだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010f1a",
+  "end": "010f48",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "安曇さんは風土病にかかっている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010f4e",
+  "end": "010f7c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010f7e",
+  "end": "010fac",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "青山先生は安曇さんにマスクを与えた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010fae",
+  "end": "010fdc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "青山先生は安曇さんを幽霊だと思っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:010fde",
+  "end": "01100c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "青山先生は安曇さんに臓器移植した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01100e",
+  "end": "01103c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "青山先生は安曇さんを雇った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01103e",
+  "end": "01106c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "青山先生は安曇さんに火蜥蜴を与えた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01106e",
+  "end": "01109c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "青山先生は安曇さんを匿っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01109e",
+  "end": "0110cc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "青山先生は安曇さんに蘇生方法を教えた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0110ce",
+  "end": "0110fc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "青山先生は安曇さんについて手記を残した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011102",
+  "end": "011130",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011132",
+  "end": "011160",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "福井さんは人見さんに病院を紹介した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011162",
+  "end": "011190",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "福井さんは人見さんの主治医だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011192",
+  "end": "0111c0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "福井さんは人見さんに裏の仕事を教えた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0111c2",
+  "end": "0111f0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "福井さんは人見さんを匿っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0111f2",
+  "end": "011220",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "福井さんと人見さんは繋がりがあった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011226",
+  "end": "011254",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011256",
+  "end": "011284",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "人見さんは常世島に来ていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011286",
+  "end": "0112b4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "人見さんは現在ストライキ中だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0112b6",
+  "end": "0112e4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "人見さんは電話が大好きだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0112e6",
+  "end": "011314",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "この事件の犯人は人見さんだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011316",
+  "end": "011344",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "人見さんは新宿での事件で忙しい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011346",
+  "end": "011374",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "人見さんは風土病に効く薬を持っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01137a",
+  "end": "0113a8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0113aa",
+  "end": "0113d8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "人見さんは安曇さんの主治医だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0113da",
+  "end": "011408",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "人見さんは安曇さんの臓器を奪った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01140a",
+  "end": "011438",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は共犯者だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01143a",
+  "end": "011468",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人は恋人だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01146e",
+  "end": "01149c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01149e",
+  "end": "0114cc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "３人はリゾートホテルで知り合った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0114ce",
+  "end": "0114fc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "３人は病院で知り合った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0114fe",
+  "end": "01152c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "３人はこのホテルの常連だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01152e",
+  "end": "01155c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "３人は都市伝説サークル仲間だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01155e",
+  "end": "01158c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "３人はフィールドワーク仲間だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011592",
+  "end": "0115c0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0115c2",
+  "end": "0115f0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "道明寺は医者だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0115f2",
+  "end": "011620",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "道明寺は本当は偉い人物だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011622",
+  "end": "011650",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "道明寺はぼくらに便宜を図った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011652",
+  "end": "011680",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "ぼくらが解決すると踏んでいるのではないか",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011682",
+  "end": "0116b0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼の目的はぼくらの阻害だろうか",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0116b6",
+  "end": "0116e4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0116e6",
+  "end": "011714",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "人見さんはゆうかさんが死んだと考えた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011716",
+  "end": "011744",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "人見さんはゆうかさんを生贄にささげた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011746",
+  "end": "011774",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "人見さんはゆうかさんに臓器移植を施す",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011776",
+  "end": "0117a4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "人見さんはゆうかさんの臓器を奪った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0117a6",
+  "end": "0117d4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "人見さんはゆうかさんを治療した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011cd4",
+  "end": "011d2c",
+  "box": "logic_profile",
+  "jp": "おかっぱのカワイイ女の子。[n]この子となら仲良くなれる。[n]そんな確信めいた予感があった。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011d30",
+  "end": "011d90",
+  "box": "logic_profile",
+  "jp": "ちーちゃん。私の初めての友達で、[n]唯一の親友だった。[n]もうあんな気持ちになることはないだろう。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011d94",
+  "end": "011de0",
+  "box": "logic_profile",
+  "jp": "ちーちゃん。[n]彼女はいったい、どこから来て、[n]どこに行ってしまったのだろう？[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011de4",
+  "end": "011e34",
+  "box": "logic_profile",
+  "jp": "火事の現場で私を殺そうとした女。[n]その瞳には強い憎しみと悲しみが[n]浮かんでいた。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011e38",
+  "end": "011e6c",
+  "box": "logic_profile",
+  "jp": "ちーちゃんの母親。[n]私の家を放火した犯人でもある。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011e70",
+  "end": "011ea0",
+  "box": "logic_profile",
+  "jp": "不気味な老婆。[n]瞳には薄暗い炎が宿っている。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011ea4",
+  "end": "011edc",
+  "box": "logic_profile",
+  "jp": "ちーちゃんの母親。[n]賀茂泉家に強い恨みを抱いている。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011ee0",
+  "end": "011f1c",
+  "box": "logic_profile",
+  "jp": "大好きだったお祖母様。[n]どんなときでも、私の味方だった。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011f20",
+  "end": "011f6c",
+  "box": "logic_profile",
+  "jp": "あの日の火事で死亡。[n]お祖母様が死んで、[n]私を守ってくれる人はいなくなった。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011f70",
+  "end": "011fe0",
+  "box": "logic_profile",
+  "jp": "お父様。いつも怖い顔をしていた。[n]私やお母様に怒っていた記憶しかない。[n]礼儀作法や格式に異常にこだわる父だった。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:011fe4",
+  "end": "012048",
+  "box": "logic_profile",
+  "jp": "お父様。あの日の火事で死亡。[n]悲しみはなく、怖いお父様はいないという[n]事実だけを冷静に認識していた。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01204c",
+  "end": "01209c",
+  "box": "logic_profile",
+  "jp": "お母様。寂しそうな表情で、[n]毎日お父様の顔色ばかり[n]窺って生きている人だった。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0120a0",
+  "end": "012108",
+  "box": "logic_profile",
+  "jp": "お母様。あの日の火事で死亡。[n]少し悲しい気もしたけど、ちーちゃんとの[n]お別れのほうが、もっと悲しかった。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01210c",
+  "end": "012150",
+  "box": "logic_profile",
+  "jp": "県警の小倉と名乗った男。[n]軽薄な態度だが、油断ならない印象だった。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012baa",
+  "end": "012bd8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012bda",
+  "end": "012c08",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "あの人は賀茂泉家のお手伝いさんだった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012c0a",
+  "end": "012c38",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "あの人が賀茂泉家に放火をした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012c3a",
+  "end": "012c68",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "あの人は賀茂泉家に復讐した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012c6e",
+  "end": "012c9c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012c9e",
+  "end": "012ccc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "父にとって彼女は恋人だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012cce",
+  "end": "012cfc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "父は彼女と子宝に恵まれた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012cfe",
+  "end": "012d2c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "父は彼女を捨てた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012d2e",
+  "end": "012d5c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "父はオバサンを妾にしていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012d62",
+  "end": "012d90",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012d92",
+  "end": "012dc0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女は父にとって、いい人だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012dc2",
+  "end": "012df0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女は血縁になることを望んでいた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012df2",
+  "end": "012e20",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女は父に復讐をした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012e22",
+  "end": "012e50",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女は父を捨てた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012e52",
+  "end": "012e80",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女は遺産目当てに父と付き合っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012e82",
+  "end": "012eb0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女は父の愛人だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012eb6",
+  "end": "012ee4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012ee6",
+  "end": "012f14",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "賀茂泉家は封建的だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012f16",
+  "end": "012f44",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "賀茂泉家は時代錯誤だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012f46",
+  "end": "012f74",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "賀茂泉家は厳格だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012f76",
+  "end": "012fa4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "賀茂泉家は宮司の家系だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012fa6",
+  "end": "012fd4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "賀茂泉家は私にとって忌むべきものだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:012fd6",
+  "end": "013004",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "賀茂泉家は歴史ある神社だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013006",
+  "end": "013034",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "賀茂泉家はなくなってしまえばいいのだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01303a",
+  "end": "013068",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01306a",
+  "end": "013098",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "両親は恋愛結婚だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01309a",
+  "end": "0130c8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "両親は政略結婚だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0130ca",
+  "end": "0130f8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "両親はいつもピリピリしている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0130fa",
+  "end": "013128",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "二人ともいなくなってしまえばいい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01312e",
+  "end": "01315c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01315e",
+  "end": "01318c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女達は鬼であった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01318e",
+  "end": "0131bc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女は千鶴ちゃんのお母さんだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0131be",
+  "end": "0131ec",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "火事の時の彼女は山姥になった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0131f2",
+  "end": "013220",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013222",
+  "end": "013250",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "老婆はちーちゃんの母だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013252",
+  "end": "013280",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "老婆は恨むべき犯人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013282",
+  "end": "0132b0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "老婆は私の血縁者だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0132b2",
+  "end": "0132e0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "老婆は私の討つべき仇だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0132e2",
+  "end": "013310",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "この老婆は山姥だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013316",
+  "end": "013344",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013346",
+  "end": "013374",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんは跡取り娘だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013376",
+  "end": "0133a4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんはお人形だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0133a6",
+  "end": "0133d4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんと彼女は親子だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0133d6",
+  "end": "013404",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "写真には千鶴ちゃんが写っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01340a",
+  "end": "013438",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01343a",
+  "end": "013468",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんは賀茂泉家の座敷わらしだった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01346a",
+  "end": "013498",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんは父への恨みから放火した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01349a",
+  "end": "0134c8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんと私の父は親子だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0134ca",
+  "end": "0134f8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんは私の父にとって不要なもの",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0134fe",
+  "end": "01352c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01352e",
+  "end": "01355c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんは私のお友達だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01355e",
+  "end": "01358c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんは私の妹だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01358e",
+  "end": "0135bc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんは私の姉だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0135be",
+  "end": "0135ec",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんと私は双子だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0135ee",
+  "end": "01361c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんは犯人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01361e",
+  "end": "01364c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんが指輪を持っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013652",
+  "end": "013680",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013682",
+  "end": "0136b0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんを座敷わらしだと考えていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0136b2",
+  "end": "0136e0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "放火の犯人として千鶴ちゃんを疑っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0136e2",
+  "end": "013710",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんを抱っこした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013712",
+  "end": "013740",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "千鶴ちゃんとお人形ごっこした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013b2c",
+  "end": "013b70",
+  "box": "logic_profile",
+  "jp": "警視庁捜査一課の佐々木規行課長。[n]階級は警視正。怖いであります。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013b74",
+  "end": "013bac",
+  "box": "logic_profile",
+  "jp": "御園管理官。清楚で可憐な女性だ。[n]嫁にしたいタイプ。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013bb0",
+  "end": "013c10",
+  "box": "logic_profile",
+  "jp": "御園管理官。自分を隠密捜査に加えて[n]くださった清楚で可憐で有能な女性だ。[n]尊敬するであります。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013c14",
+  "end": "013c50",
+  "box": "logic_profile",
+  "jp": "御園管理官と思っていた女性。[n]彼女は何者だったのか……？[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013c54",
+  "end": "013cb4",
+  "box": "logic_profile",
+  "jp": "どんよりとした目をした女性。[n]ぴしっと糊の利いたスーツに身を包んでいる。[n]嫁にしたくないタイプ。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013cb8",
+  "end": "013cf0",
+  "box": "logic_profile",
+  "jp": "本物の御園雛子管理官。[n]１０年前の爆発事故？で死亡。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:013cf4",
+  "end": "013d4c",
+  "box": "logic_profile",
+  "jp": "隠密捜査の為詳細は不明だが、[n]御園管理官が捜している女性。[n]警視庁内で殺害されたらしい。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014626",
+  "end": "014654",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014656",
+  "end": "014684",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "あの女性は幽霊……",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014686",
+  "end": "0146b4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "あの女性は美人だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0146b6",
+  "end": "0146e4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "あの女性を嫁さんに迎えたい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0146e6",
+  "end": "014714",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "あの女性が御園雛子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014716",
+  "end": "014744",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "あの女性は殺人事件担当だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01474a",
+  "end": "014778",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01477a",
+  "end": "0147a8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "内部告発に関する事件の捜査",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0147aa",
+  "end": "0147d8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "施設に関する事件の捜査",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0147da",
+  "end": "014808",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "研究所に関する事件の捜査",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01480a",
+  "end": "014838",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "誘拐事件の捜査",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01483a",
+  "end": "014868",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "連続猟奇殺人事件の捜査",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01486e",
+  "end": "01489c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01489e",
+  "end": "0148cc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "管理官はあの女性を殺してしまった！？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0148ce",
+  "end": "0148fc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "管理官はあの女性を内部告発した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0148fe",
+  "end": "01492c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "あの女性は管理官の協力者だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01492e",
+  "end": "01495c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "管理官があの女性に協力要請した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014962",
+  "end": "014990",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014992",
+  "end": "0149c0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "あの女性が内密な捜査をしていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0149c2",
+  "end": "0149f0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "あの女性がサイコメトリーを依頼した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0149f2",
+  "end": "014a20",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "あの女性が管理官に協力要請した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014a22",
+  "end": "014a50",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "あの女性が管理官を誘拐した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014a52",
+  "end": "014a80",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "あの女性が連続猟奇殺人事件の犯人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014a86",
+  "end": "014ab4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014ab6",
+  "end": "014ae4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女はエレベーターの自縛霊だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014ae6",
+  "end": "014b14",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女はエレベーターで大流血した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014b16",
+  "end": "014b44",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "エレベーターでよく見かける奇妙な人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014b46",
+  "end": "014b74",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女はエレベーターでミイラ化した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014b7a",
+  "end": "014ba8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014baa",
+  "end": "014bd8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "タクシーの奇妙な客達であります",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014bda",
+  "end": "014c08",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女達は同一人物であります",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014c0a",
+  "end": "014c38",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "彼女達は被害者であります",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014c3e",
+  "end": "014c6c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014c6e",
+  "end": "014c9c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "被害者に関する資料を探していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014c9e",
+  "end": "014ccc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "被害者の殺害現場を探していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014cce",
+  "end": "014cfc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "被害者の事件に関する証拠を探していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014cfe",
+  "end": "014d2c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "被害者の遺体を探していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014d32",
+  "end": "014d60",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014d62",
+  "end": "014d90",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "管理官は警視庁内のみを捜査しておられる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014d92",
+  "end": "014dc0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "施設とは証拠品保管倉庫のことだった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014dc2",
+  "end": "014df0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "研究所とは証拠品保管倉庫のことだった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014df2",
+  "end": "014e20",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "管理官はここで超能力を使用された",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014e26",
+  "end": "014e54",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014e56",
+  "end": "014e84",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "注目箇所は血糊だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014e86",
+  "end": "014eb4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "注目箇所は腐乱死体だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014eb6",
+  "end": "014ee4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "注目箇所は爆発事故だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014ee6",
+  "end": "014f14",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "注目箇所は大きな裂け目だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014f1a",
+  "end": "014f48",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014f4a",
+  "end": "014f78",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "２つの場所は１０階で繋がっている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014f7a",
+  "end": "014fa8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "２つの場所は１２階で繋がっている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014fae",
+  "end": "014fdc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:014fde",
+  "end": "01500c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐々木課長は乾署所属であります",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01500e",
+  "end": "01503c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐々木課長はまだまだ新人であります",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01503e",
+  "end": "01506c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "タクシーの奇妙な客とは佐々木課長であります",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01506e",
+  "end": "01509c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐々木課長は捜査一課の方であります",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01509e",
+  "end": "0150cc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐々木課長は枯れているであります",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0150ce",
+  "end": "0150fc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐々木課長が被害者であります",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015102",
+  "end": "015130",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015132",
+  "end": "015160",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "管理官は幽霊だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015162",
+  "end": "015190",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "管理官は美人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015192",
+  "end": "0151c0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "管理官を嫁さんに迎えたい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0151c2",
+  "end": "0151f0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "御園雛子さんは管理官である",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0151f2",
+  "end": "015220",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "御園雛子さんは御園雛子さんである！",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015222",
+  "end": "015250",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "御園雛子さんは原朋子？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015252",
+  "end": "015280",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "管理官は施設で育った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015282",
+  "end": "0152b0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "管理官はサイコメトリーが出来る",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015a98",
+  "end": "015b08",
+  "box": "logic_profile",
+  "jp": "菱田桃代（ひしだ・ももよ）[n]Ｂ事件の犠牲者。須未乃大学の学生。[n]穂坂先生と付き合っていたという噂。[n]妊娠中だった？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015b0c",
+  "end": "015ba0",
+  "box": "logic_profile",
+  "jp": "菱田桃代（ひしだ・ももよ）[n]Ｂ事件の犠牲者。須未乃大学の学生。妊娠中に[n]殺された。穂坂先生と付き合っていたという噂だが、[n]別に本命がいたという情報も。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015ba4",
+  "end": "015c1c",
+  "box": "logic_profile",
+  "jp": "穂坂和臣（ほさか・かずおみ）[n]須未乃大学で一般教養を教えている講師。[n]Ｂ事件の犠牲者、菱田桃代と付き合っていた[n]という噂。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015c20",
+  "end": "015cbc",
+  "box": "logic_profile",
+  "jp": "穂坂和臣（ほさか・かずおみ）[n]須未乃大学で一般教養を教えている講師。[n]菱田桃代と付き合っていたという噂だが、本人は[n]否定。２人目の犠牲者、湯川果歩は婚約者。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015cc0",
+  "end": "015d48",
+  "box": "logic_profile",
+  "jp": "穂坂和臣（ほさか・かずおみ）[n]Ｂ事件の２人目の犠牲者、湯川果歩は婚約者で、[n]最初の犠牲者、菱田桃代は教え子だった。[n]何者かに殺害される。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015d4c",
+  "end": "015dc4",
+  "box": "logic_profile",
+  "jp": "湯川果歩（ゆかわ・かほ）[n]清桜女子大学の学生。Ｂ事件の２人目の犠牲者。[n]清桜女子大学は穂坂先生が以前勤務していた[n]大学だ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015dc8",
+  "end": "015e28",
+  "box": "logic_profile",
+  "jp": "湯川果歩（ゆかわ・かほ）[n]清桜女子大学の学生。Ｂ事件の２人目の犠牲者。[n]穂坂先生と婚約していた。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015e2c",
+  "end": "015eac",
+  "box": "logic_profile",
+  "jp": "藤原朝希（ふじわら・あさき）[n]傷心の私を癒してくれたメル友。[n]同じ大学に通っているが会ったことはない。[n]訛りの為、極度の人見知り。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015eb0",
+  "end": "015f3c",
+  "box": "logic_profile",
+  "jp": "藤原朝希（ふじわら・あさき）[n]傷心の私を癒してくれたメル友。[n]Ｂ事件にまつわる都市伝説を作ったのが[n]私だと知る唯一の人物。まさか彼女が……？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015f40",
+  "end": "015fa0",
+  "box": "logic_profile",
+  "jp": "藤原朝希（ふじわら・あさき）[n]傷心の私を癒してくれたメル友。[n]Ｂ事件の犯人。男だったなんて……。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:015fa4",
+  "end": "015ffc",
+  "box": "logic_profile",
+  "jp": "羽黒薫（はぐろ・かおる）[n]狗山女学校時代の同級生で、親友。[n]神隠し事件を一緒に体験した。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:016000",
+  "end": "016080",
+  "box": "logic_profile",
+  "jp": "羽黒薫（はぐろ・かおる）[n]狗山女学校時代の同級生で、親友。[n]神隠し事件で行方不明に……。[n]でも、どこかで生きていると信じている。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:016084",
+  "end": "0160f4",
+  "box": "logic_profile",
+  "jp": "羽黒薫（はぐろ・かおる）[n]狗山女学校時代の同級生で、親友。[n]神隠し事件で行方不明に……。[n]でも、生きていてくれた！",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0160f8",
+  "end": "01615c",
+  "box": "logic_profile",
+  "jp": "下橋ミキ（しもはし・みき）[n]狗山女学校時代の同級生。[n]神隠し事件を一緒に体験した。[n]元気にしてるかな？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:016160",
+  "end": "0161cc",
+  "box": "logic_profile",
+  "jp": "佐倉智子（さくら・ともこ）[n]狗山女学校時代の先輩。[n]神隠し事件を一緒に体験した。[n]今頃、どうしてるだろ……？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0161d0",
+  "end": "016248",
+  "box": "logic_profile",
+  "jp": "小暮宗一郎（こぐれ・そういちろう）[n]怪人・デカおじさん。オカルトが苦手みたい。[n]そのくせ霊感はあるらしい。うらやましい。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01624c",
+  "end": "016294",
+  "box": "logic_profile",
+  "jp": "賀茂泉かごめ（かもいずみ・かごめ）[n]……この人とは合わない。何もかも。[n][n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:016298",
+  "end": "016324",
+  "box": "logic_profile",
+  "jp": "霧崎水明（きりさき・すいめい）[n]私が通う須未乃大学で民俗学を教えている講師。[n]オカルト関連の知識は半端ではなく、[n]我が師匠とも言える人物だ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:016328",
+  "end": "016390",
+  "box": "logic_profile",
+  "jp": "オカルトジャーナリストを目指す、[n]将来有望な女子大生……つまり私だ。[n]『狗山女学校神隠し事件』の体験者。[n]",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:016394",
+  "end": "016410",
+  "box": "logic_profile",
+  "jp": "霧崎先生の義理の弟さん。[n]ちょっぴり優柔不断な警視庁の刑事。[n]怪異事件を担当しているので、[n]私とは切っても切り離せない関係だ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:016e9a",
+  "end": "016ec8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:016eca",
+  "end": "016ef8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "編纂室の皆がＢ事件をもみ消した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:016efa",
+  "end": "016f28",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "編纂室の皆はＢ事件を妄想や幻覚だと言う",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:016f2a",
+  "end": "016f58",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "編纂室の皆は言霊を調査していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:016f5a",
+  "end": "016f88",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "編纂室の皆はＢ事件の捜査をしていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:016f8e",
+  "end": "016fbc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:016fbe",
+  "end": "016fec",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "霧崎先生は私に留年確定を言い渡した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:016fee",
+  "end": "01701c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "霧崎先生は偏屈だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01701e",
+  "end": "01704c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "霧崎先生は悪趣味な人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01704e",
+  "end": "01707c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "霧崎先生は都市伝説にのめりこんでいる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01707e",
+  "end": "0170ac",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "霧崎先生は須未乃大学の教授だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0170b2",
+  "end": "0170e0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0170e2",
+  "end": "017110",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "神隠し事件は狗山女学校で起こった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017112",
+  "end": "017140",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "狗山女学校は霧崎先生の母校だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017142",
+  "end": "017170",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "狗山女学校のある場所は訛りのある地方だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017172",
+  "end": "0171a0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "狗山女学校は私のトラウマだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0171a2",
+  "end": "0171d0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "Ｂ事件の中心は狗山女学校だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0171d2",
+  "end": "017200",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "狗山女学校はオカルトジャーナリストの聖地",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017206",
+  "end": "017234",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017236",
+  "end": "017264",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "Ｂ事件は薫が作った都市伝説だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017266",
+  "end": "017294",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "Ｂ事件は薫にもみ消された",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017296",
+  "end": "0172c4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "Ｂ事件は薫に抹消された",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0172c6",
+  "end": "0172f4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "Ｂ事件は薫から生まれた妄想や幻覚だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0172f6",
+  "end": "017324",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "Ｂ事件は薫の言霊から始まった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01732a",
+  "end": "017358",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01735a",
+  "end": "017388",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "薫はオカルトマニアだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01738a",
+  "end": "0173b8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "薫はメル友だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0173ba",
+  "end": "0173e8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "薫は親友だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0173ea",
+  "end": "017418",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "薫は学生をしている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01741a",
+  "end": "017448",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "薫は悪趣味だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01744a",
+  "end": "017478",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "薫は清桜女子大学に通っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01747e",
+  "end": "0174ac",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0174ae",
+  "end": "0174dc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐倉先輩は訛りがある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0174de",
+  "end": "01750c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐倉先輩は偏屈な人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01750e",
+  "end": "01753c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐倉先輩は親友だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01753e",
+  "end": "01756c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐倉先輩は妊娠していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01756e",
+  "end": "01759c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐倉先輩は魅力的な人だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01759e",
+  "end": "0175cc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐倉先輩には恋人がいた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0175ce",
+  "end": "0175fc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐倉先輩は妄想や幻覚にとり付かれている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017602",
+  "end": "017630",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017632",
+  "end": "017660",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "桃代は穂坂のせいで留年確定だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017662",
+  "end": "017690",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "桃代の子の親は穂坂だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017692",
+  "end": "0176c0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "桃代と穂坂の間にはトラブルがあった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0176c2",
+  "end": "0176f0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "桃代と穂坂は惹かれあっていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0176f2",
+  "end": "017720",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "桃代と穂坂は憎しみあっていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017722",
+  "end": "017750",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "桃代と穂坂は婚約していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017752",
+  "end": "017780",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "妊娠は桃代の言いがかりだった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017786",
+  "end": "0177b4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0177b6",
+  "end": "0177e4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "穂坂は果歩を焼却炉へ押し込んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0177e6",
+  "end": "017814",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "穂坂は果歩をトラブルの元だと考えていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017816",
+  "end": "017844",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "穂坂と果歩は清桜女子大学で出会った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017846",
+  "end": "017874",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "穂坂は果歩との関係を遊びと考えていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017876",
+  "end": "0178a4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "穂坂と果歩は須未乃大学で出会った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0178a6",
+  "end": "0178d4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "穂坂と果歩は婚約していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0178da",
+  "end": "017908",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01790a",
+  "end": "017938",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "桃代は朝希の子を妊娠していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01793a",
+  "end": "017968",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "桃代は朝希に穂坂とのトラブルを持ち込んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01796a",
+  "end": "017998",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "桃代の本命は朝希だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01799a",
+  "end": "0179c8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "桃代は朝希と婚約していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0179ca",
+  "end": "0179f8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "桃代は朝希の恋人だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0179fe",
+  "end": "017a2c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017a2e",
+  "end": "017a5c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は穂坂とのトラブルを嫌った",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017a5e",
+  "end": "017a8c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は穂坂を憎んでいた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017a8e",
+  "end": "017abc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は穂坂の仏頂面が気に入らなかった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017abe",
+  "end": "017aec",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は穂坂を抹消した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017aee",
+  "end": "017b1c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "穂坂という人物は朝希の妄想である",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017b22",
+  "end": "017b50",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017b52",
+  "end": "017b80",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希にとって果歩は親友だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017b82",
+  "end": "017bb0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は果歩を妊娠させた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017bb2",
+  "end": "017be0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は果歩を焼却炉へ押し込んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017be2",
+  "end": "017c10",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は果歩の魅力にメロメロだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017c12",
+  "end": "017c40",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は果歩の恋人になりたい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017c46",
+  "end": "017c74",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017c76",
+  "end": "017ca4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は私のレポートの為にＢ事件を犯した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017ca6",
+  "end": "017cd4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希はＢ事件をもみ消した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017cd6",
+  "end": "017d04",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は都市伝説に便乗して事件を続けた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017d06",
+  "end": "017d34",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希はＢ事件の魅力に取り付かれていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017d36",
+  "end": "017d64",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希はＢ事件を憎悪していた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017d66",
+  "end": "017d94",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "Ｂ事件の全ての犯人は朝希だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017d96",
+  "end": "017dc4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希はＢ事件を抹消したい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017dca",
+  "end": "017df8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017dfa",
+  "end": "017e28",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は桃代をメル友だと思っていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017e2a",
+  "end": "017e58",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は桃代を焼却炉へ押し込んだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017e5a",
+  "end": "017e88",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は桃代に憎悪の念を抱いていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017e8a",
+  "end": "017eb8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は桃代とは遊びだった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017eba",
+  "end": "017ee8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希の本命は桃代だった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017eea",
+  "end": "017f18",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は桃代に婚約を申し込んでいた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017f1a",
+  "end": "017f48",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は桃代を練習台にした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017f4e",
+  "end": "017f7c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017f7e",
+  "end": "017fac",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希がレポートの題材を勧めた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017fae",
+  "end": "017fdc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は私と親友になりたい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:017fde",
+  "end": "01800c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は私を焼却炉に入れたい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01800e",
+  "end": "01803c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は私を憎んでいる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01803e",
+  "end": "01806c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は私に婚約を迫っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01806e",
+  "end": "01809c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は私を抹消したがっている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0180a2",
+  "end": "0180d0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0180d2",
+  "end": "018100",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "Ｂ事件のせいで私は留年確定だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:018102",
+  "end": "018130",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "Ｂ事件は私のレポートの題材だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:018132",
+  "end": "018160",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "Ｂ事件は私のオカルトマニア魂だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:018162",
+  "end": "018190",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "Ｂ事件は私のトラウマになりつつある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:018192",
+  "end": "0181c0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "Ｂ事件で猟奇的な興奮を覚えた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0181c2",
+  "end": "0181f0",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "Ｂ事件は大変魅力的だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0181f6",
+  "end": "018224",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:018226",
+  "end": "018254",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐倉先輩は私を留年確定にしたがっている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:018256",
+  "end": "018284",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐倉先輩は私にトラウマを植え付けた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:018286",
+  "end": "0182b4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐倉先輩は私と親友になりたい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0182b6",
+  "end": "0182e4",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐倉先輩は私を憎んでいる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0182e6",
+  "end": "018314",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "佐倉先輩は演劇の練習をしたがっている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01831a",
+  "end": "018348",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01834a",
+  "end": "018378",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は訛りがある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01837a",
+  "end": "0183a8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希はトラウマをかかえている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0183aa",
+  "end": "0183d8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は偏屈者だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0183da",
+  "end": "018408",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は猟奇的な性格をしている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01840a",
+  "end": "018438",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は魅力あふれる人物だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01843a",
+  "end": "018468",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は憎悪の塊だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01846a",
+  "end": "018498",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希が全ての事件の犯人だ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01849a",
+  "end": "0184c8",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は婚約者がいる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0184ce",
+  "end": "0184fc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "空欄のまま保留",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0184fe",
+  "end": "01852c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は私を超えるオカルトマニアだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01852e",
+  "end": "01855c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希からのきっかけでメル友になった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01855e",
+  "end": "01858c",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希がＢ事件を教えてくれた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:01858e",
+  "end": "0185bc",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は私に対して怒っている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "logic:0185be",
+  "end": "0185ec",
+  "box": "logic_topic",
+  "max": 45,
+  "jp": "朝希は私に対して人見知りしている",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ }
+]

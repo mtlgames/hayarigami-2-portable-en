@@ -1,0 +1,202 @@
+[
+ {
+  "id": "chapter:00002c",
+  "end": "00004c",
+  "box": "chapter",
+  "max": 31,
+  "jp": "序章",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:00004c",
+  "end": "00005c",
+  "box": "chapter_short",
+  "max": 15,
+  "jp": "序章",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:000074",
+  "end": "000094",
+  "box": "chapter",
+  "max": 31,
+  "jp": "第零話　黒闇天",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:000094",
+  "end": "0000a4",
+  "box": "chapter_short",
+  "max": 15,
+  "jp": "第零話",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:0000c0",
+  "end": "0000e0",
+  "box": "chapter",
+  "max": 31,
+  "jp": "第一話　予知夢",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:0000e0",
+  "end": "0000f0",
+  "box": "chapter_short",
+  "max": 15,
+  "jp": "第一話",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:00010c",
+  "end": "00012c",
+  "box": "chapter",
+  "max": 31,
+  "jp": "第二話　心霊写真",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:00012c",
+  "end": "00013c",
+  "box": "chapter_short",
+  "max": 15,
+  "jp": "第二話",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:000158",
+  "end": "000178",
+  "box": "chapter",
+  "max": 31,
+  "jp": "最終話　流行り神",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:000178",
+  "end": "000188",
+  "box": "chapter_short",
+  "max": 15,
+  "jp": "最終話",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:0001a4",
+  "end": "0001c4",
+  "box": "chapter",
+  "max": 31,
+  "jp": "人見編　よみがえり",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:0001c4",
+  "end": "0001d4",
+  "box": "chapter_short",
+  "max": 15,
+  "jp": "人見編",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:0001f0",
+  "end": "000210",
+  "box": "chapter",
+  "max": 31,
+  "jp": "かごめ編　座敷わらし",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:000210",
+  "end": "000220",
+  "box": "chapter_short",
+  "max": 15,
+  "jp": "かごめ編",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:00023c",
+  "end": "00025c",
+  "box": "chapter",
+  "max": 31,
+  "jp": "小暮編　エレベーター幽霊",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:00025c",
+  "end": "00026c",
+  "box": "chapter_short",
+  "max": 15,
+  "jp": "小暮編",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:000288",
+  "end": "0002a8",
+  "box": "chapter",
+  "max": 31,
+  "jp": "ゆうか編　作られた都市伝説",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:0002a8",
+  "end": "0002b8",
+  "box": "chapter_short",
+  "max": 15,
+  "jp": "ゆうか編",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:0002d4",
+  "end": "0002f4",
+  "box": "chapter",
+  "max": 31,
+  "jp": "終章",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "chapter:0002f4",
+  "end": "000304",
+  "box": "chapter_short",
+  "max": 15,
+  "jp": "終章",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ }
+]
