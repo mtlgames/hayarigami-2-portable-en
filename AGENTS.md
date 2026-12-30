@@ -6,6 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py` -> build/hayarigami2_portable_en.iso (currently identical to the Japanese original). Add `--verify-identity` for a temporary rebuild and byte comparison. Both run `tools/check_rom.py` first.
 - Check:    `python -X utf8 tools/check.py`  (every `tests/test_*.py`; the pre-commit hook runs this)
 - Extract:  `python -X utf8 tools/extract.py --check` (verify `script/*.json` against the original ISO, see `docs/re/extraction.md`. Omit the flag for a first dump only.)
+- Marker:   `python -X utf8 tools/marker.py --check` (signed `build/marker.iso`, PPSSPP tour, `docs/boxes.tsv` and width gate, see `docs/re/marker.md`)
 - Smoke:    `python -X utf8 tools/smoke.py` (built ISO, cold boot to the title menu, 8 s); `tools/smoke.py rom` does the original
 - Emulator: `python -X utf8 tools/skill.py emu.py IMAGE --out work/qa/NAME --route-str "1400 -;6 circle" --sheet` (never pipe it: the exit code is the result)
 - Warp:     `python -X utf8 tools/debug/warp.py run <SCENE> --out work/qa/warp` (`tools/debug/scenes.tsv`; never ask the user to play to a scene)

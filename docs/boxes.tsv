@@ -1,0 +1,51 @@
+group	wrap	line_max	shot	note
+msg	px	424	work/marker/shots/story.png	A75 4 lines at x16 y160..247, pitch 29. Reserve 18 px for the wait arrow.
+choice	px	398	work/marker/shots/choice.png	A75 Up to three choices below the question. Selected text starts at x44 after the icon. Four rows total.
+opening	px	424	work/marker/shots/opening.png	A75 Opening overlay at x16, same pitch, y37 instead of 160.
+backlog	px	444	work/marker/shots/backlog.png	A75 Pink replay of stored lines from x16. Same four-row area.
+preview	px	450	work/marker/shots/slot_saved.png	A75 Save detail at x12..462, one preview row. Also limited by the 92-byte header.
+ruby	px	390	work/marker/shots/story.png	A45 Interlinear readings above the base run. Align to the base text, no independent wrap.
+highlight	px	192	work/marker/shots/keyword.png	A75 Green inline registration. Keep within the parent line too.
+credit	px	128	work/marker/shots/credits.png	A75 Right column x337..465 in L6101. Worst of 60/67/75 percent. Positions are individual 057B commands.
+verification	px	380	work/marker/shots/heading_text.png	A75 Verification label at x24 y8 clear of the minimap.
+confirm	px	298	work/marker/shots/confirm.png	B75 Prompt above the two confirmation buttons at x90..390.
+yes_no	px	110	work/marker/shots/confirm.png	B75 Both labels share the bottom row. Allow 48 per single button.
+name_prompt	px	430	work/marker/shots/prompt.png	A75 One header at x18 above the keyboard. Also the edit-name heading.
+name_cell	px	122	work/marker/shots/typed.png	A75 Five fixed cells x32..155. Check each name part against five input slots too.
+name_confirm	px	300	work/marker/shots/accept.png	B75 Dynamic modal centred on x240 above yes/no.
+name_ui	px	73	work/marker/shots/grid.png	B75 Four footer actions. Shortest run between icon and adjacent control.
+name_tab	px	44	work/marker/shots/grid.png	A75 Four tabs between shoulder icons x230..431. Reserve brackets.
+default_name	px	122	work/marker/shots/substitute.png	A75 Names substituted in dialogue, up to five full cells per part.
+full_name	px	156	work/marker/shots/both.png	B75 Suffix after both five-character names in a centred dialog.
+menu_item	px	140	work/marker/shots/menu.png	B75 Ten slots, from x176 after the arrow to x316.
+menu_confirm	px	310	work/marker/shots/title_ask.png	B75 Single expanding prompt over yes/no.
+controls	px	176	work/marker/shots/shortcut.png	B75 Shortcut labels x168..344 after icons.
+shortcut	px	176	work/marker/shots/shortcut.png	B75 Five rows x168..344.
+keyconfig	px	100	work/marker/shots/keyconfig.png	B52 Remapping diagram. Narrowest shoulder strip x4..104.
+screen	px	400	work/marker/shots/screen.png	B75 Legacy adjustment page, heading x34 to right hint. Lower instructions are off the PSP viewport.
+coordinates	px	74	work/marker/shots/screen.png	B75 X/Y labels at x400, y70 and y102. Numeric values are separate.
+new_music	px	290	work/marker/shots/unlock.png	B75 New track notice x100..390 within 310 px panel.
+save_slot	px	270	work/marker/shots/save.png	B75 Slot action x175..445. One line per slot.
+slot_no	px	90	work/marker/shots/slot_saved.png	B60 Save position label x12..102 at the left of the lower detail panel.
+slot_name	px	170	work/marker/shots/slot_saved.png	B45 Slot name x164..334. 08839100 reduces scale from B75 until the name fits.
+save_chapter	px	100	work/marker/shots/slot_saved.png	B60 Right side x337..437 before the number.
+system	px	116	work/marker/shots/save.png	B75 Left statistics panel from x14 to the inner edge at 130.
+save_dialog	px	400	work/marker/shots/save_question.png	B75 Centred modal with individual stored lines. Keep button gaps in completion prompts.
+chapter	px	208	work/marker/shots/db.png	B60 Chapter label on the database shelf x135..343.
+chapter_short	px	100	work/marker/shots/slot_saved.png	B60 Same short chapter field on a populated save.
+database_ui	px	96	work/marker/shots/db.png	B60 File number at x30..126. Digits are composed separately.
+db_title	px	312	work/marker/shots/db.png	B75 Shelf detail x31..343 before the controls. Popups use the measured string width.
+db_body	px	432	work/marker/shots/article.png	B75 Four lines at x12..444 before scrollbar. Blank guard rows, 31 glyph queue limit.
+logic_ui	px	126	work/marker/shots/board.png	B67 Shoulder and face legends. Tightest interval x52..178.
+logic_mode	px	268	work/marker/shots/slot.png	B60 Mode name x8..276 before lower button hints.
+logic_profile	px	442	work/marker/shots/profile.png	A75 Text panel x16..458. Preserve four or five stored lines.
+logic_topic	px	442	work/marker/shots/topic.png	A75 Description strip x16..458, one line.
+keyword	px	148	work/marker/shots/topic.png	A75 Selection list x302..450, also placed on the board.
+inline_keyword	px	160	work/marker/shots/keyword.png	A75 Inline term inside brackets. Count the brackets on the parent line.
+family	px	72	work/marker/shots/keyword.png	A45 First reading over the highlighted name, share base width.
+given	px	72	work/marker/shots/keyword.png	A45 Second reading over the highlighted name, share base width.
+sound_title	px	70	work/marker/shots/music.png	B60 Name column x55..125, centred.
+playing	px	124	work/marker/shots/track.png	B75 Current track centred within player display x330..454.
+sound_unlock	px	170	work/marker/shots/music.png	B60 Condition x131..301 before player.
+sound_time	px	105	work/marker/shots/track.png	B67 Time row between decorative marks. Active counter uses separate digits.
+sound_ui	px	310	work/marker/shots/exit.png	B75 Exit question in the auto-sized yes/no window.

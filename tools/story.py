@@ -32,7 +32,7 @@ def tag(op, args):
     return f"[c:{op:04x}:{args.hex()}]" if args else f"[c:{op:04x}]"
 
 
-def encode_tag(name, arg):
+def encode_tag(name, arg, encode=encode_xor):
     if name in LINES:
         return command(0xCC, LINES[name])
     if name in RAW:
@@ -40,11 +40,11 @@ def encode_tag(name, arg):
     if name in NUM:
         return command(NUM[name], pack("<H", int(arg)))
     if name == "rb":
-        raw = encode_xor(arg)
+        raw = encode(arg)
         return command(0xD0, bytes([len(raw)]) + raw + b"\0")
     if name == "kw":
         ident, text = arg.split("=", 1)
-        raw = encode_xor(text)
+        raw = encode(text)
         return command(0x7DD, pack("<HB", int(ident), len(raw)) + raw + b"\0")
     if name == "c":
         op, _, args = arg.partition(":")
@@ -52,18 +52,18 @@ def encode_tag(name, arg):
     raise ValueError(f"unknown message tag [{name}]")
 
 
-def encode_message(text):
+def encode_message(text, encode=encode_xor):
     out = bytearray()
     pos = 0
     for match in TOKEN.finditer(text):
-        out += padded(encode_xor(text[pos:match.start()]))
-        out += encode_tag(match[1], match[2] or "")
+        out += padded(encode(text[pos:match.start()]))
+        out += encode_tag(match[1], match[2] or "", encode)
         pos = match.end()
-    return bytes(out + padded(encode_xor(text[pos:])))
+    return bytes(out + padded(encode(text[pos:])))
 
 
-def encode_special(op, args, text):
-    raw = encode_xor(text)
+def encode_special(op, args, text, encode=encode_xor):
+    raw = encode(text)
     head = pack("<H", len(raw)) if op == 0x51E else args[:SPECIAL[op][1]]
     return command(op, head + raw + (b"\0" if op == 0x3E9 else b"\0\0"))
 

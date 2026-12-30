@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started. Phase 4 passed 2026-12-30.
+- **Phase:** 6. Translation and graphics, not started. Phase 5 passed 2026-12-30.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `tools/check.py`, `tools/smoke.py`), dump pinned in `rom.sha1`, PPSSPP v2.0.2
     and xdelta3 in `tools/`, headless fork qa-4 boots to the title menu and takes input.
@@ -45,11 +45,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `script/*.json` holds 30,967 rows, including 917 data rows. All 27,415 message IDs, 2,120 label targets,
     non-scenario fields, 806 logic topic slots and keyboard arrays are checked. See `docs/re/extraction.md`
     for the row format and `docs/re/text-sources.md` for corrected layouts. All 18 tests passed.
-- **Next:** phase 5. Decide the English encoding and VWF path, rebuild with markers in every text group,
-  cold-boot and measure the boxes for `boxes.py`. Rebuild story label offsets across split messages.
-  Try the existing `英数` grid at BOOT offset `0x833D0` in-game, including mixed-case saved names.
-  Check BOOT reference candidates before moving strings. The current build is still the Japanese identity ISO.
-- **Open bugs:** none.
+  - Phase 5 (engine spike) passed `python -X utf8 tools/marker.py --check` twice. See
+    [marker notes](re/marker.md) and [50 measured boxes](boxes.tsv). The signed `build/marker.iso`
+    uses two-byte aliases for proportional ASCII, shared kanji pages, 2,120 relocated labels and
+    rebuilt text banks. Cold-boot smoke, 24 glyph checks, two full pages, database scrolling,
+    mixed-case input, substitution and save passed. 87,014 placements, zero width errors.
+    All 23 tests passed. The default build is still the Japanese identity ISO.
+- **Next:** phase 6. Read the skill's translation and graphics references, build batches from
+  `script/*.json` with the DS translation as reference, and work through the graphics inventory.
+  Use the harness's codex reviewer. Preserve control arguments and English spelling in the glossary.
+- **Open bugs:** no blocking marker failures. Phase 7 needs longer BOOT slots for default names,
+  track titles and other labels, and individual credit positioning. See `docs/re/marker.md`.
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`, default settings), because the run is unattended.
   Input through `emu.py` is proven.
 - **Waiting on the user:** nothing.

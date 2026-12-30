@@ -242,9 +242,10 @@ class Driver:
         self.step(60)
 
 
-def execute_scene(drv, spec):
+def execute_scene(drv, spec, *, at_title=False):
     """Run one scene's cold-boot route and leave the game on the target screen."""
-    drv.boot_to_title()
+    if not at_title:
+        drv.boot_to_title()
     parts = spec.split(":")
     kind = parts[0]
 
@@ -324,9 +325,13 @@ def execute_scene(drv, spec):
         return
 
     if m == "op_name":
-        # Warp to Prologue L2, jump thread 0 PC directly to 0x03E9 (0xE6E0 - 0xDC30 = 0xAB0) to open Name Entry
+        # Locate the first prompt relative to the relocated L2.
         drv.warp_story(1, 2, taps=1, wait=180)
-        drv.wbytes(ADDR_CUR_PC, struct.pack("<I", 0xAB0))
+        pos = drv.r32(ADDR_STORY_BASE) + drv.r32(ADDR_TH0_LOFF)
+        data = drv.run.ws.mem(pos, 0x8000)
+        offset = next(i for i in range(0, len(data), 4)
+                      if data[i] == 255 and data[i+2:i+4] == b"\xe9\x03")
+        drv.wbytes(ADDR_CUR_PC, struct.pack("<I", offset))
         drv.wbytes(ADDR_TH0_STATE, b"\x01")
         drv.wait_until(lambda: drv.mode() == 0x191, step_frames=60, max_frames=600)
         drv.step(120)
@@ -349,6 +354,10 @@ def execute_scene(drv, spec):
         return
 
     drv.warp_story(2, 10001, taps=4, wait=240, unlock_all=True)
+    story_menu(drv, m)
+
+
+def story_menu(drv, m):
 
     if m == "shortcut":
         drv.tap("square", hold=6, wait=60)
