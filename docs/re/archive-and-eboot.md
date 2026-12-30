@@ -1,6 +1,6 @@
 # Disc image, DATA.DAT archive, NISPACK, and EBOOT/BOOT.BIN
 
-Dump: `rom/Hayarigami 2 Portable.iso` (ULJS00149, disc version 1.02, 315,752,448 bytes, SHA-1 in `rom.sha1`).
+Dump: `rom/Hayarigami 2 Portable.iso` (ULJS00149, disc version 1.02, 397,377,536 bytes, SHA-1 in `rom.sha1`).
 Unpacked copy: `work/iso/`.
 
 ## Disc layout (verified: unpacked via `iso9660.py`)
@@ -16,6 +16,19 @@ Unpacked copy: `work/iso/`.
 | `PSP_GAME/SYSDIR/UPDATE/*` | 25.8 MB | Firmware 3.95 updater (untouched) |
 | `PSP_GAME/USRDIR/DATA.DAT` | 264,896,512 | Main archive (1,538 entries, 0x8000-aligned, uncompressed) |
 | `PSP_GAME/USRDIR/OP01.PMF` | 21,487,616 | Opening movie (PSMF H.264 480×272 29.97 fps, 2m29s, ATRAC3+ audio) |
+| `UMD_DATA.BIN` | 48 | Disc identification |
+
+## Identity build (verified by `tests/test_identity.py`)
+
+`python -X utf8 tools/build.py --verify-identity` checks the pinned dump, reads all 12 files from it and writes
+them back into a temporary copy using the local `tools/iso9660.py`. This preserves the UMD layout outside the files.
+`tools/archives.py` regenerates the NISPACK directory, payloads and inter-file padding, then the outer DATA.DAT
+and all 1,538 offset/size pairs in BOOT.BIN. NISPACK ends at the last byte of `wfm2.txp`. Its 9,200 trailing zero
+bytes on disc belong to DATA.DAT and are excluded from entry 1537's size.
+
+The builder keeps the original signed EBOOT.BIN only if the rebuilt BOOT.BIN matches the disc ELF. An edited ELF
+will need a corresponding signed executable in the insertion build. The identity check compares both images
+through EOF and reports the offset of the first difference.
 
 ## EBOOT.BIN / BOOT.BIN (verified: ELF parsed, `pyeboot.sign`/`decrypt` roundtrip passes)
 

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started. Phase 2 (debug tool) passed 2026-12-30. No build yet.
+- **Phase:** 4. Extract, not started. Phase 3 (identity build) passed 2026-12-30.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `tools/check.py`, `tools/smoke.py`), dump pinned in `rom.sha1`, PPSSPP v2.0.2
     and xdelta3 in `tools/`, headless fork qa-4 boots to the title menu and takes input.
@@ -37,9 +37,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/view.py`: stages any of the 27,415 `story.dat` `0x0003` messages into `story_base + 0x100` (stripping
       inline pauses and `0x00D8`/`0x02BD` fades, converting timed auto-clear `0x00CC(0003)` to `[p]`), captures every
       page in the game's own box, and logs `TEXT <hex offset>` for `textcover.py`.
-- **Next:** phase 3 (identity build). Unpack `EBOOT.BIN`/`BOOT.BIN`, `DATA.DAT`, and `NISPACK`, then repack with zero
-  edits into `build/hayarigami2_portable_en.iso` (calling `tools/check_rom.py` first) and prove byte-identity against
-  `rom/Hayarigami 2 Portable.iso` in `tests/test_identity.py`.
+  - Phase 3 (identity build): `python -X utf8 tools/build.py` checks the dump and rebuilds all 12 ISO files, including
+    the 46 NISPACK members and 1,538 DATA.DAT entries with the external BOOT.BIN table. EBOOT.BIN stays signed and
+    unchanged. `build/hayarigami2_portable_en.iso` is byte-identical to the Japanese dump (397,377,536 bytes,
+    SHA-1 `b7f3343b5e6daf3d02bbffcbd9b6a7f84c9e3d30`). PPSSPPHeadless cold boot and title input passed.
+    `python -X utf8 tools/build.py --verify-identity` and `tests/test_identity.py` use temporary outputs.
+- **Next:** phase 4 (extract). Use `tools/archives.py`, `docs/re/script.md` and `docs/re/text-sources.md` to extract
+  the scenario, other resident text, BOOT.BIN and PARAM.SFO into `script/`. Prove byte-exact roundtrips and full
+  coverage of original text ranges, including jump targets and fixed-width fields.
 - **Open bugs:** none.
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`, default settings), because the run is unattended.
   Input through `emu.py` is proven.

@@ -36,6 +36,10 @@ The tools need Python 3.12+ and your own dump of the Japanese game (ULJS00149, v
 `rom/Hayarigami 2 Portable.iso` (397,377,536 bytes, SHA-1 `b7f3343b5e6daf3d02bbffcbd9b6a7f84c9e3d30`). Any other dump is
 refused, see `rom.sha1`.
 
+Run `python -X utf8 tools/build.py` from the repository root to unpack the disc in memory, rebuild the archives and
+write `build/hayarigami2_portable_en.iso`. The current build is still Japanese. It must match your dump byte for byte.
+Use `python -X utf8 tools/build.py --verify-identity` to run that check without changing the image in `build/`.
+
 ## Support
 
 If you enjoy this translation, you can support my work on Ko-fi:
