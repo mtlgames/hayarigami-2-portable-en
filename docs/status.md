@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool, not started. Phase 1 (research and recon) passed 2026-12-30. No build yet.
+- **Phase:** 3. Identity build, not started. Phase 2 (debug tool) passed 2026-12-30. No build yet.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `tools/check.py`, `tools/smoke.py`), dump pinned in `rom.sha1`, PPSSPP v2.0.2
     and xdelta3 in `tools/`, headless fork qa-4 boots to the title menu and takes input.
@@ -24,10 +24,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
       and cap queued strings at `0x40` (64) bytes.
     - Graphics survey decoded all 1,394 texture slots (1,294 unique images across TXP DXT1/DXT5/T4/T8, ANM, logic TXP
       packs, `TRP1`, PNGs) plus `OP01.PMF` captions (`docs/re/graphics.md`).
-- **Next:** phase 2 (debug tool). Reach any scene, menu, ending, and string ID from a cold boot (`scene_states.py regen`
-  + proof shots, save editor / `--sav-cases`, string viewer). Remember `BOOT.BIN` is a static `ET_EXEC` ELF at
-  `0x08804000`, `story.dat` is loaded into RAM inside `NISPACK` (`0x08852828` / `0x08852080`), and PPSSPP has no Lua
-  (so phase 2 uses MIPS code hooks / CWCheat or patched scratch ISO + plain-save `EncryptSave = False` config).
+  - Phase 2 (debug tool): documented in `docs/re/debug.md` and `tools/debug/save_layout.md`; passes via
+    `python -X utf8 tools/debug/regen.py --resume`:
+    - `tools/debug/warp.py` + `tools/debug/scenes.tsv` (65 scenes): cold-boots every title/in-game menu, Key Config,
+      Sound Room (46/46), Occult File DB (200/200 + deep entry), Name Entry, Reasoning Logic board, Shortcut Box,
+      Backlog, all 10 chapters, choices, Self-Questions, Logic verifications (`story_logic:` runs `0x07D8` + optional
+      `LOGIC_SAVE` `0x08A395E4` seeding), evaluations, Game Overs, endings, and both credit rolls (`L6001`/`L7000`)
+      over PPSSPPHeadless WebSocket with RAM proof checks and non-blank `.png` + `.ppst` states in `work/states/`.
+    - `tools/debug/save.py` + `tools/debug/plain_save.ini` (`EncryptSave = False`): edits plain `SYSTEMDATA` and
+      `PLAYDATA00` saves (chapter, label, name, story/system flags, 200 DB, 46 Sound Room) and recomputes the exact
+      33×0x2000 LCG checksum (`0x0883758C`); 3 edited cases (`case_ep2`, `case_kagome`, `case_hitomi`) boot-verified.
+    - `tools/debug/view.py`: stages any of the 27,415 `story.dat` `0x0003` messages into `story_base + 0x100` (stripping
+      inline pauses and `0x00D8`/`0x02BD` fades, converting timed auto-clear `0x00CC(0003)` to `[p]`), captures every
+      page in the game's own box, and logs `TEXT <hex offset>` for `textcover.py`.
+- **Next:** phase 3 (identity build). Unpack `EBOOT.BIN`/`BOOT.BIN`, `DATA.DAT`, and `NISPACK`, then repack with zero
+  edits into `build/hayarigami2_portable_en.iso` (calling `tools/check_rom.py` first) and prove byte-identity against
+  `rom/Hayarigami 2 Portable.iso` in `tests/test_identity.py`.
 - **Open bugs:** none.
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`, default settings), because the run is unattended.
   Input through `emu.py` is proven.

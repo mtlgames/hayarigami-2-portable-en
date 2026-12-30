@@ -1,0 +1,96 @@
+# Hayarigami 2 Portable (ULJS00149) debug-tool scene list
+# scene<TAB>proof (hex ADDR=VAL or ADDR=LO..HI, comma-separated)<TAB>spec
+#
+# Modes at 0x08A48F04: 0x0B=Save/Load/Delete, 0x65=Title, 0xC9=Story, 0x191=NameEntry,
+#   0x1F5=OccultDB, 0x259=Options, 0x28B=SoundRoom, 0x2BD=Logic, 0x321=ScenarioSelect, 0x461=InGameMenu
+#
+# --- Title & top-level menus ---
+title	08A48F04=65,08A48188=4	menu:title
+title_newgame	08A48F04=65,08A48188=7	menu:title_newgame
+scenario_select	08A48F04=321	menu:scenario_select
+title_load	08A48F04=B	menu:title_load
+title_sound	08A48F04=28B	menu:title_sound
+title_sound_play	08A48F04=28B	menu:title_sound_play
+title_option	08A48F04=259	menu:title_option
+title_keyconfig	08A48F04=259,08A47D5C=3	menu:title_keyconfig
+#
+# --- In-game menus, overlays, and subscreens ---
+menu	08A48F04=461	menu:ingame
+menu_save	08A48F04=B	menu:save
+menu_load	08A48F04=B	menu:load
+menu_delete	08A48F04=B	menu:delete
+menu_option	08A48F04=259	menu:option
+menu_db	08A48F04=1F5,08A45740=1	menu:db
+menu_db_entry	08A48F04=1F5,08A45740=2	menu:db_entry
+menu_db_longest	08A48F04=1F5,08A45740=2	menu:db_longest
+menu_name	08A48F04=191	menu:name
+menu_logic	08A48F04=2BD	menu:logic
+menu_title_ask	08A48F04=461,08A45660=4	menu:title_ask
+menu_select_ask	08A48F04=461,08A45660=4	menu:select_ask
+shortcut	08A48F04=C9,08A4570C=1	menu:shortcut
+backlog	08A48F04=C9,08A4570C=2	menu:backlog
+#
+# --- Prologue (Chapter 1) ---
+op_1	08A48F04=C9,0893A55C=1..4	story:1:1:1:240
+op_2_name	08A48F04=191	menu:op_name
+op_3	08A48F04=C9,0893A55C=3..4	story:1:3:2:180
+op_4	08A48F04=C9,0893A55C=4	story:1:4:2:180
+#
+# --- Episode 0: Kuroyamiten (Chapter 2) ---
+ep0_10001	08A48F04=C9,0893A55C=2711..4E1F	story:2:10001:4:240
+ep0_10402_choice	08A48F04=C9,0893A55C=2711..4E1F	story:2:10402:3:180
+ep0_17811_logic	08A48F04=C9,0893A55C=2711..4E1F	story_logic:2:17811:2:240
+ep0_19001_sq	08A48F04=C9,0893A55C=2711..4E1F	story:2:19001:2:240
+ep0_18401_eval	08A48F04=C9,0893A55C=2711..4E1F	story:2:18401:6:360
+ep0_18402_gameover	08A48F04=C9,0893A55C=2711..4E1F	story:2:18402:3:240
+ep0_19991_end	08A48F04=C9,0893A55C=2711..4E1F	story:2:19991:0:120
+#
+# --- Episode 1: Prophetic Dream (Chapter 3) ---
+ep1_20001	08A48F04=C9,0893A55C=4E21..752F	story:3:20001:4:240
+ep1_20501_choice	08A48F04=C9,0893A55C=4E21..752F	story:3:20501:3:180
+ep1_22230_sq	08A48F04=C9,0893A55C=4E21..752F	story:3:22230:2:240
+ep1_23071_logic	08A48F04=C9,0893A55C=4E21..752F	story_logic:3:23071:2:240
+ep1_29998_gameover	08A48F04=C9,0893A55C=4E21..752F	story:3:29998:0:220
+ep1_29999_eval	08A48F04=C9,0893A55C=4E21..752F	story:3:29999:2:240
+#
+# --- Episode 2: Spirit Photo (Chapter 4) ---
+ep2_30001	08A48F04=C9,0893A55C=7531..9C3F	story:4:30001:4:240
+ep2_30401_choice	08A48F04=C9,0893A55C=7531..9C3F	story:4:30401:3:180
+ep2_38412_logic	08A48F04=C9,0893A55C=7531..9C3F	story_logic:4:38412:2:240
+ep2_39991_eval	08A48F04=C9,0893A55C=7531..9C3F	story:4:39991:2:240
+ep2_39992_gameover	08A48F04=C9,0893A55C=7531..9C3F	story:4:39992:0:220
+#
+# --- Episode 3: Hayarigami (Chapter 5) ---
+ep3_40001	08A48F04=C9,0893A55C=9C41..C34F	story:5:40001:4:240
+ep3_40201_choice	08A48F04=C9,0893A55C=9C41..C34F	story:5:40201:3:180
+ep3_44142_eval	08A48F04=C9,0893A55C=9C41..C34F	story:5:44142:2:240
+ep3_45027_logic	08A48F04=C9,0893A55C=9C41..C34F	story_logic:5:45027:1:240:1324
+ep3_45287_gameover	08A48F04=C9,0893A55C=9C41..C34F	story:5:45287:3:240
+#
+# --- Kogure Side Story (Chapter 7) ---
+kogure_50001	08A48F04=C9,0893A55C=C351..EA5F	story:7:50001:4:240
+kogure_58001_logic	08A48F04=C9,0893A55C=C351..EA5F	story_logic:7:58001:2:240
+kogure_58102_eval	08A48F04=C9,0893A55C=C351..EA5F	story:7:58102:0:220
+kogure_58103_gameover	08A48F04=C9,0893A55C=C351..EA5F	story:7:58103:0:220
+#
+# --- Kagome Side Story (Chapter 6) ---
+kagome_60001	08A48F04=C9,0893A55C=EA61..1116F	story:6:60001:4:240
+kagome_64432_logic	08A48F04=C9,0893A55C=EA61..1116F	story_logic:6:64432:1:540:1398
+kagome_64502_eval	08A48F04=C9,0893A55C=EA61..1116F	story:6:64502:2:240
+kagome_67303_gameover	08A48F04=C9,0893A55C=EA61..1116F	story:6:67303:3:240
+#
+# --- Yuuka Side Story (Chapter 8) ---
+yuuka_70001	08A48F04=C9,0893A55C=11171..1387F	story:8:70001:4:240
+yuuka_75031_logic	08A48F04=C9,0893A55C=11171..1387F	story_logic:8:75031:1:240:1457
+yuuka_75090_eval	08A48F04=C9,0893A55C=11171..1387F	story:8:75090:0:220
+yuuka_75091_gameover	08A48F04=C9,0893A55C=11171..1387F	story:8:75091:0:220
+#
+# --- Epilogue / Domyouji Report (Chapter 9) ---
+domyouji_80001	08A48F04=C9,0893A55C=13881..15F8F	story:9:80001:4:240
+#
+# --- Hitomi Side Story (Chapter 10) ---
+hitomi_90001	08A48F04=C9,0893A55C=15F91..1869F	story:10:90001:4:240
+#
+# --- Credits / Staff Rolls ---
+credits_6001	08A48F04=C9,0893A55C=1771..1860	story:5:6001:0:960
+credits_7000	08A48F04=C9,0893A55C=1B58..1C50	story:10:7000:0:960
