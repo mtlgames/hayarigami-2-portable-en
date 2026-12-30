@@ -31,8 +31,8 @@
   "end": "002f74",
   "box": "keyword",
   "jp": "小暮宗一郎",
-  "en": "",
-  "status": "new",
+  "en": "Soichiro Kogure",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "end": "002f96",
   "box": "keyword",
   "jp": "ギャンブル",
-  "en": "",
-  "status": "new",
+  "en": "gambling",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "end": "002fa2",
   "box": "keyword",
   "jp": "同級生",
-  "en": "",
-  "status": "new",
+  "en": "classmate",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "end": "002fac",
   "box": "keyword",
   "jp": "初恋",
-  "en": "",
-  "status": "new",
+  "en": "first love",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "end": "002fba",
   "box": "keyword",
   "jp": "春日雪乃",
-  "en": "",
-  "status": "new",
+  "en": "Yukino Kasuga",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "end": "002fd0",
   "box": "keyword",
   "jp": "自殺",
-  "en": "",
-  "status": "new",
+  "en": "suicide",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "end": "002fe2",
   "box": "keyword",
   "jp": "ファンクラブ",
-  "en": "",
-  "status": "new",
+  "en": "fan club",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "end": "002fee",
   "box": "keyword",
   "jp": "美術部",
-  "en": "",
-  "status": "new",
+  "en": "art club",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "end": "002ffa",
   "box": "keyword",
   "jp": "柔道部",
-  "en": "",
-  "status": "new",
+  "en": "judo club",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "end": "003006",
   "box": "keyword",
   "jp": "日本画",
-  "en": "",
-  "status": "new",
+  "en": "Japanese painting",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "end": "003010",
   "box": "keyword",
   "jp": "画廊",
-  "en": "",
-  "status": "new",
+  "en": "art gallery",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,8 +328,8 @@
   "end": "003024",
   "box": "keyword",
   "jp": "蕎麦アレルギー",
-  "en": "",
-  "status": "new",
+  "en": "soba allergy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "end": "003032",
   "box": "keyword",
   "jp": "御札",
-  "en": "",
-  "status": "new",
+  "en": "paper charm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,8 +382,8 @@
   "end": "003044",
   "box": "keyword",
   "jp": "女を描いた絵",
-  "en": "",
-  "status": "new",
+  "en": "painting of a woman",
+  "status": "done",
   "notes": ""
  },
  {
@@ -409,8 +409,8 @@
   "end": "003052",
   "box": "keyword",
   "jp": "犬童蘭子",
-  "en": "",
-  "status": "new",
+  "en": "Ranko Indou",
+  "status": "done",
   "notes": ""
  },
  {
@@ -436,8 +436,8 @@
   "end": "00306e",
   "box": "keyword",
   "jp": "雨月霜苑",
-  "en": "",
-  "status": "new",
+  "en": "Soen Uzuki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "end": "00308a",
   "box": "keyword",
   "jp": "春日圭一",
-  "en": "",
-  "status": "new",
+  "en": "Keiichi Kasuga",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   "end": "0030aa",
   "box": "keyword",
   "jp": "賀茂泉かごめ",
-  "en": "",
-  "status": "new",
+  "en": "Kagome Kamoizumi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -517,8 +517,8 @@
   "end": "0030be",
   "box": "keyword",
   "jp": "貧血",
-  "en": "",
-  "status": "new",
+  "en": "anemia",
+  "status": "done",
   "notes": ""
  },
  {
@@ -544,8 +544,8 @@
   "end": "0030c8",
   "box": "keyword",
   "jp": "幽霊",
-  "en": "",
-  "status": "new",
+  "en": "ghost",
+  "status": "done",
   "notes": ""
  },
  {
@@ -571,8 +571,8 @@
   "end": "0030d4",
   "box": "keyword",
   "jp": "観測者",
-  "en": "",
-  "status": "new",
+  "en": "observer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,8 +598,8 @@
   "end": "0030e0",
   "box": "keyword",
   "jp": "科捜研",
-  "en": "",
-  "status": "new",
+  "en": "Forensic Science Lab",
+  "status": "done",
   "notes": ""
  },
  {
@@ -625,8 +625,8 @@
   "end": "0030f6",
   "box": "keyword",
   "jp": "プロファイリング",
-  "en": "",
-  "status": "new",
+  "en": "profiling",
+  "status": "done",
   "notes": ""
  },
  {
@@ -652,8 +652,8 @@
   "end": "003104",
   "box": "keyword",
   "jp": "お隣さん",
-  "en": "",
-  "status": "new",
+  "en": "next-door neighbor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -679,8 +679,8 @@
   "end": "00311a",
   "box": "keyword",
   "jp": "古関さんの娘さん",
-  "en": "",
-  "status": "new",
+  "en": "Kozeki-san's daughter",
+  "status": "done",
   "notes": ""
  },
  {
@@ -706,8 +706,8 @@
   "end": "003128",
   "box": "keyword",
   "jp": "今村浩二",
-  "en": "",
-  "status": "new",
+  "en": "Koji Imamura",
+  "status": "done",
   "notes": ""
  },
  {
@@ -733,8 +733,8 @@
   "end": "003144",
   "box": "keyword",
   "jp": "古関静江",
-  "en": "",
-  "status": "new",
+  "en": "Shizue Kozeki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -760,8 +760,8 @@
   "end": "00315e",
   "box": "keyword",
   "jp": "古関和子",
-  "en": "",
-  "status": "new",
+  "en": "Kazuko Kozeki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -787,8 +787,8 @@
   "end": "003178",
   "box": "keyword",
   "jp": "シュウ君",
-  "en": "",
-  "status": "new",
+  "en": "Shu-kun",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "end": "003182",
   "box": "keyword",
   "jp": "呪い",
-  "en": "",
-  "status": "new",
+  "en": "curse",
+  "status": "done",
   "notes": ""
  },
  {
@@ -841,8 +841,8 @@
   "end": "00318e",
   "box": "keyword",
   "jp": "心不全",
-  "en": "",
-  "status": "new",
+  "en": "heart failure",
+  "status": "done",
   "notes": ""
  },
  {
@@ -868,8 +868,8 @@
   "end": "003198",
   "box": "keyword",
   "jp": "餓死",
-  "en": "",
-  "status": "new",
+  "en": "starvation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -895,8 +895,8 @@
   "end": "0031a2",
   "box": "keyword",
   "jp": "失踪",
-  "en": "",
-  "status": "new",
+  "en": "disappearance",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,8 +922,8 @@
   "end": "0031b0",
   "box": "keyword",
   "jp": "無理心中",
-  "en": "",
-  "status": "new",
+  "en": "murder-suicide",
+  "status": "done",
   "notes": ""
  },
  {
@@ -949,8 +949,8 @@
   "end": "0031bc",
   "box": "keyword",
   "jp": "黒闇天",
-  "en": "",
-  "status": "new",
+  "en": "Kokuanten",
+  "status": "done",
   "notes": ""
  },
  {
@@ -976,8 +976,8 @@
   "end": "0031d4",
   "box": "keyword",
   "jp": "吉祥天",
-  "en": "",
-  "status": "new",
+  "en": "Kisshoten",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1003,8 +1003,8 @@
   "end": "0031ee",
   "box": "keyword",
   "jp": "貧乏神",
-  "en": "",
-  "status": "new",
+  "en": "god of poverty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1030,8 +1030,8 @@
   "end": "0031f8",
   "box": "keyword",
   "jp": "恋人",
-  "en": "",
-  "status": "new",
+  "en": "lover",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1057,8 +1057,8 @@
   "end": "003202",
   "box": "keyword",
   "jp": "隠匿",
-  "en": "",
-  "status": "new",
+  "en": "concealment",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1084,8 +1084,8 @@
   "end": "003212",
   "box": "keyword",
   "jp": "噂",
-  "en": "",
-  "status": "new",
+  "en": "rumor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1111,8 +1111,8 @@
   "end": "003222",
   "box": "keyword",
   "jp": "腎臓に病気",
-  "en": "",
-  "status": "new",
+  "en": "kidney disease",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1138,8 +1138,8 @@
   "end": "00322c",
   "box": "keyword",
   "jp": "右腕",
-  "en": "",
-  "status": "new",
+  "en": "right arm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1165,8 +1165,8 @@
   "end": "00323c",
   "box": "keyword",
   "jp": "２０２号室",
-  "en": "",
-  "status": "new",
+  "en": "Room 202",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1192,8 +1192,8 @@
   "end": "00324c",
   "box": "keyword",
   "jp": "中上リツ子",
-  "en": "",
-  "status": "new",
+  "en": "Ritsuko Nakagami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1219,8 +1219,8 @@
   "end": "003262",
   "box": "keyword",
   "jp": "小野畑晶",
-  "en": "",
-  "status": "new",
+  "en": "Akira Onohata",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1246,8 +1246,8 @@
   "end": "003280",
   "box": "keyword",
   "jp": "小野畑昭江",
-  "en": "",
-  "status": "new",
+  "en": "Akie Onohata",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1273,8 +1273,8 @@
   "end": "00329a",
   "box": "keyword",
   "jp": "城崎豊",
-  "en": "",
-  "status": "new",
+  "en": "Yutaka Shirosaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1300,8 +1300,8 @@
   "end": "0032ba",
   "box": "keyword",
   "jp": "保険金目当て",
-  "en": "",
-  "status": "new",
+  "en": "insurance money",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1327,8 +1327,8 @@
   "end": "0032c4",
   "box": "keyword",
   "jp": "ＤＶ",
-  "en": "",
-  "status": "new",
+  "en": "domestic violence",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,8 +1354,8 @@
   "end": "0032d0",
   "box": "keyword",
   "jp": "ケンカ",
-  "en": "",
-  "status": "new",
+  "en": "quarrel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1381,8 +1381,8 @@
   "end": "0032da",
   "box": "keyword",
   "jp": "事故",
-  "en": "",
-  "status": "new",
+  "en": "accident",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1408,8 +1408,8 @@
   "end": "0032e4",
   "box": "keyword",
   "jp": "胃薬",
-  "en": "",
-  "status": "new",
+  "en": "stomach medicine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1435,8 +1435,8 @@
   "end": "0032ee",
   "box": "keyword",
   "jp": "戦後",
-  "en": "",
-  "status": "new",
+  "en": "postwar years",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1462,8 +1462,8 @@
   "end": "0032fe",
   "box": "keyword",
   "jp": "デリケート",
-  "en": "",
-  "status": "new",
+  "en": "delicate",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1489,8 +1489,8 @@
   "end": "003308",
   "box": "keyword",
   "jp": "幻聴",
-  "en": "",
-  "status": "new",
+  "en": "hearing things",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1516,8 +1516,8 @@
   "end": "003314",
   "box": "keyword",
   "jp": "恋煩い",
-  "en": "",
-  "status": "new",
+  "en": "lovesickness",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1543,8 +1543,8 @@
   "end": "00332a",
   "box": "keyword",
   "jp": "黒い女",
-  "en": "",
-  "status": "new",
+  "en": "woman in black",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1570,8 +1570,8 @@
   "end": "003334",
   "box": "keyword",
   "jp": "絵具",
-  "en": "",
-  "status": "new",
+  "en": "paint",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1597,8 +1597,8 @@
   "end": "00333e",
   "box": "keyword",
   "jp": "贋作",
-  "en": "",
-  "status": "new",
+  "en": "forgery",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1624,8 +1624,8 @@
   "end": "003348",
   "box": "keyword",
   "jp": "毒素",
-  "en": "",
-  "status": "new",
+  "en": "toxin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1651,8 +1651,8 @@
   "end": "003352",
   "box": "keyword",
   "jp": "願い",
-  "en": "",
-  "status": "new",
+  "en": "wish",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1678,8 +1678,8 @@
   "end": "00335a",
   "box": "keyword",
   "jp": "痣",
-  "en": "",
-  "status": "new",
+  "en": "bruise",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1705,8 +1705,8 @@
   "end": "003368",
   "box": "keyword",
   "jp": "死神",
-  "en": "",
-  "status": "new",
+  "en": "god of death",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1732,8 +1732,8 @@
   "end": "003370",
   "box": "keyword",
   "jp": "巴",
-  "en": "",
-  "status": "new",
+  "en": "Tomoe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1759,8 +1759,8 @@
   "end": "003382",
   "box": "keyword",
   "jp": "人間性",
-  "en": "",
-  "status": "new",
+  "en": "human nature",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1786,8 +1786,8 @@
   "end": "00338e",
   "box": "keyword",
   "jp": "鬼哭寺",
-  "en": "",
-  "status": "new",
+  "en": "Kikokuji Temple",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1813,8 +1813,8 @@
   "end": "0033a0",
   "box": "keyword",
   "jp": "血液",
-  "en": "",
-  "status": "new",
+  "en": "blood",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1840,8 +1840,8 @@
   "end": "0033a8",
   "box": "keyword",
   "jp": "魂",
-  "en": "",
-  "status": "new",
+  "en": "soul",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1867,8 +1867,8 @@
   "end": "0033b2",
   "box": "keyword",
   "jp": "他殺",
-  "en": "",
-  "status": "new",
+  "en": "murder",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1894,8 +1894,8 @@
   "end": "0033bc",
   "box": "keyword",
   "jp": "住職",
-  "en": "",
-  "status": "new",
+  "en": "head priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1921,8 +1921,8 @@
   "end": "0033c6",
   "box": "keyword",
   "jp": "小暮",
-  "en": "",
-  "status": "new",
+  "en": "Kogure",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1948,8 +1948,8 @@
   "end": "0033d2",
   "box": "keyword",
   "jp": "予知夢",
-  "en": "",
-  "status": "new",
+  "en": "precognitive dream",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1975,8 +1975,8 @@
   "end": "0033dc",
   "box": "keyword",
   "jp": "犬童",
-  "en": "",
-  "status": "new",
+  "en": "Indou",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2002,8 +2002,8 @@
   "end": "0033ee",
   "box": "keyword",
   "jp": "賀茂泉かごめ",
-  "en": "",
-  "status": "new",
+  "en": "Kagome Kamoizumi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2029,8 +2029,8 @@
   "end": "0033fa",
   "box": "keyword",
   "jp": "心配性",
-  "en": "",
-  "status": "new",
+  "en": "worrywart",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2056,8 +2056,8 @@
   "end": "003408",
   "box": "keyword",
   "jp": "ビクビク",
-  "en": "",
-  "status": "new",
+  "en": "jittery",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2083,8 +2083,8 @@
   "end": "00341c",
   "box": "keyword",
   "jp": "ストーカー被害",
-  "en": "",
-  "status": "new",
+  "en": "stalking case",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2110,8 +2110,8 @@
   "end": "00342a",
   "box": "keyword",
   "jp": "動物観察",
-  "en": "",
-  "status": "new",
+  "en": "animal observation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2137,8 +2137,8 @@
   "end": "003434",
   "box": "keyword",
   "jp": "手紙",
-  "en": "",
-  "status": "new",
+  "en": "letter",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2164,8 +2164,8 @@
   "end": "003444",
   "box": "keyword",
   "jp": "独り暮らし",
-  "en": "",
-  "status": "new",
+  "en": "living alone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2191,8 +2191,8 @@
   "end": "003450",
   "box": "keyword",
   "jp": "血文字",
-  "en": "",
-  "status": "new",
+  "en": "writing in blood",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2218,8 +2218,8 @@
   "end": "003460",
   "box": "keyword",
   "jp": "血液恐怖症",
-  "en": "",
-  "status": "new",
+  "en": "fear of blood",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2245,8 +2245,8 @@
   "end": "00346e",
   "box": "keyword",
   "jp": "お父さん",
-  "en": "",
-  "status": "new",
+  "en": "Dad",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2272,8 +2272,8 @@
   "end": "00347e",
   "box": "keyword",
   "jp": "ストーカー",
-  "en": "",
-  "status": "new",
+  "en": "stalker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2299,8 +2299,8 @@
   "end": "00348a",
   "box": "keyword",
   "jp": "夢占い",
-  "en": "",
-  "status": "new",
+  "en": "dream divination",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2326,8 +2326,8 @@
   "end": "003496",
   "box": "keyword",
   "jp": "宮本舞",
-  "en": "",
-  "status": "new",
+  "en": "Mai Miyamoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2353,8 +2353,8 @@
   "end": "0034ae",
   "box": "keyword",
   "jp": "管理人",
-  "en": "",
-  "status": "new",
+  "en": "building manager",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2380,8 +2380,8 @@
   "end": "0034b8",
   "box": "keyword",
   "jp": "おじ",
-  "en": "",
-  "status": "new",
+  "en": "uncle",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2407,8 +2407,8 @@
   "end": "0034c6",
   "box": "keyword",
   "jp": "曽我哲治",
-  "en": "",
-  "status": "new",
+  "en": "Tetsuji Soga",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2434,8 +2434,8 @@
   "end": "0034da",
   "box": "keyword",
   "jp": "双子",
-  "en": "",
-  "status": "new",
+  "en": "twins",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2461,8 +2461,8 @@
   "end": "0034e8",
   "box": "keyword",
   "jp": "幼馴染み",
-  "en": "",
-  "status": "new",
+  "en": "childhood friend",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2488,8 +2488,8 @@
   "end": "0034f4",
   "box": "keyword",
   "jp": "従姉妹",
-  "en": "",
-  "status": "new",
+  "en": "cousin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2515,8 +2515,8 @@
   "end": "003500",
   "box": "keyword",
   "jp": "男性客",
-  "en": "",
-  "status": "new",
+  "en": "male customer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2542,8 +2542,8 @@
   "end": "00350a",
   "box": "keyword",
   "jp": "名士",
-  "en": "",
-  "status": "new",
+  "en": "local notable",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2569,8 +2569,8 @@
   "end": "003514",
   "box": "keyword",
   "jp": "狂言",
-  "en": "",
-  "status": "new",
+  "en": "hoax",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2596,8 +2596,8 @@
   "end": "00351c",
   "box": "keyword",
   "jp": "嘘",
-  "en": "",
-  "status": "new",
+  "en": "lie",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2623,8 +2623,8 @@
   "end": "00352a",
   "box": "keyword",
   "jp": "野上和志",
-  "en": "",
-  "status": "new",
+  "en": "Kazushi Nogami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2650,8 +2650,8 @@
   "end": "003546",
   "box": "keyword",
   "jp": "都議会議員",
-  "en": "",
-  "status": "new",
+  "en": "assemblyman",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2677,8 +2677,8 @@
   "end": "003552",
   "box": "keyword",
   "jp": "宮本篤",
-  "en": "",
-  "status": "new",
+  "en": "Atsushi Miyamoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2704,8 +2704,8 @@
   "end": "00356a",
   "box": "keyword",
   "jp": "親子",
-  "en": "",
-  "status": "new",
+  "en": "parent and child",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2731,8 +2731,8 @@
   "end": "00357c",
   "box": "keyword",
   "jp": "スキャンダル",
-  "en": "",
-  "status": "new",
+  "en": "scandal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2758,8 +2758,8 @@
   "end": "003588",
   "box": "keyword",
   "jp": "脅迫状",
-  "en": "",
-  "status": "new",
+  "en": "threatening letter",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2785,8 +2785,8 @@
   "end": "003594",
   "box": "keyword",
   "jp": "ペット",
-  "en": "",
-  "status": "new",
+  "en": "pet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2812,8 +2812,8 @@
   "end": "0035a2",
   "box": "keyword",
   "jp": "式部人見",
-  "en": "",
-  "status": "new",
+  "en": "Hitomi Shikibu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2839,8 +2839,8 @@
   "end": "0035be",
   "box": "keyword",
   "jp": "間宮ゆうか",
-  "en": "",
-  "status": "new",
+  "en": "Yuuka Mamiya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2866,8 +2866,8 @@
   "end": "0035d2",
   "box": "keyword",
   "jp": "霧崎水明",
-  "en": "",
-  "status": "new",
+  "en": "Suimei Kirisaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2893,8 +2893,8 @@
   "end": "0035f0",
   "box": "keyword",
   "jp": "強迫観念",
-  "en": "",
-  "status": "new",
+  "en": "obsession",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2920,8 +2920,8 @@
   "end": "0035fa",
   "box": "keyword",
   "jp": "盗聴",
-  "en": "",
-  "status": "new",
+  "en": "wiretapping",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2947,8 +2947,8 @@
   "end": "003608",
   "box": "keyword",
   "jp": "草壁太一",
-  "en": "",
-  "status": "new",
+  "en": "Taichi Kusakabe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2974,8 +2974,8 @@
   "end": "003620",
   "box": "keyword",
   "jp": "若菜",
-  "en": "",
-  "status": "new",
+  "en": "Wakana",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3001,8 +3001,8 @@
   "end": "00362a",
   "box": "keyword",
   "jp": "目撃",
-  "en": "",
-  "status": "new",
+  "en": "eyewitness",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3028,8 +3028,8 @@
   "end": "003638",
   "box": "keyword",
   "jp": "殺人事件",
-  "en": "",
-  "status": "new",
+  "en": "murder case",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3055,8 +3055,8 @@
   "end": "00364e",
   "box": "keyword",
   "jp": "友人以上恋人未満",
-  "en": "",
-  "status": "new",
+  "en": "almost lovers",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3082,8 +3082,8 @@
   "end": "00365e",
   "box": "keyword",
   "jp": "ＪＯＦ事件",
-  "en": "",
-  "status": "new",
+  "en": "JOF case",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3109,8 +3109,8 @@
   "end": "003668",
   "box": "keyword",
   "jp": "中断",
-  "en": "",
-  "status": "new",
+  "en": "suspension",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3136,8 +3136,8 @@
   "end": "003672",
   "box": "keyword",
   "jp": "時効",
-  "en": "",
-  "status": "new",
+  "en": "statute of limitations",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3163,8 +3163,8 @@
   "end": "003688",
   "box": "keyword",
   "jp": "黒いレインコート",
-  "en": "",
-  "status": "new",
+  "en": "black raincoat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3190,8 +3190,8 @@
   "end": "003694",
   "box": "keyword",
   "jp": "元刑事",
-  "en": "",
-  "status": "new",
+  "en": "ex-detective",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3217,8 +3217,8 @@
   "end": "00369e",
   "box": "keyword",
   "jp": "辞職",
-  "en": "",
-  "status": "new",
+  "en": "resignation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3244,8 +3244,8 @@
   "end": "0036a8",
   "box": "keyword",
   "jp": "御札",
-  "en": "",
-  "status": "new",
+  "en": "paper charm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3271,8 +3271,8 @@
   "end": "0036b2",
   "box": "keyword",
   "jp": "選挙",
-  "en": "",
-  "status": "new",
+  "en": "election",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3298,8 +3298,8 @@
   "end": "0036bc",
   "box": "keyword",
   "jp": "恋心",
-  "en": "",
-  "status": "new",
+  "en": "feelings of love",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3325,8 +3325,8 @@
   "end": "0036d0",
   "box": "keyword",
   "jp": "演技性人格障害",
-  "en": "",
-  "status": "new",
+  "en": "histrionic personality disorder",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3352,8 +3352,8 @@
   "end": "0036dc",
   "box": "keyword",
   "jp": "テニス",
-  "en": "",
-  "status": "new",
+  "en": "tennis",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3379,8 +3379,8 @@
   "end": "0036ec",
   "box": "keyword",
   "jp": "道明寺秋彦",
-  "en": "",
-  "status": "new",
+  "en": "Akihiko Domyoji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3406,8 +3406,8 @@
   "end": "00370a",
   "box": "keyword",
   "jp": "憑依",
-  "en": "",
-  "status": "new",
+  "en": "possession",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3433,8 +3433,8 @@
   "end": "003718",
   "box": "keyword",
   "jp": "記憶喪失",
-  "en": "",
-  "status": "new",
+  "en": "amnesia",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3460,8 +3460,8 @@
   "end": "003726",
   "box": "keyword",
   "jp": "二重人格",
-  "en": "",
-  "status": "new",
+  "en": "split personality",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3487,8 +3487,8 @@
   "end": "003734",
   "box": "keyword",
   "jp": "正体不明",
-  "en": "",
-  "status": "new",
+  "en": "identity unknown",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3514,8 +3514,8 @@
   "end": "00373e",
   "box": "keyword",
   "jp": "監視",
-  "en": "",
-  "status": "new",
+  "en": "surveillance",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3541,8 +3541,8 @@
   "end": "003748",
   "box": "keyword",
   "jp": "圧力",
-  "en": "",
-  "status": "new",
+  "en": "pressure",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3568,8 +3568,8 @@
   "end": "003754",
   "box": "keyword",
   "jp": "無関心",
-  "en": "",
-  "status": "new",
+  "en": "indifference",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3595,8 +3595,8 @@
   "end": "003764",
   "box": "keyword",
   "jp": "入れ替わり",
-  "en": "",
-  "status": "new",
+  "en": "swapped places",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3622,8 +3622,8 @@
   "end": "003772",
   "box": "keyword",
   "jp": "自作自演",
-  "en": "",
-  "status": "new",
+  "en": "staged act",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3649,8 +3649,8 @@
   "end": "00377c",
   "box": "keyword",
   "jp": "犯人",
-  "en": "",
-  "status": "new",
+  "en": "culprit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3676,8 +3676,8 @@
   "end": "003784",
   "box": "keyword",
   "jp": "姪",
-  "en": "",
-  "status": "new",
+  "en": "niece",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3703,8 +3703,8 @@
   "end": "00378e",
   "box": "keyword",
   "jp": "殺害",
-  "en": "",
-  "status": "new",
+  "en": "killing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3730,8 +3730,8 @@
   "end": "003798",
   "box": "keyword",
   "jp": "小暮",
-  "en": "",
-  "status": "new",
+  "en": "Kogure",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3757,8 +3757,8 @@
   "end": "0037ac",
   "box": "keyword",
   "jp": "犬童蘭子",
-  "en": "",
-  "status": "new",
+  "en": "Ranko Indou",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3784,8 +3784,8 @@
   "end": "0037cc",
   "box": "keyword",
   "jp": "賀茂泉かごめ",
-  "en": "",
-  "status": "new",
+  "en": "Kagome Kamoizumi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3811,8 +3811,8 @@
   "end": "0037e6",
   "box": "keyword",
   "jp": "佐々木規行",
-  "en": "",
-  "status": "new",
+  "en": "Noriyuki Sasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3838,8 +3838,8 @@
   "end": "003804",
   "box": "keyword",
   "jp": "劇団千年紀",
-  "en": "",
-  "status": "new",
+  "en": "Sennenki Theater Company",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3865,8 +3865,8 @@
   "end": "003822",
   "box": "keyword",
   "jp": "安藤誠",
-  "en": "",
-  "status": "new",
+  "en": "Makoto Ando",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3892,8 +3892,8 @@
   "end": "00383a",
   "box": "keyword",
   "jp": "盲目",
-  "en": "",
-  "status": "new",
+  "en": "blindness",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3919,8 +3919,8 @@
   "end": "003846",
   "box": "keyword",
   "jp": "演出家",
-  "en": "",
-  "status": "new",
+  "en": "stage director",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3946,8 +3946,8 @@
   "end": "003854",
   "box": "keyword",
   "jp": "心霊写真",
-  "en": "",
-  "status": "new",
+  "en": "spirit photo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3973,8 +3973,8 @@
   "end": "003864",
   "box": "keyword",
   "jp": "五十嵐理緒",
-  "en": "",
-  "status": "new",
+  "en": "Rio Igarashi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4000,8 +4000,8 @@
   "end": "00387e",
   "box": "keyword",
   "jp": "主演女優",
-  "en": "",
-  "status": "new",
+  "en": "leading lady",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4027,8 +4027,8 @@
   "end": "00388c",
   "box": "keyword",
   "jp": "佐伯竜彦",
-  "en": "",
-  "status": "new",
+  "en": "Tatsuhiko Saeki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4054,8 +4054,8 @@
   "end": "0038a4",
   "box": "keyword",
   "jp": "他殺",
-  "en": "",
-  "status": "new",
+  "en": "murder",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4081,8 +4081,8 @@
   "end": "0038b8",
   "box": "keyword",
   "jp": "ＵＳＢメモリー",
-  "en": "",
-  "status": "new",
+  "en": "USB drive",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4108,8 +4108,8 @@
   "end": "0038c4",
   "box": "keyword",
   "jp": "スノコ",
-  "en": "",
-  "status": "new",
+  "en": "grid",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4135,8 +4135,8 @@
   "end": "0038d4",
   "box": "keyword",
   "jp": "ストーカー",
-  "en": "",
-  "status": "new",
+  "en": "stalker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4162,8 +4162,8 @@
   "end": "0038ee",
   "box": "keyword",
   "jp": "セキュリティーカード",
-  "en": "",
-  "status": "new",
+  "en": "security card",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4189,8 +4189,8 @@
   "end": "0038fe",
   "box": "keyword",
   "jp": "高所恐怖症",
-  "en": "",
-  "status": "new",
+  "en": "fear of heights",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4216,8 +4216,8 @@
   "end": "003908",
   "box": "keyword",
   "jp": "相性",
-  "en": "",
-  "status": "new",
+  "en": "compatibility",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4243,8 +4243,8 @@
   "end": "003916",
   "box": "keyword",
   "jp": "初芝貴子",
-  "en": "",
-  "status": "new",
+  "en": "Takako Hatsushiba",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4270,8 +4270,8 @@
   "end": "00392e",
   "box": "keyword",
   "jp": "制作",
-  "en": "",
-  "status": "new",
+  "en": "production manager",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4297,8 +4297,8 @@
   "end": "003938",
   "box": "keyword",
   "jp": "内気",
-  "en": "",
-  "status": "new",
+  "en": "shyness",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4324,8 +4324,8 @@
   "end": "003946",
   "box": "keyword",
   "jp": "瀬戸礼人",
-  "en": "",
-  "status": "new",
+  "en": "Reito Seto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4351,8 +4351,8 @@
   "end": "00395a",
   "box": "keyword",
   "jp": "恋人",
-  "en": "",
-  "status": "new",
+  "en": "lover",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4378,8 +4378,8 @@
   "end": "003962",
   "box": "keyword",
   "jp": "血",
-  "en": "",
-  "status": "new",
+  "en": "blood",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4405,8 +4405,8 @@
   "end": "003970",
   "box": "keyword",
   "jp": "辻さやか",
-  "en": "",
-  "status": "new",
+  "en": "Sayaka Tsuji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4432,8 +4432,8 @@
   "end": "003982",
   "box": "keyword",
   "jp": "交通事故",
-  "en": "",
-  "status": "new",
+  "en": "traffic accident",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4459,8 +4459,8 @@
   "end": "00398c",
   "box": "keyword",
   "jp": "祟り",
-  "en": "",
-  "status": "new",
+  "en": "vengeful curse",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4486,8 +4486,8 @@
   "end": "003998",
   "box": "keyword",
   "jp": "民俗学",
-  "en": "",
-  "status": "new",
+  "en": "folklore studies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4513,8 +4513,8 @@
   "end": "0039b4",
   "box": "keyword",
   "jp": "オカルトジャーナリスト",
-  "en": "",
-  "status": "new",
+  "en": "occult journalist",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4540,8 +4540,8 @@
   "end": "0039c2",
   "box": "keyword",
   "jp": "多重露出",
-  "en": "",
-  "status": "new",
+  "en": "multiple exposure",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4567,8 +4567,8 @@
   "end": "0039cc",
   "box": "keyword",
   "jp": "論文",
-  "en": "",
-  "status": "new",
+  "en": "thesis",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4594,8 +4594,8 @@
   "end": "0039da",
   "box": "keyword",
   "jp": "捜査一課",
-  "en": "",
-  "status": "new",
+  "en": "First Investigation Division",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4621,8 +4621,8 @@
   "end": "0039e4",
   "box": "keyword",
   "jp": "霧崎",
-  "en": "",
-  "status": "new",
+  "en": "Kirisaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4648,8 +4648,8 @@
   "end": "0039f0",
   "box": "keyword",
   "jp": "ゆうか",
-  "en": "",
-  "status": "new",
+  "en": "Yuuka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4675,8 +4675,8 @@
   "end": "0039fa",
   "box": "keyword",
   "jp": "呪い",
-  "en": "",
-  "status": "new",
+  "en": "curse",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4702,8 +4702,8 @@
   "end": "003a0a",
   "box": "keyword",
   "jp": "自己顕示欲",
-  "en": "",
-  "status": "new",
+  "en": "need for attention",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4729,8 +4729,8 @@
   "end": "003a14",
   "box": "keyword",
   "jp": "セリ",
-  "en": "",
-  "status": "new",
+  "en": "stage lift",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4756,8 +4756,8 @@
   "end": "003a22",
   "box": "keyword",
   "jp": "岩永陽一",
-  "en": "",
-  "status": "new",
+  "en": "Yoichi Iwanaga",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4783,8 +4783,8 @@
   "end": "003a3c",
   "box": "keyword",
   "jp": "人見",
-  "en": "",
-  "status": "new",
+  "en": "Hitomi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4810,8 +4810,8 @@
   "end": "003a48",
   "box": "keyword",
   "jp": "失血死",
-  "en": "",
-  "status": "new",
+  "en": "death by blood loss",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4837,8 +4837,8 @@
   "end": "003a58",
   "box": "keyword",
   "jp": "アルコール",
-  "en": "",
-  "status": "new",
+  "en": "alcohol",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4864,8 +4864,8 @@
   "end": "003a68",
   "box": "keyword",
   "jp": "ヘアブラシ",
-  "en": "",
-  "status": "new",
+  "en": "hairbrush",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4891,8 +4891,8 @@
   "end": "003a74",
   "box": "keyword",
   "jp": "見返り",
-  "en": "",
-  "status": "new",
+  "en": "something in return",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4918,8 +4918,8 @@
   "end": "003a84",
   "box": "keyword",
   "jp": "惚れっぽい",
-  "en": "",
-  "status": "new",
+  "en": "quick to fall in love",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4945,8 +4945,8 @@
   "end": "003a96",
   "box": "keyword",
   "jp": "痴情のもつれ",
-  "en": "",
-  "status": "new",
+  "en": "love quarrel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4972,8 +4972,8 @@
   "end": "003aac",
   "box": "keyword",
   "jp": "職務怠慢",
-  "en": "",
-  "status": "new",
+  "en": "neglect of duty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4999,8 +4999,8 @@
   "end": "003abc",
   "box": "keyword",
   "jp": "ストライキ",
-  "en": "",
-  "status": "new",
+  "en": "strike",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5026,8 +5026,8 @@
   "end": "003ace",
   "box": "keyword",
   "jp": "ライバル関係",
-  "en": "",
-  "status": "new",
+  "en": "rivalry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5053,8 +5053,8 @@
   "end": "003ad8",
   "box": "keyword",
   "jp": "視力",
-  "en": "",
-  "status": "new",
+  "en": "eyesight",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5080,8 +5080,8 @@
   "end": "003ae2",
   "box": "keyword",
   "jp": "天才",
-  "en": "",
-  "status": "new",
+  "en": "genius",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5107,8 +5107,8 @@
   "end": "003aec",
   "box": "keyword",
   "jp": "秘密",
-  "en": "",
-  "status": "new",
+  "en": "secret",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5134,8 +5134,8 @@
   "end": "003af8",
   "box": "keyword",
   "jp": "客寄せ",
-  "en": "",
-  "status": "new",
+  "en": "crowd-puller",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5161,8 +5161,8 @@
   "end": "003b02",
   "box": "keyword",
   "jp": "親友",
-  "en": "",
-  "status": "new",
+  "en": "best friend",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5188,8 +5188,8 @@
   "end": "003b0c",
   "box": "keyword",
   "jp": "復讐",
-  "en": "",
-  "status": "new",
+  "en": "revenge",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5215,8 +5215,8 @@
   "end": "003b16",
   "box": "keyword",
   "jp": "延期",
-  "en": "",
-  "status": "new",
+  "en": "postponement",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5242,8 +5242,8 @@
   "end": "003b20",
   "box": "keyword",
   "jp": "中止",
-  "en": "",
-  "status": "new",
+  "en": "cancellation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5269,8 +5269,8 @@
   "end": "003b2c",
   "box": "keyword",
   "jp": "メール",
-  "en": "",
-  "status": "new",
+  "en": "mail",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5296,8 +5296,8 @@
   "end": "003b36",
   "box": "keyword",
   "jp": "憑依",
-  "en": "",
-  "status": "new",
+  "en": "possession",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5323,8 +5323,8 @@
   "end": "003b3e",
   "box": "keyword",
   "jp": "恋",
-  "en": "",
-  "status": "new",
+  "en": "love",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5350,8 +5350,8 @@
   "end": "003b48",
   "box": "keyword",
   "jp": "公演",
-  "en": "",
-  "status": "new",
+  "en": "performance",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5377,8 +5377,8 @@
   "end": "003b54",
   "box": "keyword",
   "jp": "常世島",
-  "en": "",
-  "status": "new",
+  "en": "Tokoyo Island",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5404,8 +5404,8 @@
   "end": "003b6e",
   "box": "keyword",
   "jp": "ストライキ",
-  "en": "",
-  "status": "new",
+  "en": "strike",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5431,8 +5431,8 @@
   "end": "003b7a",
   "box": "keyword",
   "jp": "マスク",
-  "en": "",
-  "status": "new",
+  "en": "mask",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5458,8 +5458,8 @@
   "end": "003b8e",
   "box": "keyword",
   "jp": "リゾートホテル",
-  "en": "",
-  "status": "new",
+  "en": "resort hotel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5485,8 +5485,8 @@
   "end": "003b98",
   "box": "keyword",
   "jp": "幽霊",
-  "en": "",
-  "status": "new",
+  "en": "ghost",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5512,8 +5512,8 @@
   "end": "003ba2",
   "box": "keyword",
   "jp": "病院",
-  "en": "",
-  "status": "new",
+  "en": "hospital",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5539,8 +5539,8 @@
   "end": "003bb0",
   "box": "keyword",
   "jp": "患者の霊",
-  "en": "",
-  "status": "new",
+  "en": "patient's ghost",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5566,8 +5566,8 @@
   "end": "003bbe",
   "box": "keyword",
   "jp": "土着宗教",
-  "en": "",
-  "status": "new",
+  "en": "indigenous faith",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5593,8 +5593,8 @@
   "end": "003bca",
   "box": "keyword",
   "jp": "支配人",
-  "en": "",
-  "status": "new",
+  "en": "hotel manager",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5620,8 +5620,8 @@
   "end": "003bd4",
   "box": "keyword",
   "jp": "楡枝",
-  "en": "",
-  "status": "new",
+  "en": "Nireeda",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5647,8 +5647,8 @@
   "end": "003bec",
   "box": "keyword",
   "jp": "柿崎幸之助",
-  "en": "",
-  "status": "new",
+  "en": "Konosuke Kakizaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5674,8 +5674,8 @@
   "end": "003c0a",
   "box": "keyword",
   "jp": "常連客",
-  "en": "",
-  "status": "new",
+  "en": "regular guest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5701,8 +5701,8 @@
   "end": "003c12",
   "box": "keyword",
   "jp": "谷",
-  "en": "",
-  "status": "new",
+  "en": "Tani",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5728,8 +5728,8 @@
   "end": "003c1c",
   "box": "keyword",
   "jp": "作家",
-  "en": "",
-  "status": "new",
+  "en": "novelist",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5755,8 +5755,8 @@
   "end": "003c30",
   "box": "keyword",
   "jp": "シングルルーム",
-  "en": "",
-  "status": "new",
+  "en": "single room",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5782,8 +5782,8 @@
   "end": "003c3a",
   "box": "keyword",
   "jp": "別館",
-  "en": "",
-  "status": "new",
+  "en": "annex",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5809,8 +5809,8 @@
   "end": "003c46",
   "box": "keyword",
   "jp": "ビーチ",
-  "en": "",
-  "status": "new",
+  "en": "beach",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5836,8 +5836,8 @@
   "end": "003c54",
   "box": "keyword",
   "jp": "臓器移植",
-  "en": "",
-  "status": "new",
+  "en": "organ transplant",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5863,8 +5863,8 @@
   "end": "003c60",
   "box": "keyword",
   "jp": "看護師",
-  "en": "",
-  "status": "new",
+  "en": "nurse",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5890,8 +5890,8 @@
   "end": "003c70",
   "box": "keyword",
   "jp": "七原のぞみ",
-  "en": "",
-  "status": "new",
+  "en": "Nozomi Nanahara",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5917,8 +5917,8 @@
   "end": "003c82",
   "box": "keyword",
   "jp": "福井",
-  "en": "",
-  "status": "new",
+  "en": "Fukui",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5944,8 +5944,8 @@
   "end": "003c8c",
   "box": "keyword",
   "jp": "医師",
-  "en": "",
-  "status": "new",
+  "en": "doctor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5971,8 +5971,8 @@
   "end": "003ca6",
   "box": "keyword",
   "jp": "刑事部機動捜査隊隊長",
-  "en": "",
-  "status": "new",
+  "en": "Mobile Unit commander",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5998,8 +5998,8 @@
   "end": "003cb6",
   "box": "keyword",
   "jp": "道明寺警視",
-  "en": "",
-  "status": "new",
+  "en": "Superintendent Domyoji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6025,8 +6025,8 @@
   "end": "003cc0",
   "box": "keyword",
   "jp": "便宜",
-  "en": "",
-  "status": "new",
+  "en": "special favors",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6052,8 +6052,8 @@
   "end": "003cce",
   "box": "keyword",
   "jp": "大野原剛",
-  "en": "",
-  "status": "new",
+  "en": "Tsuyoshi Onohara",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6079,8 +6079,8 @@
   "end": "003cf0",
   "box": "keyword",
   "jp": "ダブルルーム",
-  "en": "",
-  "status": "new",
+  "en": "double room",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6106,8 +6106,8 @@
   "end": "003cfa",
   "box": "keyword",
   "jp": "忠犬",
-  "en": "",
-  "status": "new",
+  "en": "loyal dog",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6133,8 +6133,8 @@
   "end": "003d06",
   "box": "keyword",
   "jp": "火蜥蜴",
-  "en": "",
-  "status": "new",
+  "en": "fire salamander",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6160,8 +6160,8 @@
   "end": "003d18",
   "box": "keyword",
   "jp": "電話",
-  "en": "",
-  "status": "new",
+  "en": "phone call",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6187,8 +6187,8 @@
   "end": "003d24",
   "box": "keyword",
   "jp": "手術跡",
-  "en": "",
-  "status": "new",
+  "en": "surgical scar",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6214,8 +6214,8 @@
   "end": "003d2e",
   "box": "keyword",
   "jp": "臓器",
-  "en": "",
-  "status": "new",
+  "en": "organs",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6241,8 +6241,8 @@
   "end": "003d3c",
   "box": "keyword",
   "jp": "青山医院",
-  "en": "",
-  "status": "new",
+  "en": "Aoyama Clinic",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6268,8 +6268,8 @@
   "end": "003d4c",
   "box": "keyword",
   "jp": "ホテルマン",
-  "en": "",
-  "status": "new",
+  "en": "hotel clerk",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6295,8 +6295,8 @@
   "end": "003d5a",
   "box": "keyword",
   "jp": "副支配人",
-  "en": "",
-  "status": "new",
+  "en": "assistant manager",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6322,8 +6322,8 @@
   "end": "003d62",
   "box": "keyword",
   "jp": "鳳",
-  "en": "",
-  "status": "new",
+  "en": "Otori",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6349,8 +6349,8 @@
   "end": "003d78",
   "box": "keyword",
   "jp": "海千山千",
-  "en": "",
-  "status": "new",
+  "en": "wily old fox",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6376,8 +6376,8 @@
   "end": "003d82",
   "box": "keyword",
   "jp": "中畑",
-  "en": "",
-  "status": "new",
+  "en": "Nakahata",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6403,8 +6403,8 @@
   "end": "003d90",
   "box": "keyword",
   "jp": "商売の女",
-  "en": "",
-  "status": "new",
+  "en": "working girl",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6430,8 +6430,8 @@
   "end": "003d9a",
   "box": "keyword",
   "jp": "犯人",
-  "en": "",
-  "status": "new",
+  "en": "culprit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6457,8 +6457,8 @@
   "end": "003da8",
   "box": "keyword",
   "jp": "都市伝説",
-  "en": "",
-  "status": "new",
+  "en": "urban legend",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6484,8 +6484,8 @@
   "end": "003dbc",
   "box": "keyword",
   "jp": "臓器ブローカー",
-  "en": "",
-  "status": "new",
+  "en": "organ broker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6511,8 +6511,8 @@
   "end": "003dca",
   "box": "keyword",
   "jp": "茂原義和",
-  "en": "",
-  "status": "new",
+  "en": "Yoshikazu Mohara",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6538,8 +6538,8 @@
   "end": "003de6",
   "box": "keyword",
   "jp": "豊島達志",
-  "en": "",
-  "status": "new",
+  "en": "Tatsushi Toyoshima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6565,8 +6565,8 @@
   "end": "003e02",
   "box": "keyword",
   "jp": "河西真人",
-  "en": "",
-  "status": "new",
+  "en": "Masato Kasai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6592,8 +6592,8 @@
   "end": "003e1a",
   "box": "keyword",
   "jp": "天羽修",
-  "en": "",
-  "status": "new",
+  "en": "Osamu Amo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6619,8 +6619,8 @@
   "end": "003e32",
   "box": "keyword",
   "jp": "お飾り",
-  "en": "",
-  "status": "new",
+  "en": "figurehead",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6646,8 +6646,8 @@
   "end": "003e46",
   "box": "keyword",
   "jp": "人目を避けた宿",
-  "en": "",
-  "status": "new",
+  "en": "secluded inn",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6673,8 +6673,8 @@
   "end": "003e5c",
   "box": "keyword",
   "jp": "鴨根大学付属病院",
-  "en": "",
-  "status": "new",
+  "en": "Kamone University Hospital",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6700,8 +6700,8 @@
   "end": "003e6e",
   "box": "keyword",
   "jp": "マスコミ対策",
-  "en": "",
-  "status": "new",
+  "en": "press handling",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6727,8 +6727,8 @@
   "end": "003e78",
   "box": "keyword",
   "jp": "新宿",
-  "en": "",
-  "status": "new",
+  "en": "Shinjuku",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6754,8 +6754,8 @@
   "end": "003e82",
   "box": "keyword",
   "jp": "蘇生",
-  "en": "",
-  "status": "new",
+  "en": "revival",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6781,8 +6781,8 @@
   "end": "003e98",
   "box": "keyword",
   "jp": "フィールドワーク",
-  "en": "",
-  "status": "new",
+  "en": "fieldwork",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6808,8 +6808,8 @@
   "end": "003ea2",
   "box": "keyword",
   "jp": "恋人",
-  "en": "",
-  "status": "new",
+  "en": "lover",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6835,8 +6835,8 @@
   "end": "003eaa",
   "box": "keyword",
   "jp": "妹",
-  "en": "",
-  "status": "new",
+  "en": "younger sister",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6862,8 +6862,8 @@
   "end": "003eb6",
   "box": "keyword",
   "jp": "ゾンビ",
-  "en": "",
-  "status": "new",
+  "en": "zombie",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6889,8 +6889,8 @@
   "end": "003ec4",
   "box": "keyword",
   "jp": "医療事故",
-  "en": "",
-  "status": "new",
+  "en": "medical accident",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6916,8 +6916,8 @@
   "end": "003ece",
   "box": "keyword",
   "jp": "治療",
-  "en": "",
-  "status": "new",
+  "en": "treatment",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6943,8 +6943,8 @@
   "end": "003edc",
   "box": "keyword",
   "jp": "スクープ",
-  "en": "",
-  "status": "new",
+  "en": "scoop",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6970,8 +6970,8 @@
   "end": "003ee6",
   "box": "keyword",
   "jp": "偽証",
-  "en": "",
-  "status": "new",
+  "en": "false testimony",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6997,8 +6997,8 @@
   "end": "003ef2",
   "box": "keyword",
   "jp": "流星号",
-  "en": "",
-  "status": "new",
+  "en": "Shooting Star",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7024,8 +7024,8 @@
   "end": "003efe",
   "box": "keyword",
   "jp": "目論見",
-  "en": "",
-  "status": "new",
+  "en": "scheme",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7051,8 +7051,8 @@
   "end": "003f1a",
   "box": "keyword",
   "jp": "スイートルーム",
-  "en": "",
-  "status": "new",
+  "en": "suite",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7078,8 +7078,8 @@
   "end": "003f24",
   "box": "keyword",
   "jp": "人見",
-  "en": "",
-  "status": "new",
+  "en": "Hitomi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7105,8 +7105,8 @@
   "end": "003f2e",
   "box": "keyword",
   "jp": "阻害",
-  "en": "",
-  "status": "new",
+  "en": "obstruction",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7132,8 +7132,8 @@
   "end": "003f3a",
   "box": "keyword",
   "jp": "安曇優",
-  "en": "",
-  "status": "new",
+  "en": "Suguru Azumi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7159,8 +7159,8 @@
   "end": "003f54",
   "box": "keyword",
   "jp": "落合圭三",
-  "en": "",
-  "status": "new",
+  "en": "Keizo Ochiai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7186,8 +7186,8 @@
   "end": "003f70",
   "box": "keyword",
   "jp": "野良犬",
-  "en": "",
-  "status": "new",
+  "en": "stray dog",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7213,8 +7213,8 @@
   "end": "003f7c",
   "box": "keyword",
   "jp": "お一人",
-  "en": "",
-  "status": "new",
+  "en": "party of one",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7240,8 +7240,8 @@
   "end": "003f8a",
   "box": "keyword",
   "jp": "徳増健二",
-  "en": "",
-  "status": "new",
+  "en": "Kenji Tokumasu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7267,8 +7267,8 @@
   "end": "003fa2",
   "box": "keyword",
   "jp": "青山",
-  "en": "",
-  "status": "new",
+  "en": "Aoyama",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7294,8 +7294,8 @@
   "end": "003fac",
   "box": "keyword",
   "jp": "警部",
-  "en": "",
-  "status": "new",
+  "en": "Inspector",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7321,8 +7321,8 @@
   "end": "003fba",
   "box": "keyword",
   "jp": "小暮さん",
-  "en": "",
-  "status": "new",
+  "en": "Kogure-san",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7348,8 +7348,8 @@
   "end": "003fcc",
   "box": "keyword",
   "jp": "賀茂泉警部補",
-  "en": "",
-  "status": "new",
+  "en": "Lieutenant Kamoizumi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7375,8 +7375,8 @@
   "end": "003fd8",
   "box": "keyword",
   "jp": "兄さん",
-  "en": "",
-  "status": "new",
+  "en": "Nii-san",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7402,8 +7402,8 @@
   "end": "003fe8",
   "box": "keyword",
   "jp": "ゆうかさん",
-  "en": "",
-  "status": "new",
+  "en": "Yuuka-san",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7429,8 +7429,8 @@
   "end": "003ff2",
   "box": "keyword",
   "jp": "手記",
-  "en": "",
-  "status": "new",
+  "en": "memoir",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7456,8 +7456,8 @@
   "end": "003ffe",
   "box": "keyword",
   "jp": "風土病",
-  "en": "",
-  "status": "new",
+  "en": "endemic disease",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7483,8 +7483,8 @@
   "end": "004008",
   "box": "keyword",
   "jp": "感染",
-  "en": "",
-  "status": "new",
+  "en": "infection",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7510,8 +7510,8 @@
   "end": "004012",
   "box": "keyword",
   "jp": "故郷",
-  "en": "",
-  "status": "new",
+  "en": "hometown",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7537,8 +7537,8 @@
   "end": "004028",
   "box": "keyword",
   "jp": "賀茂泉家",
-  "en": "",
-  "status": "new",
+  "en": "Kamoizumi family",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7564,8 +7564,8 @@
   "end": "004034",
   "box": "keyword",
   "jp": "お父様",
-  "en": "",
-  "status": "new",
+  "en": "Father",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7591,8 +7591,8 @@
   "end": "004040",
   "box": "keyword",
   "jp": "お母様",
-  "en": "",
-  "status": "new",
+  "en": "Mother",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7618,8 +7618,8 @@
   "end": "00404c",
   "box": "keyword",
   "jp": "お友達",
-  "en": "",
-  "status": "new",
+  "en": "friend",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7645,8 +7645,8 @@
   "end": "004056",
   "box": "keyword",
   "jp": "千鶴",
-  "en": "",
-  "status": "new",
+  "en": "Chizuru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7672,8 +7672,8 @@
   "end": "00406e",
   "box": "keyword",
   "jp": "お手伝いさん",
-  "en": "",
-  "status": "new",
+  "en": "housemaid",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7699,8 +7699,8 @@
   "end": "00407c",
   "box": "keyword",
   "jp": "跡取り娘",
-  "en": "",
-  "status": "new",
+  "en": "heiress",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7726,8 +7726,8 @@
   "end": "00408e",
   "box": "keyword",
   "jp": "おばあちゃん",
-  "en": "",
-  "status": "new",
+  "en": "Grandma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7753,8 +7753,8 @@
   "end": "00409e",
   "box": "keyword",
   "jp": "座敷わらし",
-  "en": "",
-  "status": "new",
+  "en": "zashiki-warashi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7780,8 +7780,8 @@
   "end": "0040ac",
   "box": "keyword",
   "jp": "妹",
-  "en": "",
-  "status": "new",
+  "en": "younger sister",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7807,8 +7807,8 @@
   "end": "0040bc",
   "box": "keyword",
   "jp": "お姉ちゃん",
-  "en": "",
-  "status": "new",
+  "en": "big sister",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7834,8 +7834,8 @@
   "end": "0040c6",
   "box": "keyword",
   "jp": "双子",
-  "en": "",
-  "status": "new",
+  "en": "twins",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7861,8 +7861,8 @@
   "end": "0040d0",
   "box": "keyword",
   "jp": "恋人",
-  "en": "",
-  "status": "new",
+  "en": "lover",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7888,8 +7888,8 @@
   "end": "0040dc",
   "box": "keyword",
   "jp": "おばけ",
-  "en": "",
-  "status": "new",
+  "en": "ghost",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7915,8 +7915,8 @@
   "end": "0040e6",
   "box": "keyword",
   "jp": "火事",
-  "en": "",
-  "status": "new",
+  "en": "fire",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7942,8 +7942,8 @@
   "end": "0040f0",
   "box": "keyword",
   "jp": "放火",
-  "en": "",
-  "status": "new",
+  "en": "arson",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7969,8 +7969,8 @@
   "end": "0040fa",
   "box": "keyword",
   "jp": "小倉",
-  "en": "",
-  "status": "new",
+  "en": "Ogura",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7996,8 +7996,8 @@
   "end": "004106",
   "box": "keyword",
   "jp": "封建的",
-  "en": "",
-  "status": "new",
+  "en": "feudal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8023,8 +8023,8 @@
   "end": "004110",
   "box": "keyword",
   "jp": "老婆",
-  "en": "",
-  "status": "new",
+  "en": "old woman",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8050,8 +8050,8 @@
   "end": "004118",
   "box": "keyword",
   "jp": "鬼",
-  "en": "",
-  "status": "new",
+  "en": "demon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8077,8 +8077,8 @@
   "end": "004132",
   "box": "keyword",
   "jp": "ちーちゃんのお母さん",
-  "en": "",
-  "status": "new",
+  "en": "Chii-chan's mom",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8104,8 +8104,8 @@
   "end": "00413c",
   "box": "keyword",
   "jp": "犯人",
-  "en": "",
-  "status": "new",
+  "en": "culprit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8131,8 +8131,8 @@
   "end": "004148",
   "box": "keyword",
   "jp": "いい人",
-  "en": "",
-  "status": "new",
+  "en": "someone special",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8158,8 +8158,8 @@
   "end": "004154",
   "box": "keyword",
   "jp": "抱っこ",
-  "en": "",
-  "status": "new",
+  "en": "cuddle",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8185,8 +8185,8 @@
   "end": "004160",
   "box": "keyword",
   "jp": "お人形",
-  "en": "",
-  "status": "new",
+  "en": "doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8212,8 +8212,8 @@
   "end": "004170",
   "box": "keyword",
   "jp": "お巡りさん",
-  "en": "",
-  "status": "new",
+  "en": "policeman",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8239,8 +8239,8 @@
   "end": "00417e",
   "box": "keyword",
   "jp": "時代錯誤",
-  "en": "",
-  "status": "new",
+  "en": "behind the times",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8266,8 +8266,8 @@
   "end": "004188",
   "box": "keyword",
   "jp": "厳格",
-  "en": "",
-  "status": "new",
+  "en": "strict",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8293,8 +8293,8 @@
   "end": "004192",
   "box": "keyword",
   "jp": "指輪",
-  "en": "",
-  "status": "new",
+  "en": "ring",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8320,8 +8320,8 @@
   "end": "00419c",
   "box": "keyword",
   "jp": "血縁",
-  "en": "",
-  "status": "new",
+  "en": "blood ties",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8347,8 +8347,8 @@
   "end": "0041a4",
   "box": "keyword",
   "jp": "仇",
-  "en": "",
-  "status": "new",
+  "en": "killer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8374,8 +8374,8 @@
   "end": "0041b4",
   "box": "keyword",
   "jp": "山姥",
-  "en": "",
-  "status": "new",
+  "en": "mountain hag",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8401,8 +8401,8 @@
   "end": "0041be",
   "box": "keyword",
   "jp": "親子",
-  "en": "",
-  "status": "new",
+  "en": "parent and child",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8428,8 +8428,8 @@
   "end": "0041c8",
   "box": "keyword",
   "jp": "写真",
-  "en": "",
-  "status": "new",
+  "en": "photograph",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8455,8 +8455,8 @@
   "end": "0041d2",
   "box": "keyword",
   "jp": "子宝",
-  "en": "",
-  "status": "new",
+  "en": "blessing of children",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8482,8 +8482,8 @@
   "end": "0041e0",
   "box": "keyword",
   "jp": "政略結婚",
-  "en": "",
-  "status": "new",
+  "en": "political marriage",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8509,8 +8509,8 @@
   "end": "0041f0",
   "box": "keyword",
   "jp": "不要なもの",
-  "en": "",
-  "status": "new",
+  "en": "unwanted thing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8536,8 +8536,8 @@
   "end": "0041fa",
   "box": "keyword",
   "jp": "復讐",
-  "en": "",
-  "status": "new",
+  "en": "revenge",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8563,8 +8563,8 @@
   "end": "004206",
   "box": "keyword",
   "jp": "捨てた",
-  "en": "",
-  "status": "new",
+  "en": "threw away",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8590,8 +8590,8 @@
   "end": "004210",
   "box": "keyword",
   "jp": "宮司",
-  "en": "",
-  "status": "new",
+  "en": "chief priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8617,8 +8617,8 @@
   "end": "00421e",
   "box": "keyword",
   "jp": "そっくり",
-  "en": "",
-  "status": "new",
+  "en": "look-alike",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8644,8 +8644,8 @@
   "end": "00422e",
   "box": "keyword",
   "jp": "ちーちゃん",
-  "en": "",
-  "status": "new",
+  "en": "Chii-chan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8671,8 +8671,8 @@
   "end": "004238",
   "box": "keyword",
   "jp": "父親",
-  "en": "",
-  "status": "new",
+  "en": "father",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8698,8 +8698,8 @@
   "end": "004246",
   "box": "keyword",
   "jp": "ピリピリ",
-  "en": "",
-  "status": "new",
+  "en": "on edge",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8725,8 +8725,8 @@
   "end": "004254",
   "box": "keyword",
   "jp": "言いなり",
-  "en": "",
-  "status": "new",
+  "en": "at his beck and call",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8752,8 +8752,8 @@
   "end": "004272",
   "box": "keyword",
   "jp": "いなくなってしまえばいい",
-  "en": "",
-  "status": "new",
+  "en": "wish she'd go away",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8779,8 +8779,8 @@
   "end": "004284",
   "box": "keyword",
   "jp": "忌むべきもの",
-  "en": "",
-  "status": "new",
+  "en": "thing to be shunned",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8806,8 +8806,8 @@
   "end": "004298",
   "box": "keyword",
   "jp": "歴史のある神社",
-  "en": "",
-  "status": "new",
+  "en": "historic shrine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8833,8 +8833,8 @@
   "end": "0042b2",
   "box": "keyword",
   "jp": "なくなっちゃえばいい",
-  "en": "",
-  "status": "new",
+  "en": "wish it were gone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8860,8 +8860,8 @@
   "end": "0042ba",
   "box": "keyword",
   "jp": "妾",
-  "en": "",
-  "status": "new",
+  "en": "kept woman",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8887,8 +8887,8 @@
   "end": "0042ca",
   "box": "keyword",
   "jp": "遺産",
-  "en": "",
-  "status": "new",
+  "en": "inheritance",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8914,8 +8914,8 @@
   "end": "0042d4",
   "box": "keyword",
   "jp": "愛人",
-  "en": "",
-  "status": "new",
+  "en": "mistress",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8941,8 +8941,8 @@
   "end": "0042e2",
   "box": "keyword",
   "jp": "お母さん",
-  "en": "",
-  "status": "new",
+  "en": "Mom",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8968,8 +8968,8 @@
   "end": "0042ec",
   "box": "keyword",
   "jp": "乾署",
-  "en": "",
-  "status": "new",
+  "en": "Inui Station",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8995,8 +8995,8 @@
   "end": "004300",
   "box": "keyword",
   "jp": "新人",
-  "en": "",
-  "status": "new",
+  "en": "rookie",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9022,8 +9022,8 @@
   "end": "00430a",
   "box": "keyword",
   "jp": "幽霊",
-  "en": "",
-  "status": "new",
+  "en": "ghost",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9049,8 +9049,8 @@
   "end": "00431c",
   "box": "keyword",
   "jp": "エレベーター",
-  "en": "",
-  "status": "new",
+  "en": "elevator",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9076,8 +9076,8 @@
   "end": "004328",
   "box": "keyword",
   "jp": "大流血",
-  "en": "",
-  "status": "new",
+  "en": "gushing blood",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9103,8 +9103,8 @@
   "end": "004338",
   "box": "keyword",
   "jp": "血液恐怖症",
-  "en": "",
-  "status": "new",
+  "en": "fear of blood",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9130,8 +9130,8 @@
   "end": "004342",
   "box": "keyword",
   "jp": "血糊",
-  "en": "",
-  "status": "new",
+  "en": "fake blood",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9157,8 +9157,8 @@
   "end": "004356",
   "box": "keyword",
   "jp": "奇妙な客",
-  "en": "",
-  "status": "new",
+  "en": "strange fare",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9184,8 +9184,8 @@
   "end": "004362",
   "box": "keyword",
   "jp": "警視庁",
-  "en": "",
-  "status": "new",
+  "en": "Metropolitan Police",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9211,8 +9211,8 @@
   "end": "00436e",
   "box": "keyword",
   "jp": "墓石屋",
-  "en": "",
-  "status": "new",
+  "en": "gravestone dealer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9238,8 +9238,8 @@
   "end": "004378",
   "box": "keyword",
   "jp": "美人",
-  "en": "",
-  "status": "new",
+  "en": "beautiful woman",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9265,8 +9265,8 @@
   "end": "004384",
   "box": "keyword",
   "jp": "嫁さん",
-  "en": "",
-  "status": "new",
+  "en": "wife",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9292,8 +9292,8 @@
   "end": "004390",
   "box": "keyword",
   "jp": "管理官",
-  "en": "",
-  "status": "new",
+  "en": "Superintendent",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9319,8 +9319,8 @@
   "end": "00439e",
   "box": "keyword",
   "jp": "御園雛子",
-  "en": "",
-  "status": "new",
+  "en": "Hinako Misono",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9346,8 +9346,8 @@
   "end": "0043b8",
   "box": "keyword",
   "jp": "警察手帳",
-  "en": "",
-  "status": "new",
+  "en": "police notebook",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9373,8 +9373,8 @@
   "end": "0043c6",
   "box": "keyword",
   "jp": "捜査一課",
-  "en": "",
-  "status": "new",
+  "en": "First Investigation Division",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9400,8 +9400,8 @@
   "end": "0043d6",
   "box": "keyword",
   "jp": "佐々木課長",
-  "en": "",
-  "status": "new",
+  "en": "Chief Sasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9427,8 +9427,8 @@
   "end": "0043e6",
   "box": "keyword",
   "jp": "内密な捜査",
-  "en": "",
-  "status": "new",
+  "en": "secret investigation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9454,8 +9454,8 @@
   "end": "0043f0",
   "box": "keyword",
   "jp": "殺人",
-  "en": "",
-  "status": "new",
+  "en": "murder",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9481,8 +9481,8 @@
   "end": "0043fe",
   "box": "keyword",
   "jp": "内部告発",
-  "en": "",
-  "status": "new",
+  "en": "whistleblowing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9508,8 +9508,8 @@
   "end": "004408",
   "box": "keyword",
   "jp": "犯人",
-  "en": "",
-  "status": "new",
+  "en": "culprit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9535,8 +9535,8 @@
   "end": "00441c",
   "box": "keyword",
   "jp": "証拠品保管倉庫",
-  "en": "",
-  "status": "new",
+  "en": "evidence storeroom",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9562,8 +9562,8 @@
   "end": "004428",
   "box": "keyword",
   "jp": "協力者",
-  "en": "",
-  "status": "new",
+  "en": "collaborator",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9589,8 +9589,8 @@
   "end": "004438",
   "box": "keyword",
   "jp": "年若い刑事",
-  "en": "",
-  "status": "new",
+  "en": "young detective",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9616,8 +9616,8 @@
   "end": "004444",
   "box": "keyword",
   "jp": "原朋子",
-  "en": "",
-  "status": "new",
+  "en": "Tomoko Hara",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9643,8 +9643,8 @@
   "end": "004458",
   "box": "keyword",
   "jp": "施設",
-  "en": "",
-  "status": "new",
+  "en": "orphanage",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9670,8 +9670,8 @@
   "end": "004464",
   "box": "keyword",
   "jp": "研究所",
-  "en": "",
-  "status": "new",
+  "en": "laboratory",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9697,8 +9697,8 @@
   "end": "004470",
   "box": "keyword",
   "jp": "超能力",
-  "en": "",
-  "status": "new",
+  "en": "psychic powers",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9724,8 +9724,8 @@
   "end": "004484",
   "box": "keyword",
   "jp": "サイコメトリー",
-  "en": "",
-  "status": "new",
+  "en": "psychometry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9751,8 +9751,8 @@
   "end": "004492",
   "box": "keyword",
   "jp": "協力要請",
-  "en": "",
-  "status": "new",
+  "en": "request for help",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9778,8 +9778,8 @@
   "end": "00449e",
   "box": "keyword",
   "jp": "ミイラ",
-  "en": "",
-  "status": "new",
+  "en": "mummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9805,8 +9805,8 @@
   "end": "0044ac",
   "box": "keyword",
   "jp": "腐乱死体",
-  "en": "",
-  "status": "new",
+  "en": "decomposed body",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9832,8 +9832,8 @@
   "end": "0044ba",
   "box": "keyword",
   "jp": "誘拐事件",
-  "en": "",
-  "status": "new",
+  "en": "kidnapping case",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9859,8 +9859,8 @@
   "end": "0044c4",
   "box": "keyword",
   "jp": "失踪",
-  "en": "",
-  "status": "new",
+  "en": "disappearance",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9886,8 +9886,8 @@
   "end": "0044da",
   "box": "keyword",
   "jp": "連続猟奇殺人事件",
-  "en": "",
-  "status": "new",
+  "en": "serial murder case",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9913,8 +9913,8 @@
   "end": "0044e8",
   "box": "keyword",
   "jp": "爆発事故",
-  "en": "",
-  "status": "new",
+  "en": "explosion",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9940,8 +9940,8 @@
   "end": "0044f6",
   "box": "keyword",
   "jp": "同一人物",
-  "en": "",
-  "status": "new",
+  "en": "same person",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9967,8 +9967,8 @@
   "end": "004502",
   "box": "keyword",
   "jp": "被害者",
-  "en": "",
-  "status": "new",
+  "en": "victim",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9994,8 +9994,8 @@
   "end": "00450e",
   "box": "keyword",
   "jp": "１０階",
-  "en": "",
-  "status": "new",
+  "en": "10th floor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10021,8 +10021,8 @@
   "end": "00451a",
   "box": "keyword",
   "jp": "１２階",
-  "en": "",
-  "status": "new",
+  "en": "12th floor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10048,8 +10048,8 @@
   "end": "00452c",
   "box": "keyword",
   "jp": "大きな裂け目",
-  "en": "",
-  "status": "new",
+  "en": "large crack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10075,8 +10075,8 @@
   "end": "00453c",
   "box": "keyword",
   "jp": "ＪＯＦ事件",
-  "en": "",
-  "status": "new",
+  "en": "JOF case",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10102,8 +10102,8 @@
   "end": "004546",
   "box": "keyword",
   "jp": "資料",
-  "en": "",
-  "status": "new",
+  "en": "files",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10129,8 +10129,8 @@
   "end": "004554",
   "box": "keyword",
   "jp": "殺害現場",
-  "en": "",
-  "status": "new",
+  "en": "murder scene",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10156,8 +10156,8 @@
   "end": "00455e",
   "box": "keyword",
   "jp": "証拠",
-  "en": "",
-  "status": "new",
+  "en": "evidence",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10183,8 +10183,8 @@
   "end": "004568",
   "box": "keyword",
   "jp": "死体",
-  "en": "",
-  "status": "new",
+  "en": "dead body",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10210,8 +10210,8 @@
   "end": "004578",
   "box": "keyword",
   "jp": "神隠し事件",
-  "en": "",
-  "status": "new",
+  "en": "spiriting-away case",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10237,8 +10237,8 @@
   "end": "004580",
   "box": "keyword",
   "jp": "薫",
-  "en": "",
-  "status": "new",
+  "en": "Kaoru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10264,8 +10264,8 @@
   "end": "004594",
   "box": "keyword",
   "jp": "佐倉先輩",
-  "en": "",
-  "status": "new",
+  "en": "Sakura-senpai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10291,8 +10291,8 @@
   "end": "0045a4",
   "box": "keyword",
   "jp": "ミキ",
-  "en": "",
-  "status": "new",
+  "en": "Miki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10318,8 +10318,8 @@
   "end": "0045b2",
   "box": "keyword",
   "jp": "霧崎水明",
-  "en": "",
-  "status": "new",
+  "en": "Suimei Kirisaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10345,8 +10345,8 @@
   "end": "0045d0",
   "box": "keyword",
   "jp": "留年確定",
-  "en": "",
-  "status": "new",
+  "en": "held back a year",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10372,8 +10372,8 @@
   "end": "0045de",
   "box": "keyword",
   "jp": "湯川果歩",
-  "en": "",
-  "status": "new",
+  "en": "Kaho Yugawa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10399,8 +10399,8 @@
   "end": "0045f6",
   "box": "keyword",
   "jp": "レポート",
-  "en": "",
-  "status": "new",
+  "en": "report",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10426,8 +10426,8 @@
   "end": "004604",
   "box": "keyword",
   "jp": "藤原朝希",
-  "en": "",
-  "status": "new",
+  "en": "Asaki Fujiwara",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10453,8 +10453,8 @@
   "end": "004626",
   "box": "keyword",
   "jp": "オカルトマニア",
-  "en": "",
-  "status": "new",
+  "en": "occult buff",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10480,8 +10480,8 @@
   "end": "004632",
   "box": "keyword",
   "jp": "メル友",
-  "en": "",
-  "status": "new",
+  "en": "mail friend",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10507,8 +10507,8 @@
   "end": "00463c",
   "box": "keyword",
   "jp": "訛り",
-  "en": "",
-  "status": "new",
+  "en": "accent",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10534,8 +10534,8 @@
   "end": "00464e",
   "box": "keyword",
   "jp": "トラウマ",
-  "en": "",
-  "status": "new",
+  "en": "trauma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10561,8 +10561,8 @@
   "end": "00465e",
   "box": "keyword",
   "jp": "狗山女学校",
-  "en": "",
-  "status": "new",
+  "en": "Inuyama Girls' School",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10588,8 +10588,8 @@
   "end": "004668",
   "box": "keyword",
   "jp": "偏屈",
-  "en": "",
-  "status": "new",
+  "en": "stubborn crank",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10615,8 +10615,8 @@
   "end": "004672",
   "box": "keyword",
   "jp": "親友",
-  "en": "",
-  "status": "new",
+  "en": "best friend",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10642,8 +10642,8 @@
   "end": "00467c",
   "box": "keyword",
   "jp": "遺体",
-  "en": "",
-  "status": "new",
+  "en": "remains",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10669,8 +10669,8 @@
   "end": "004688",
   "box": "keyword",
   "jp": "猟奇的",
-  "en": "",
-  "status": "new",
+  "en": "grotesque",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10696,8 +10696,8 @@
   "end": "004692",
   "box": "keyword",
   "jp": "妊娠",
-  "en": "",
-  "status": "new",
+  "en": "pregnancy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10723,8 +10723,8 @@
   "end": "00469e",
   "box": "keyword",
   "jp": "焼却炉",
-  "en": "",
-  "status": "new",
+  "en": "incinerator",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10750,8 +10750,8 @@
   "end": "0046a8",
   "box": "keyword",
   "jp": "学生",
-  "en": "",
-  "status": "new",
+  "en": "student",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10777,8 +10777,8 @@
   "end": "0046b2",
   "box": "keyword",
   "jp": "胎児",
-  "en": "",
-  "status": "new",
+  "en": "unborn child",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10804,8 +10804,8 @@
   "end": "0046be",
   "box": "keyword",
   "jp": "Ｂ事件",
-  "en": "",
-  "status": "new",
+  "en": "B Incident",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10831,8 +10831,8 @@
   "end": "0046ca",
   "box": "keyword",
   "jp": "悪趣味",
-  "en": "",
-  "status": "new",
+  "en": "bad taste",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10858,8 +10858,8 @@
   "end": "0046d8",
   "box": "keyword",
   "jp": "都市伝説",
-  "en": "",
-  "status": "new",
+  "en": "urban legend",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10885,8 +10885,8 @@
   "end": "0046f4",
   "box": "keyword",
   "jp": "オカルトジャーナリスト",
-  "en": "",
-  "status": "new",
+  "en": "occult journalist",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10912,8 +10912,8 @@
   "end": "004704",
   "box": "keyword",
   "jp": "もみ消した",
-  "en": "",
-  "status": "new",
+  "en": "hushed up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10939,8 +10939,8 @@
   "end": "00470e",
   "box": "keyword",
   "jp": "便乗",
-  "en": "",
-  "status": "new",
+  "en": "jumping on board",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10966,8 +10966,8 @@
   "end": "00471c",
   "box": "keyword",
   "jp": "トラブル",
-  "en": "",
-  "status": "new",
+  "en": "trouble",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10993,8 +10993,8 @@
   "end": "004726",
   "box": "keyword",
   "jp": "魅力",
-  "en": "",
-  "status": "new",
+  "en": "charm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11020,8 +11020,8 @@
   "end": "004730",
   "box": "keyword",
   "jp": "憎悪",
-  "en": "",
-  "status": "new",
+  "en": "hatred",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11047,8 +11047,8 @@
   "end": "004742",
   "box": "keyword",
   "jp": "清桜女子大学",
-  "en": "",
-  "status": "new",
+  "en": "Seio Women's University",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11074,8 +11074,8 @@
   "end": "00474e",
   "box": "keyword",
   "jp": "編纂室",
-  "en": "",
-  "status": "new",
+  "en": "Compilation Office",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11101,8 +11101,8 @@
   "end": "00475a",
   "box": "keyword",
   "jp": "同一犯",
-  "en": "",
-  "status": "new",
+  "en": "same culprit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11128,8 +11128,8 @@
   "end": "004764",
   "box": "keyword",
   "jp": "小暮",
-  "en": "",
-  "status": "new",
+  "en": "Kogure",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11155,8 +11155,8 @@
   "end": "004770",
   "box": "keyword",
   "jp": "かごめ",
-  "en": "",
-  "status": "new",
+  "en": "Kagome",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11182,8 +11182,8 @@
   "end": "00477c",
   "box": "keyword",
   "jp": "仏頂面",
-  "en": "",
-  "status": "new",
+  "en": "sullen face",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11209,8 +11209,8 @@
   "end": "00478a",
   "box": "keyword",
   "jp": "女たらし",
-  "en": "",
-  "status": "new",
+  "en": "womanizer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11236,8 +11236,8 @@
   "end": "00479a",
   "box": "keyword",
   "jp": "須未乃大学",
-  "en": "",
-  "status": "new",
+  "en": "Sumino University",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11263,8 +11263,8 @@
   "end": "0047a8",
   "box": "keyword",
   "jp": "西京大学",
-  "en": "",
-  "status": "new",
+  "en": "Saikyo University",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11290,8 +11290,8 @@
   "end": "0047b2",
   "box": "keyword",
   "jp": "本命",
-  "en": "",
-  "status": "new",
+  "en": "true love",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11317,8 +11317,8 @@
   "end": "0047bc",
   "box": "keyword",
   "jp": "婚約",
-  "en": "",
-  "status": "new",
+  "en": "engagement",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11344,8 +11344,8 @@
   "end": "0047c6",
   "box": "keyword",
   "jp": "恋人",
-  "en": "",
-  "status": "new",
+  "en": "lover",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11371,8 +11371,8 @@
   "end": "0047d0",
   "box": "keyword",
   "jp": "練習",
-  "en": "",
-  "status": "new",
+  "en": "practice",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11398,8 +11398,8 @@
   "end": "0047da",
   "box": "keyword",
   "jp": "抹消",
-  "en": "",
-  "status": "new",
+  "en": "erasure",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11425,8 +11425,8 @@
   "end": "0047ea",
   "box": "keyword",
   "jp": "妄想や幻覚",
-  "en": "",
-  "status": "new",
+  "en": "delusions",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11452,8 +11452,8 @@
   "end": "0047f4",
   "box": "keyword",
   "jp": "言霊",
-  "en": "",
-  "status": "new",
+  "en": "kotodama",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11479,8 +11479,8 @@
   "end": "004802",
   "box": "keyword",
   "jp": "穂坂和臣",
-  "en": "",
-  "status": "new",
+  "en": "Kazuomi Hosaka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11506,8 +11506,8 @@
   "end": "00481e",
   "box": "keyword",
   "jp": "菱田桃代",
-  "en": "",
-  "status": "new",
+  "en": "Momoyo Hishida",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11533,8 +11533,8 @@
   "end": "004834",
   "box": "keyword",
   "jp": "捜査",
-  "en": "",
-  "status": "new",
+  "en": "investigation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11560,8 +11560,8 @@
   "end": "004842",
   "box": "keyword",
   "jp": "行方不明",
-  "en": "",
-  "status": "new",
+  "en": "missing person",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11587,8 +11587,8 @@
   "end": "00484e",
   "box": "keyword",
   "jp": "ファン",
-  "en": "",
-  "status": "new",
+  "en": "fan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11614,8 +11614,8 @@
   "end": "00485c",
   "box": "keyword",
   "jp": "人見知り",
-  "en": "",
-  "status": "new",
+  "en": "shy with strangers",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11641,8 +11641,8 @@
   "end": "004866",
   "box": "keyword",
   "jp": "復讐",
-  "en": "",
-  "status": "new",
+  "en": "revenge",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11668,8 +11668,8 @@
   "end": "004876",
   "box": "keyword",
   "jp": "言いがかり",
-  "en": "",
-  "status": "new",
+  "en": "false accusation",
+  "status": "done",
   "notes": ""
  },
  {

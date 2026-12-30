@@ -5,8 +5,8 @@
   "box": "name_prompt",
   "max": 23,
   "jp": "入力を中止しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Stop entering a name?",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:042d64/042d7c"
@@ -18,8 +18,8 @@
   "box": "name_prompt",
   "max": 23,
   "jp": "これでよろしいですか？",
-  "en": "",
-  "status": "new",
+  "en": "Is this correct?",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:042c98/042cb0"
@@ -44,8 +44,8 @@
   "box": "controls",
   "max": 7,
   "jp": "ズーム",
-  "en": "",
-  "status": "new",
+  "en": "Zoom",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0467fc/046810"
@@ -57,8 +57,8 @@
   "box": "controls",
   "max": 7,
   "jp": "戻る",
-  "en": "",
-  "status": "new",
+  "en": "Back",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0467b0/0467c4"
@@ -70,8 +70,8 @@
   "box": "controls",
   "max": 7,
   "jp": "戻る",
-  "en": "",
-  "status": "new",
+  "en": "Back",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0463dc/0463f0"
@@ -83,8 +83,8 @@
   "box": "controls",
   "max": 11,
   "jp": "キャンセル",
-  "en": "",
-  "status": "new",
+  "en": "Cancel",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:045f94/045fa8"
@@ -96,8 +96,8 @@
   "box": "controls",
   "max": 15,
   "jp": "オートスキップ",
-  "en": "",
-  "status": "new",
+  "en": "Auto Skip",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:045f48/045f5c"
@@ -109,8 +109,8 @@
   "box": "controls",
   "max": 19,
   "jp": "選択肢までスキップ",
-  "en": "",
-  "status": "new",
+  "en": "Skip to Choice",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:045efc/045f10"
@@ -122,8 +122,8 @@
   "box": "controls",
   "max": 15,
   "jp": "オートプレイ",
-  "en": "",
-  "status": "new",
+  "en": "Auto Play",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:045eb0/045ec4"
@@ -135,8 +135,8 @@
   "box": "controls",
   "max": 11,
   "jp": "バックログ",
-  "en": "",
-  "status": "new",
+  "en": "Backlog",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:045e64/045e78"
@@ -148,8 +148,8 @@
   "box": "controls",
   "max": 7,
   "jp": "実行",
-  "en": "",
-  "status": "new",
+  "en": "OK",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:045420/045430"
@@ -174,8 +174,8 @@
   "box": "controls",
   "max": 7,
   "jp": "実行",
-  "en": "",
-  "status": "new",
+  "en": "OK",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0453a0/0453a8"
@@ -200,8 +200,8 @@
   "box": "screen",
   "max": 7,
   "jp": "初期化",
-  "en": "",
-  "status": "new",
+  "en": "Reset",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a00c/04a020"
@@ -213,8 +213,8 @@
   "box": "screen",
   "max": 11,
   "jp": "キャンセル",
-  "en": "",
-  "status": "new",
+  "en": "Cancel",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:049fc0/049fd4"
@@ -226,8 +226,8 @@
   "box": "screen",
   "max": 7,
   "jp": "決定",
-  "en": "",
-  "status": "new",
+  "en": "OK",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:049f74/049f88"
@@ -239,8 +239,8 @@
   "box": "screen",
   "max": 27,
   "jp": "方向キーで操作して下さい。",
-  "en": "",
-  "status": "new",
+  "en": "Use the directional buttons.",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:049f28/049f3c"
@@ -252,8 +252,8 @@
   "box": "screen",
   "max": 31,
   "jp": "この枠が画面内に収まるように",
-  "en": "",
-  "status": "new",
+  "en": "Move this frame so that it fits",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:049efc/049f10"
@@ -265,8 +265,8 @@
   "box": "screen",
   "max": 15,
   "jp": "画面位置調整",
-  "en": "",
-  "status": "new",
+  "en": "Screen Position",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:049ea4/049eb4"
@@ -278,8 +278,8 @@
   "box": "new_music",
   "max": 31,
   "jp": "新しい音楽資料が追加されました",
-  "en": "",
-  "status": "new",
+  "en": "        A new track was added.",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04b670/04b684"
@@ -291,8 +291,8 @@
   "box": "default_name",
   "max": 7,
   "jp": "純也",
-  "en": "",
-  "status": "new",
+  "en": "Junya",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04cc98/04cca4"
@@ -304,8 +304,8 @@
   "box": "default_name",
   "max": 7,
   "jp": "風海",
-  "en": "",
-  "status": "new",
+  "en": "Kazami",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04cc88/04cc94"
@@ -317,8 +317,8 @@
   "box": "default_name",
   "max": 7,
   "jp": "道明寺",
-  "en": "",
-  "status": "new",
+  "en": "Domyoji",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:01cd50/01cd5c",
@@ -331,8 +331,8 @@
   "box": "default_name",
   "max": 7,
   "jp": "秋彦",
-  "en": "",
-  "status": "new",
+  "en": "Akihiko",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:01cdc4/01cdd0",
@@ -345,8 +345,8 @@
   "box": "default_name",
   "max": 7,
   "jp": "風海",
-  "en": "",
-  "status": "new",
+  "en": "Kazami",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:01ce40/01ce4c"
@@ -358,8 +358,8 @@
   "box": "default_name",
   "max": 7,
   "jp": "純也",
-  "en": "",
-  "status": "new",
+  "en": "Junya",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:01ce50/01ce5c"
@@ -398,8 +398,8 @@
   "box": "confirm",
   "max": 7,
   "jp": "はい",
-  "en": "",
-  "status": "new",
+  "en": "Yes",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:02fa60/02fa64",
@@ -412,8 +412,8 @@
   "box": "confirm",
   "max": 7,
   "jp": "いいえ",
-  "en": "",
-  "status": "new",
+  "en": "No",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:02fbcc/02fbd4",
@@ -427,8 +427,8 @@
   "box": "confirm",
   "max": 15,
   "jp": "はい　いいえ",
-  "en": "",
-  "status": "new",
+  "en": "Yes  No",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:02ff24/02ff2c",
@@ -441,8 +441,8 @@
   "box": "scenario_select",
   "max": 7,
   "jp": "９９９",
-  "en": "",
-  "status": "new",
+  "en": "999",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0339a0/0339e0"
@@ -454,8 +454,8 @@
   "box": "scenario_select",
   "max": 7,
   "jp": "５９",
-  "en": "",
-  "status": "new",
+  "en": "59",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0339e4/0339f0",
@@ -468,8 +468,8 @@
   "box": "scenario_select",
   "max": 11,
   "jp": "%s　%s　%s",
-  "en": "",
-  "status": "new",
+  "en": "%s %s %s",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:033aa8/033ab0"
@@ -481,8 +481,8 @@
   "box": "scenario_select",
   "max": 15,
   "jp": "シナリオ選択",
-  "en": "",
-  "status": "new",
+  "en": "Scenarios",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:033ac4/033ac8"
@@ -494,8 +494,8 @@
   "box": "scenario_select",
   "max": 23,
   "jp": "プレイ時間　%s：%s：%s[lf]",
-  "en": "",
-  "status": "new",
+  "en": "Play Time  %s:%s:%s[lf]",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:033adc/033ae8",
@@ -508,8 +508,8 @@
   "box": "scenario_select",
   "max": 51,
   "jp": "プレイ時間　%s：%s：%s[lf]シナリオを選択して下さい。",
-  "en": "",
-  "status": "new",
+  "en": "Play Time  %s:%s:%s[lf]Please select a scenario.",
+  "status": "done",
   "notes": "",
   "refs": [
    "low:033c50"
@@ -521,8 +521,8 @@
   "box": "save_slot",
   "max": 11,
   "jp": "新規作成",
-  "en": "",
-  "status": "new",
+  "en": "New File",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03507c/035088"
@@ -534,8 +534,8 @@
   "box": "save_slot",
   "max": 27,
   "jp": "プレイデータが存在しません",
-  "en": "",
-  "status": "new",
+  "en": "No play data",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0350ac/0350bc"
@@ -547,8 +547,8 @@
   "box": "save_slot",
   "max": 11,
   "jp": "セーブ位置",
-  "en": "",
-  "status": "new",
+  "en": "Location",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0351ec/035200"
@@ -560,8 +560,8 @@
   "box": "save_slot",
   "max": 27,
   "jp": "プレイデータが壊れています",
-  "en": "",
-  "status": "new",
+  "en": "The play data is damaged",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0352b4/0352c4"
@@ -573,8 +573,8 @@
   "box": "save_slot",
   "max": 15,
   "jp": "〔システム〕",
-  "en": "",
-  "status": "new",
+  "en": "System",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0353e0/0353f4"
@@ -586,8 +586,8 @@
   "box": "save_slot",
   "max": 11,
   "jp": "全体既読率",
-  "en": "",
-  "status": "new",
+  "en": "Total Read",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03540c/035420"
@@ -599,8 +599,8 @@
   "box": "save_slot",
   "max": 11,
   "jp": "ＤＢ取得率",
-  "en": "",
-  "status": "new",
+  "en": "DB Found",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:035458/03546c"
@@ -612,8 +612,8 @@
   "box": "save_slot",
   "max": 15,
   "jp": "総プレイ時間",
-  "en": "",
-  "status": "new",
+  "en": "Total Time",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0354a4/0354b8"
@@ -625,8 +625,8 @@
   "box": "save_slot",
   "max": 3,
   "jp": "：",
-  "en": "",
-  "status": "new",
+  "en": ":",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0355cc/0355d8",
@@ -639,8 +639,8 @@
   "box": "save_slot",
   "max": 15,
   "jp": "破損してます",
-  "en": "",
-  "status": "new",
+  "en": "Damaged",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03563c/035650"
@@ -652,8 +652,8 @@
   "box": "save_slot",
   "max": 3,
   "jp": "－",
-  "en": "",
-  "status": "new",
+  "en": "-",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:035668/03567c",
@@ -666,8 +666,8 @@
   "box": "save_slot",
   "max": 19,
   "jp": "－－：－－：－－",
-  "en": "",
-  "status": "new",
+  "en": "--:--:--",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0356c0/0356d4"
@@ -679,8 +679,8 @@
   "box": "logic_ui",
   "max": 23,
   "jp": "フリーカーソルモード",
-  "en": "",
-  "status": "new",
+  "en": "Free Cursor Mode",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03c9e4/03c9f8"
@@ -692,8 +692,8 @@
   "box": "logic_ui",
   "max": 7,
   "jp": "選択",
-  "en": "",
-  "status": "new",
+  "en": "Select",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03ca2c/03ca3c",
@@ -706,8 +706,8 @@
   "box": "logic_ui",
   "max": 15,
   "jp": "ズームアウト",
-  "en": "",
-  "status": "new",
+  "en": "Zoom Out",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03ca74/03ca88"
@@ -719,8 +719,8 @@
   "box": "logic_ui",
   "max": 11,
   "jp": "ズームイン",
-  "en": "",
-  "status": "new",
+  "en": "Zoom In",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03cac0/03cad4"
@@ -732,8 +732,8 @@
   "box": "logic_ui",
   "max": 11,
   "jp": "モード変更",
-  "en": "",
-  "status": "new",
+  "en": "Switch Mode",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03cb0c/03cb20",
@@ -748,8 +748,8 @@
   "box": "logic_ui",
   "max": 31,
   "jp": "キーワードスロット選択モード",
-  "en": "",
-  "status": "new",
+  "en": "Keyword Slot Mode",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03cc78/03cc8c"
@@ -761,8 +761,8 @@
   "box": "logic_ui",
   "max": 11,
   "jp": "前の選択へ",
-  "en": "",
-  "status": "new",
+  "en": "Previous",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03cd1c/03cd30",
@@ -775,8 +775,8 @@
   "box": "logic_ui",
   "max": 11,
   "jp": "次の選択へ",
-  "en": "",
-  "status": "new",
+  "en": "Next",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03cd68/03cd7c",
@@ -789,8 +789,8 @@
   "box": "logic_ui",
   "max": 23,
   "jp": "キーワード選択モード",
-  "en": "",
-  "status": "new",
+  "en": "Keyword Select Mode",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03d180/03d194"
@@ -802,8 +802,8 @@
   "box": "logic_ui",
   "max": 11,
   "jp": "選択送り",
-  "en": "",
-  "status": "new",
+  "en": "Scroll",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03d20c/03d220",
@@ -818,8 +818,8 @@
   "box": "logic_ui",
   "max": 11,
   "jp": "解説モード",
-  "en": "",
-  "status": "new",
+  "en": "Description Mode",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03d628/03d63c"
@@ -831,8 +831,8 @@
   "box": "logic_ui",
   "max": 15,
   "jp": "キーワード一覧",
-  "en": "",
-  "status": "new",
+  "en": "Keyword List",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03da54/03da68"
@@ -844,8 +844,8 @@
   "box": "logic_ui",
   "max": 7,
   "jp": "確定",
-  "en": "",
-  "status": "new",
+  "en": "Confirm",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03e258/03e26c"
@@ -857,8 +857,8 @@
   "box": "logic_ui",
   "max": 7,
   "jp": "戻る",
-  "en": "",
-  "status": "new",
+  "en": "Back",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03e2ac/03e2c0"
@@ -884,8 +884,8 @@
   "box": "name_ui",
   "max": 3,
   "jp": "※",
-  "en": "",
-  "status": "new",
+  "en": "*",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:03f3f0/03f3f8"
@@ -1501,8 +1501,8 @@
   "box": "name_tab",
   "max": 7,
   "jp": "かな",
-  "en": "",
-  "status": "new",
+  "en": "Hira",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:083510"
@@ -1514,8 +1514,8 @@
   "box": "name_tab",
   "max": 7,
   "jp": "カナ",
-  "en": "",
-  "status": "new",
+  "en": "Kata",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:083514"
@@ -1527,8 +1527,8 @@
   "box": "name_tab",
   "max": 7,
   "jp": "英数",
-  "en": "",
-  "status": "new",
+  "en": "ABC",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:083518"
@@ -1540,8 +1540,8 @@
   "box": "name_tab",
   "max": 7,
   "jp": "漢字",
-  "en": "",
-  "status": "new",
+  "en": "Kanji",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:08351c"
@@ -1553,8 +1553,8 @@
   "box": "name_ui",
   "max": 3,
   "jp": "＊",
-  "en": "",
-  "status": "new",
+  "en": "*",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:041ba8/041bd4",
@@ -1567,8 +1567,8 @@
   "box": "name_ui",
   "max": 7,
   "jp": "中止",
-  "en": "",
-  "status": "new",
+  "en": "Cancel",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:041eb4/041ec4",
@@ -1581,8 +1581,8 @@
   "box": "name_ui",
   "max": 7,
   "jp": "決定",
-  "en": "",
-  "status": "new",
+  "en": "Done",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:041f38/041f48"
@@ -1594,8 +1594,8 @@
   "box": "name_ui",
   "max": 7,
   "jp": "戻る",
-  "en": "",
-  "status": "new",
+  "en": "Back",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:041f84/041f98",
@@ -1608,8 +1608,8 @@
   "box": "name_ui",
   "max": 7,
   "jp": "削除",
-  "en": "",
-  "status": "new",
+  "en": "Delete",
+  "status": "done",
   "notes": "",
   "refs": [
    "low:041fbc"
@@ -1621,8 +1621,8 @@
   "box": "name_ui",
   "max": 7,
   "jp": "入力",
-  "en": "",
-  "status": "new",
+  "en": "Enter",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:041fec/041ffc"
@@ -1650,8 +1650,8 @@
   "box": "name_ui",
   "max": 7,
   "jp": "初期値",
-  "en": "",
-  "status": "new",
+  "en": "Default",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:042364/042374"
@@ -1676,8 +1676,8 @@
   "box": "name_ui",
   "max": 7,
   "jp": "%s　%s",
-  "en": "",
-  "status": "new",
+  "en": "%s %s",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0432e0/0432e8"
@@ -1689,8 +1689,8 @@
   "box": "menu_heading",
   "max": 11,
   "jp": "タイトル",
-  "en": "",
-  "status": "new",
+  "en": "Title",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:043324/043330"
@@ -1702,8 +1702,8 @@
   "box": "menu_heading",
   "max": 23,
   "jp": "㊤㊥㊦流行り神２㊤㊥㊦",
-  "en": "",
-  "status": "new",
+  "en": "-- Hayarigami 2 --",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:043338/043344"
@@ -1715,8 +1715,8 @@
   "box": "menu_heading",
   "max": 15,
   "jp": "シナリオ選択",
-  "en": "",
-  "status": "new",
+  "en": "Scenarios",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:043364/043370"
@@ -1728,8 +1728,8 @@
   "box": "menu_heading",
   "max": 27,
   "jp": "㊤㊥㊦シナリオ選択中㊤㊥㊦",
-  "en": "",
-  "status": "new",
+  "en": "-- Selecting a Scenario --",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:043378/043384"
@@ -1741,8 +1741,8 @@
   "box": "menu_item",
   "max": 15,
   "jp": "セーブ",
-  "en": "",
-  "status": "new",
+  "en": "Save",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:044640/044644"
@@ -1754,8 +1754,8 @@
   "box": "menu_item",
   "max": 15,
   "jp": "ロード",
-  "en": "",
-  "status": "new",
+  "en": "Load",
+  "status": "done",
   "notes": "",
   "refs": [
    "table:0835b4+24"
@@ -1767,8 +1767,8 @@
   "box": "menu_item",
   "max": 15,
   "jp": "データ削除",
-  "en": "",
-  "status": "new",
+  "en": "Delete Data",
+  "status": "done",
   "notes": "",
   "refs": [
    "table:0835b4+48"
@@ -1780,8 +1780,8 @@
   "box": "menu_item",
   "max": 15,
   "jp": "オプション",
-  "en": "",
-  "status": "new",
+  "en": "Options",
+  "status": "done",
   "notes": "",
   "refs": [
    "table:0835b4+72"
@@ -1793,8 +1793,8 @@
   "box": "menu_item",
   "max": 15,
   "jp": "データベース",
-  "en": "",
-  "status": "new",
+  "en": "Database",
+  "status": "done",
   "notes": "",
   "refs": [
    "table:0835b4+96"
@@ -1806,8 +1806,8 @@
   "box": "menu_item",
   "max": 15,
   "jp": "氏名変更",
-  "en": "",
-  "status": "new",
+  "en": "Change Name",
+  "status": "done",
   "notes": "",
   "refs": [
    "table:0835b4+120"
@@ -1819,8 +1819,8 @@
   "box": "menu_item",
   "max": 15,
   "jp": "推理ロジック",
-  "en": "",
-  "status": "new",
+  "en": "Deduction Logic",
+  "status": "done",
   "notes": "",
   "refs": [
    "table:0835b4+144"
@@ -1832,8 +1832,8 @@
   "box": "menu_item",
   "max": 15,
   "jp": "タイトル画面",
-  "en": "",
-  "status": "new",
+  "en": "Title Screen",
+  "status": "done",
   "notes": "",
   "refs": [
    "table:0835b4+168"
@@ -1845,8 +1845,8 @@
   "box": "menu_item",
   "max": 15,
   "jp": "シナリオ選択",
-  "en": "",
-  "status": "new",
+  "en": "Scenarios",
+  "status": "done",
   "notes": "",
   "refs": [
    "table:0835b4+192"
@@ -1858,8 +1858,8 @@
   "box": "menu_item",
   "max": 15,
   "jp": "戻る",
-  "en": "",
-  "status": "new",
+  "en": "Back",
+  "status": "done",
   "notes": "",
   "refs": [
    "table:0835b4+216"
@@ -1871,8 +1871,8 @@
   "box": "menu_prompt",
   "max": 11,
   "jp": "苗字の変更",
-  "en": "",
-  "status": "new",
+  "en": "Change Surname",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0449d4/0449dc"
@@ -1884,8 +1884,8 @@
   "box": "menu_prompt",
   "max": 7,
   "jp": "風海",
-  "en": "",
-  "status": "new",
+  "en": "Kazami",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0449e8/0449f0"
@@ -1897,8 +1897,8 @@
   "box": "menu_prompt",
   "max": 11,
   "jp": "名前の変更",
-  "en": "",
-  "status": "new",
+  "en": "Change Given Name",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:044a7c/044a84"
@@ -1910,8 +1910,8 @@
   "box": "menu_prompt",
   "max": 7,
   "jp": "純也",
-  "en": "",
-  "status": "new",
+  "en": "Junya",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:044a90/044a98"
@@ -1936,8 +1936,8 @@
   "box": "menu_prompt",
   "max": 23,
   "jp": "㌻でよろしいですか？",
-  "en": "",
-  "status": "new",
+  "en": "[n]Is this name correct?",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:044b7c/044b88"
@@ -1949,8 +1949,8 @@
   "box": "menu_prompt",
   "max": 27,
   "jp": "シナリオ選択画面へ戻ります",
-  "en": "",
-  "status": "new",
+  "en": "Return to the scenario select?",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:044cd4/044cf4",
@@ -1963,8 +1963,8 @@
   "box": "menu_prompt",
   "max": 23,
   "jp": "タイトル画面へ戻ります",
-  "en": "",
-  "status": "new",
+  "en": "Return to the title screen?",
+  "status": "done",
   "notes": "",
   "refs": [
    "low:044d30"
@@ -1976,8 +1976,8 @@
   "box": "database_ui",
   "max": 3,
   "jp": "０",
-  "en": "",
-  "status": "new",
+  "en": "0",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:048454/048464",
@@ -1990,8 +1990,8 @@
   "box": "database_ui",
   "max": 3,
   "jp": "１",
-  "en": "",
-  "status": "new",
+  "en": "1",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04849c/0484ac",
@@ -2004,8 +2004,8 @@
   "box": "database_ui",
   "max": 3,
   "jp": "２",
-  "en": "",
-  "status": "new",
+  "en": "2",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0484e4/0484f4",
@@ -2018,8 +2018,8 @@
   "box": "database_ui",
   "max": 3,
   "jp": "３",
-  "en": "",
-  "status": "new",
+  "en": "3",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04852c/04853c",
@@ -2032,8 +2032,8 @@
   "box": "database_ui",
   "max": 3,
   "jp": "４",
-  "en": "",
-  "status": "new",
+  "en": "4",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:048574/048584",
@@ -2046,8 +2046,8 @@
   "box": "database_ui",
   "max": 3,
   "jp": "５",
-  "en": "",
-  "status": "new",
+  "en": "5",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0485bc/0485cc",
@@ -2060,8 +2060,8 @@
   "box": "database_ui",
   "max": 3,
   "jp": "６",
-  "en": "",
-  "status": "new",
+  "en": "6",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:048604/048614",
@@ -2074,8 +2074,8 @@
   "box": "database_ui",
   "max": 3,
   "jp": "７",
-  "en": "",
-  "status": "new",
+  "en": "7",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04864c/04865c",
@@ -2088,8 +2088,8 @@
   "box": "database_ui",
   "max": 3,
   "jp": "８",
-  "en": "",
-  "status": "new",
+  "en": "8",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:048694/0486a4",
@@ -2102,8 +2102,8 @@
   "box": "database_ui",
   "max": 3,
   "jp": "９",
-  "en": "",
-  "status": "new",
+  "en": "9",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0486dc/0486ec",
@@ -2116,8 +2116,8 @@
   "box": "database_ui",
   "max": 11,
   "jp": "Ｆｉｌｅ",
-  "en": "",
-  "status": "new",
+  "en": "File",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:048794/0487a8"
@@ -2129,8 +2129,8 @@
   "box": "database_ui",
   "max": 7,
   "jp": "Ｎｏ．",
-  "en": "",
-  "status": "new",
+  "en": "No.",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0487c0/0487d4"
@@ -2142,8 +2142,8 @@
   "box": "database_ui",
   "max": 7,
   "jp": "不明",
-  "en": "",
-  "status": "new",
+  "en": "Unknown",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:048898/0488ac"
@@ -2155,8 +2155,8 @@
   "box": "database_ui",
   "max": 7,
   "jp": "未取得",
-  "en": "",
-  "status": "new",
+  "en": "Not Found",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0488c4/0488dc"
@@ -2168,8 +2168,8 @@
   "box": "shortcut",
   "max": 7,
   "jp": "セーブ",
-  "en": "",
-  "status": "new",
+  "en": "Save",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:083a48"
@@ -2181,8 +2181,8 @@
   "box": "shortcut",
   "max": 7,
   "jp": "ロード",
-  "en": "",
-  "status": "new",
+  "en": "Load",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:083a4c"
@@ -2194,8 +2194,8 @@
   "box": "shortcut",
   "max": 11,
   "jp": "データ削除",
-  "en": "",
-  "status": "new",
+  "en": "Delete Data",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:083a50"
@@ -2207,8 +2207,8 @@
   "box": "shortcut",
   "max": 15,
   "jp": "データベース",
-  "en": "",
-  "status": "new",
+  "en": "Database",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:083a54"
@@ -2220,8 +2220,8 @@
   "box": "shortcut",
   "max": 15,
   "jp": "推理ロジック",
-  "en": "",
-  "status": "new",
+  "en": "Deduction Logic",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:083a58"
@@ -2233,8 +2233,8 @@
   "box": "shortcut",
   "max": 15,
   "jp": "オートスキップ",
-  "en": "",
-  "status": "new",
+  "en": "Auto Skip",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:083a5c"
@@ -2246,8 +2246,8 @@
   "box": "shortcut",
   "max": 15,
   "jp": "オートプレイ",
-  "en": "",
-  "status": "new",
+  "en": "Auto Play",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:083a60"
@@ -2259,8 +2259,8 @@
   "box": "shortcut",
   "max": 11,
   "jp": "バックログ",
-  "en": "",
-  "status": "new",
+  "en": "Backlog",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:083a64"
@@ -2272,8 +2272,8 @@
   "box": "shortcut",
   "max": 19,
   "jp": "メッセージパネル",
-  "en": "",
-  "status": "new",
+  "en": "Hide Text",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:083a68"
@@ -2285,8 +2285,8 @@
   "box": "shortcut",
   "max": 11,
   "jp": "分岐ツリー",
-  "en": "",
-  "status": "new",
+  "en": "Story Tree",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:083a6c"
@@ -2298,8 +2298,8 @@
   "box": "shortcut",
   "max": 15,
   "jp": "次の選択肢へ",
-  "en": "",
-  "status": "new",
+  "en": "Next Choice",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:083a70"
@@ -2311,8 +2311,8 @@
   "box": "coordinates",
   "max": 3,
   "jp": "０",
-  "en": "",
-  "status": "new",
+  "en": "0",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a140/04a14c"
@@ -2324,8 +2324,8 @@
   "box": "coordinates",
   "max": 3,
   "jp": "１",
-  "en": "",
-  "status": "new",
+  "en": "1",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a164/04a170"
@@ -2337,8 +2337,8 @@
   "box": "coordinates",
   "max": 3,
   "jp": "２",
-  "en": "",
-  "status": "new",
+  "en": "2",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a188/04a194"
@@ -2350,8 +2350,8 @@
   "box": "coordinates",
   "max": 3,
   "jp": "３",
-  "en": "",
-  "status": "new",
+  "en": "3",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a1ac/04a1b8"
@@ -2363,8 +2363,8 @@
   "box": "coordinates",
   "max": 3,
   "jp": "４",
-  "en": "",
-  "status": "new",
+  "en": "4",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a1d0/04a1dc"
@@ -2376,8 +2376,8 @@
   "box": "coordinates",
   "max": 3,
   "jp": "５",
-  "en": "",
-  "status": "new",
+  "en": "5",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a1f4/04a200"
@@ -2389,8 +2389,8 @@
   "box": "coordinates",
   "max": 3,
   "jp": "６",
-  "en": "",
-  "status": "new",
+  "en": "6",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a218/04a224"
@@ -2402,8 +2402,8 @@
   "box": "coordinates",
   "max": 3,
   "jp": "７",
-  "en": "",
-  "status": "new",
+  "en": "7",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a23c/04a248"
@@ -2415,8 +2415,8 @@
   "box": "coordinates",
   "max": 3,
   "jp": "８",
-  "en": "",
-  "status": "new",
+  "en": "8",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a260/04a26c"
@@ -2428,8 +2428,8 @@
   "box": "coordinates",
   "max": 3,
   "jp": "９",
-  "en": "",
-  "status": "new",
+  "en": "9",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a284/04a290"
@@ -2441,8 +2441,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "１０",
-  "en": "",
-  "status": "new",
+  "en": "10",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a2a8/04a2b4"
@@ -2454,8 +2454,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "１１",
-  "en": "",
-  "status": "new",
+  "en": "11",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a2cc/04a2d8"
@@ -2467,8 +2467,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "１２",
-  "en": "",
-  "status": "new",
+  "en": "12",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a2f0/04a2fc"
@@ -2480,8 +2480,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "１３",
-  "en": "",
-  "status": "new",
+  "en": "13",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a314/04a320"
@@ -2493,8 +2493,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "１４",
-  "en": "",
-  "status": "new",
+  "en": "14",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a338/04a344"
@@ -2506,8 +2506,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "１５",
-  "en": "",
-  "status": "new",
+  "en": "15",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a35c/04a368"
@@ -2519,8 +2519,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "１６",
-  "en": "",
-  "status": "new",
+  "en": "16",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a380/04a38c"
@@ -2532,8 +2532,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "１７",
-  "en": "",
-  "status": "new",
+  "en": "17",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a3a4/04a3b0"
@@ -2545,8 +2545,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "１８",
-  "en": "",
-  "status": "new",
+  "en": "18",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a3c8/04a3d4"
@@ -2558,8 +2558,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "１９",
-  "en": "",
-  "status": "new",
+  "en": "19",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a3ec/04a3f8"
@@ -2571,8 +2571,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "２０",
-  "en": "",
-  "status": "new",
+  "en": "20",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a410/04a41c"
@@ -2584,8 +2584,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "２１",
-  "en": "",
-  "status": "new",
+  "en": "21",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a434/04a440"
@@ -2597,8 +2597,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "２２",
-  "en": "",
-  "status": "new",
+  "en": "22",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a458/04a464"
@@ -2610,8 +2610,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "２３",
-  "en": "",
-  "status": "new",
+  "en": "23",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a47c/04a488"
@@ -2623,8 +2623,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "２４",
-  "en": "",
-  "status": "new",
+  "en": "24",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a4a0/04a4ac"
@@ -2636,8 +2636,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "２５",
-  "en": "",
-  "status": "new",
+  "en": "25",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a4c4/04a4d0"
@@ -2649,8 +2649,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "２６",
-  "en": "",
-  "status": "new",
+  "en": "26",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a4e8/04a4f4"
@@ -2662,8 +2662,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "２７",
-  "en": "",
-  "status": "new",
+  "en": "27",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a50c/04a518"
@@ -2675,8 +2675,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "２８",
-  "en": "",
-  "status": "new",
+  "en": "28",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a530/04a53c"
@@ -2688,8 +2688,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "２９",
-  "en": "",
-  "status": "new",
+  "en": "29",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a554/04a560"
@@ -2701,8 +2701,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "３０",
-  "en": "",
-  "status": "new",
+  "en": "30",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a578/04a584"
@@ -2714,8 +2714,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "３１",
-  "en": "",
-  "status": "new",
+  "en": "31",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a59c/04a5a8"
@@ -2727,8 +2727,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "３２",
-  "en": "",
-  "status": "new",
+  "en": "32",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a5c0/04a5cc"
@@ -2740,8 +2740,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "Ｘ座標",
-  "en": "",
-  "status": "new",
+  "en": "X",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a67c/04a694"
@@ -2753,8 +2753,8 @@
   "box": "coordinates",
   "max": 7,
   "jp": "Ｙ座標",
-  "en": "",
-  "status": "new",
+  "en": "Y",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a6b0/04a6bc"
@@ -2766,8 +2766,8 @@
   "box": "coordinates",
   "max": 3,
   "jp": "－",
-  "en": "",
-  "status": "new",
+  "en": "-",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a6dc/04a6ec",
@@ -2780,8 +2780,8 @@
   "box": "coordinates",
   "max": 3,
   "jp": "±",
-  "en": "",
-  "status": "new",
+  "en": "0",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:04a714/04a724",
@@ -2794,8 +2794,8 @@
   "box": "savedata",
   "max": 39,
   "jp": "流行り神２ＰＯＲＴＡＢＬＥ",
-  "en": "",
-  "status": "new",
+  "en": "Hayarigami 2 Portable",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:084790"
@@ -2807,8 +2807,8 @@
   "box": "savedata",
   "max": 35,
   "jp": "既読率 %d％　取得率 %d％",
-  "en": "",
-  "status": "new",
+  "en": "Read %d%%, found %d%%",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:0847b8"
@@ -2820,8 +2820,8 @@
   "box": "savedata",
   "max": 163,
   "jp": "システムデータに保存される情報は、[lf]オプション設定、データベース取得率、[lf]既読率、その他共通フラグになります。[lf]",
-  "en": "",
-  "status": "new",
+  "en": "The system data holds the options,[lf]the database entries found, how much[lf]has been read, and other shared flags.[lf]",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:084860"
@@ -2833,8 +2833,8 @@
   "box": "save_dialog",
   "max": 47,
   "jp": "メモリースティック㌣が差し込まれていません。",
-  "en": "",
-  "status": "new",
+  "en": "No Memory Stick is inserted.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d2e8"
@@ -2846,8 +2846,8 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "本タイトルのデータをセーブするには、",
-  "en": "",
-  "status": "new",
+  "en": "To save this game's data,",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d2ec",
@@ -2860,8 +2860,8 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "５７６ＫＢ以上の空き容量が必要です。",
-  "en": "",
-  "status": "new",
+  "en": "at least 576 KB of free space is needed.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d2f0"
@@ -2873,8 +2873,8 @@
   "box": "save_dialog",
   "max": 31,
   "jp": "このままゲームを開始しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Start the game anyway?",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d2f4",
@@ -2887,8 +2887,8 @@
   "box": "save_dialog",
   "max": 47,
   "jp": "メモリースティック㌣の空き容量が足りません。",
-  "en": "",
-  "status": "new",
+  "en": "Not enough free space on the Memory Stick.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d2f8"
@@ -2900,8 +2900,8 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "あと%sＫＢ以上の空き容量が必要です。",
-  "en": "",
-  "status": "new",
+  "en": "at least %s KB more free space is needed.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d300"
@@ -2913,8 +2913,8 @@
   "box": "save_dialog",
   "max": 27,
   "jp": "他のデータを削除しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Delete other data?",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d304"
@@ -2926,8 +2926,8 @@
   "box": "save_dialog",
   "max": 27,
   "jp": "メモリースティック㌣内の",
-  "en": "",
-  "status": "new",
+  "en": "The system data on the Memory Stick",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d308"
@@ -2939,8 +2939,8 @@
   "box": "save_dialog",
   "max": 31,
   "jp": "システムデータが壊れてた為、",
-  "en": "",
-  "status": "new",
+  "en": "is damaged.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d30c"
@@ -2952,8 +2952,8 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "システムデータの読み込みに失敗しました",
-  "en": "",
-  "status": "new",
+  "en": "The system data could not be loaded.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d310",
@@ -2966,8 +2966,8 @@
   "box": "save_dialog",
   "max": 35,
   "jp": "メモリースティック㌣を認識中です",
-  "en": "",
-  "status": "new",
+  "en": "Detecting the Memory Stick.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d318"
@@ -2979,8 +2979,8 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "メモリースティック㌣をチェック中です",
-  "en": "",
-  "status": "new",
+  "en": "Checking the Memory Stick.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d31c"
@@ -2992,8 +2992,8 @@
   "box": "save_dialog",
   "max": 23,
   "jp": "セーブを実行しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Save your progress?",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d320"
@@ -3005,8 +3005,8 @@
   "box": "save_dialog",
   "max": 31,
   "jp": "上書きセーブを実行しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Overwrite this save?",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d324"
@@ -3018,8 +3018,8 @@
   "box": "save_dialog",
   "max": 23,
   "jp": "ロードを実行しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Load this data?",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d328",
@@ -3032,8 +3032,8 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "　　　　システムデータをセーブ中です",
-  "en": "",
-  "status": "new",
+  "en": "        Saving the system data.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d32c"
@@ -3045,8 +3045,8 @@
   "box": "save_dialog",
   "max": 51,
   "jp": "メモリースティック㌣の抜き差しを行わないで下さい",
-  "en": "",
-  "status": "new",
+  "en": "Do not insert or remove the Memory Stick.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d330",
@@ -3061,8 +3061,8 @@
   "box": "save_dialog",
   "max": 35,
   "jp": "　　　　プレイデータをセーブ中です",
-  "en": "",
-  "status": "new",
+  "en": "        Saving the play data.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d334"
@@ -3074,8 +3074,8 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "　　　　システムデータをロード中です",
-  "en": "",
-  "status": "new",
+  "en": "        Loading the system data.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d33c"
@@ -3087,8 +3087,8 @@
   "box": "save_dialog",
   "max": 35,
   "jp": "　　　　プレイデータをロード中です",
-  "en": "",
-  "status": "new",
+  "en": "        Loading the play data.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d344"
@@ -3100,8 +3100,8 @@
   "box": "save_dialog",
   "max": 35,
   "jp": "　　　　セーブ処理が終了しました",
-  "en": "",
-  "status": "new",
+  "en": "        Saving is complete.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d34c"
@@ -3113,8 +3113,8 @@
   "box": "save_dialog",
   "max": 47,
   "jp": "　　ボタンもしくは、　　ボタンを押して下さい",
-  "en": "",
-  "status": "new",
+  "en": "     or      button to continue.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d350",
@@ -3127,8 +3127,8 @@
   "box": "save_dialog",
   "max": 35,
   "jp": "　　　　ロード処理が終了しました",
-  "en": "",
-  "status": "new",
+  "en": "        Loading is complete.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d354"
@@ -3140,8 +3140,8 @@
   "box": "save_dialog",
   "max": 27,
   "jp": "プレイデータが壊れてた為、",
-  "en": "",
-  "status": "new",
+  "en": "The play data is damaged.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d35c"
@@ -3153,8 +3153,8 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "プレイデータの読み込みに失敗しました",
-  "en": "",
-  "status": "new",
+  "en": "The play data could not be loaded.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d360"
@@ -3166,8 +3166,8 @@
   "box": "save_dialog",
   "max": 27,
   "jp": "システムデータがありません",
-  "en": "",
-  "status": "new",
+  "en": "There is no system data.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d364",
@@ -3180,8 +3180,8 @@
   "box": "save_dialog",
   "max": 43,
   "jp": "プレイデータのみのロードを実行しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Load only the play data?",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d368"
@@ -3193,8 +3193,8 @@
   "box": "save_dialog",
   "max": 35,
   "jp": "システムデータが破損しているため、",
-  "en": "",
-  "status": "new",
+  "en": "The system data is damaged.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d370"
@@ -3206,8 +3206,8 @@
   "box": "save_dialog",
   "max": 27,
   "jp": "データの削除を行いますか？",
-  "en": "",
-  "status": "new",
+  "en": "Delete this data?",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d374"
@@ -3219,8 +3219,8 @@
   "box": "save_dialog",
   "max": 43,
   "jp": "メモリースティック㌣が差し込まれていません",
-  "en": "",
-  "status": "new",
+  "en": "No Memory Stick is inserted.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d37c"
@@ -3232,8 +3232,8 @@
   "box": "save_dialog",
   "max": 35,
   "jp": "メモリースティック㌣が抜かれました",
-  "en": "",
-  "status": "new",
+  "en": "The Memory Stick was removed.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d380"
@@ -3245,8 +3245,8 @@
   "box": "save_dialog",
   "max": 47,
   "jp": "メモリースティック㌣アクセスエラーが発生した為",
-  "en": "",
-  "status": "new",
+  "en": "A Memory Stick access error occurred.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d384"
@@ -3258,8 +3258,8 @@
   "box": "save_dialog",
   "max": 47,
   "jp": "メモリースティック㌣内のセーブデータの取得に",
-  "en": "",
-  "status": "new",
+  "en": "The save data on the Memory Stick",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d388"
@@ -3271,8 +3271,8 @@
   "box": "save_dialog",
   "max": 27,
   "jp": "　　　　　　㌻失敗しました",
-  "en": "",
-  "status": "new",
+  "en": "      could not be read.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d38c"
@@ -3284,8 +3284,8 @@
   "box": "save_dialog",
   "max": 43,
   "jp": "メモリースティック㌣の空き容量が足りません",
-  "en": "",
-  "status": "new",
+  "en": "Not enough free space on the Memory Stick.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d390",
@@ -3299,8 +3299,8 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "システムデータの作成にあと%sＫＢ以上の",
-  "en": "",
-  "status": "new",
+  "en": "Creating the system data needs %s KB",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d394"
@@ -3312,8 +3312,8 @@
   "box": "save_dialog",
   "max": 19,
   "jp": "空き容量が必要です",
-  "en": "",
-  "status": "new",
+  "en": "or more of additional free space.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d398",
@@ -3326,8 +3326,8 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "プレイデータの作成にあと%sＫＢ以上の",
-  "en": "",
-  "status": "new",
+  "en": "Creating the play data needs %s KB",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3a0"
@@ -3339,8 +3339,8 @@
   "box": "save_dialog",
   "max": 27,
   "jp": "㌻メモリースティック㌣内に",
-  "en": "",
-  "status": "new",
+  "en": " The Memory Stick was checked for",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3a8"
@@ -3352,8 +3352,8 @@
   "box": "save_dialog",
   "max": 35,
   "jp": "『流行り神２ＰＯＲＴＡＢＬＥ』の",
-  "en": "",
-  "status": "new",
+  "en": "'Hayarigami 2 Portable'.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3ac",
@@ -3366,8 +3366,8 @@
   "box": "save_dialog",
   "max": 27,
   "jp": "㌻プレイデータがありません",
-  "en": "",
-  "status": "new",
+  "en": " There is no play data.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3b0"
@@ -3379,8 +3379,8 @@
   "box": "save_dialog",
   "max": 35,
   "jp": "セーブデータの作成に失敗しました",
-  "en": "",
-  "status": "new",
+  "en": "The save data could not be created.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3b4"
@@ -3392,8 +3392,8 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "セーブデータの読み込みに失敗しました",
-  "en": "",
-  "status": "new",
+  "en": "The save data could not be loaded.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3b8"
@@ -3405,8 +3405,8 @@
   "box": "save_dialog",
   "max": 43,
   "jp": "不正なデータのためロード処理を中断します",
-  "en": "",
-  "status": "new",
+  "en": "Invalid data. Loading has been stopped.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3c0"
@@ -3418,8 +3418,8 @@
   "box": "save_dialog",
   "max": 43,
   "jp": "㌻本タイトルのセーブデータを作成するには",
-  "en": "",
-  "status": "new",
+  "en": "To create save data for this game,",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3c8"
@@ -3431,8 +3431,8 @@
   "box": "save_dialog",
   "max": 35,
   "jp": "あと%sＫＢ以上の空き容量が必要です",
-  "en": "",
-  "status": "new",
+  "en": "at least %s KB more free space is needed.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3cc"
@@ -3444,8 +3444,8 @@
   "box": "save_dialog",
   "max": 27,
   "jp": "スリープモードへ移行した為",
-  "en": "",
-  "status": "new",
+  "en": "The PSP went into sleep mode.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3d0"
@@ -3457,8 +3457,8 @@
   "box": "save_dialog",
   "max": 27,
   "jp": "　メモリースティック㌣内に",
-  "en": "",
-  "status": "new",
+  "en": " The Memory Stick was checked for",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3d4"
@@ -3470,8 +3470,8 @@
   "box": "save_dialog",
   "max": 47,
   "jp": "データセーブ処理を中止してもよろしいですか？",
-  "en": "",
-  "status": "new",
+  "en": "Stop saving?",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3e0"
@@ -3483,8 +3483,8 @@
   "box": "save_dialog",
   "max": 47,
   "jp": "データロード処理を中止してもよろしいですか？",
-  "en": "",
-  "status": "new",
+  "en": "Stop loading?",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3e4"
@@ -3496,8 +3496,8 @@
   "box": "save_dialog",
   "max": 35,
   "jp": "システムデータがありませんでした",
-  "en": "",
-  "status": "new",
+  "en": "No system data was found.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3e8"
@@ -3509,8 +3509,8 @@
   "box": "save_dialog",
   "max": 31,
   "jp": "プレイデータがありませんでした",
-  "en": "",
-  "status": "new",
+  "en": "No play data was found.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3ec"
@@ -3522,8 +3522,8 @@
   "box": "save_dialog",
   "max": 43,
   "jp": "メモリースティック㌣がロックされていた為",
-  "en": "",
-  "status": "new",
+  "en": "The Memory Stick was locked.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3f0"
@@ -3535,8 +3535,8 @@
   "box": "save_dialog",
   "max": 23,
   "jp": "ゲームを開始しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Start the game?",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3f8"
@@ -3548,8 +3548,8 @@
   "box": "save_dialog",
   "max": 43,
   "jp": "データ削除処理を中止してもよろしいですか？",
-  "en": "",
-  "status": "new",
+  "en": "Stop deleting the data?",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d3fc"
@@ -3561,8 +3561,8 @@
   "box": "save_dialog",
   "max": 31,
   "jp": "スリープモードへ移行した為、",
-  "en": "",
-  "status": "new",
+  "en": "The PSP went into sleep mode.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d400"
@@ -3574,8 +3574,8 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "データ削除処理が強制終了されました。",
-  "en": "",
-  "status": "new",
+  "en": "Deleting the data was cut short.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d404"
@@ -3587,8 +3587,8 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "データ削除中にエラーが発生しました。",
-  "en": "",
-  "status": "new",
+  "en": "An error occurred while deleting the data.",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d408"
@@ -3600,8 +3600,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "未",
-  "en": "",
-  "status": "new",
+  "en": "Not Yet",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d410"
@@ -3613,8 +3613,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "意",
-  "en": "",
-  "status": "new",
+  "en": "Will",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d414"
@@ -3626,8 +3626,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "緊",
-  "en": "",
-  "status": "new",
+  "en": "Tension",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d418"
@@ -3639,8 +3639,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "常",
-  "en": "",
-  "status": "new",
+  "en": "Every Day",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d41c"
@@ -3652,8 +3652,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "迫",
-  "en": "",
-  "status": "new",
+  "en": "Closing In",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d420"
@@ -3665,8 +3665,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "理",
-  "en": "",
-  "status": "new",
+  "en": "Reason",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d424"
@@ -3678,8 +3678,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "捜",
-  "en": "",
-  "status": "new",
+  "en": "Search",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d428"
@@ -3691,8 +3691,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "潜",
-  "en": "",
-  "status": "new",
+  "en": "Lurking",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d42c"
@@ -3704,8 +3704,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "暗",
-  "en": "",
-  "status": "new",
+  "en": "Darkness",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d430"
@@ -3717,8 +3717,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "哀",
-  "en": "",
-  "status": "new",
+  "en": "Grief",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d434"
@@ -3730,8 +3730,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "陽",
-  "en": "",
-  "status": "new",
+  "en": "Sunlight",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d438"
@@ -3743,8 +3743,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "時",
-  "en": "",
-  "status": "new",
+  "en": "Time",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d43c"
@@ -3756,8 +3756,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "始",
-  "en": "",
-  "status": "new",
+  "en": "Beginning",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d440"
@@ -3769,8 +3769,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "逢",
-  "en": "",
-  "status": "new",
+  "en": "Meeting",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d444"
@@ -3782,8 +3782,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "悲",
-  "en": "",
-  "status": "new",
+  "en": "Sorrow",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d448"
@@ -3795,8 +3795,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "儀",
-  "en": "",
-  "status": "new",
+  "en": "Ritual",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d44c"
@@ -3808,8 +3808,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "静",
-  "en": "",
-  "status": "new",
+  "en": "Quiet",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d450"
@@ -3821,8 +3821,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "呪",
-  "en": "",
-  "status": "new",
+  "en": "Curse",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d454"
@@ -3834,8 +3834,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "蠢",
-  "en": "",
-  "status": "new",
+  "en": "Squirming",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d458"
@@ -3847,8 +3847,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "怪",
-  "en": "",
-  "status": "new",
+  "en": "Mystery",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d45c"
@@ -3860,8 +3860,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "除",
-  "en": "",
-  "status": "new",
+  "en": "Exorcism",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d460"
@@ -3873,8 +3873,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "陰",
-  "en": "",
-  "status": "new",
+  "en": "Shade",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d464"
@@ -3886,8 +3886,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "闇",
-  "en": "",
-  "status": "new",
+  "en": "Pitch Dark",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d468"
@@ -3899,8 +3899,8 @@
   "box": "sound_title",
   "max": 3,
   "jp": "扉",
-  "en": "",
-  "status": "new",
+  "en": "The Door",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d46c"
@@ -3912,8 +3912,8 @@
   "box": "sound_title",
   "max": 15,
   "jp": "Ｐｈａｎｔｏｍ",
-  "en": "",
-  "status": "new",
+  "en": "Phantom",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d470"
@@ -3925,8 +3925,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "逢魔",
-  "en": "",
-  "status": "new",
+  "en": "Hour of Demons",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d474"
@@ -3938,8 +3938,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "渦紋",
-  "en": "",
-  "status": "new",
+  "en": "Whorl",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d478"
@@ -3951,8 +3951,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "深淵",
-  "en": "",
-  "status": "new",
+  "en": "Abyss",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d47c"
@@ -3964,8 +3964,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "入境",
-  "en": "",
-  "status": "new",
+  "en": "The Threshold",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d480"
@@ -3977,8 +3977,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "邪道",
-  "en": "",
-  "status": "new",
+  "en": "Evil Path",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d484"
@@ -3990,8 +3990,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "静謐",
-  "en": "",
-  "status": "new",
+  "en": "Serenity",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d488"
@@ -4003,8 +4003,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "死書",
-  "en": "",
-  "status": "new",
+  "en": "Book of Death",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d48c"
@@ -4016,8 +4016,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "気配",
-  "en": "",
-  "status": "new",
+  "en": "Presence",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d490"
@@ -4029,8 +4029,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "惨劇",
-  "en": "",
-  "status": "new",
+  "en": "Tragedy",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d494"
@@ -4042,8 +4042,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "咆哮",
-  "en": "",
-  "status": "new",
+  "en": "Roar",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d498"
@@ -4055,8 +4055,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "流転",
-  "en": "",
-  "status": "new",
+  "en": "Flux",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d49c"
@@ -4068,8 +4068,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "面妖",
-  "en": "",
-  "status": "new",
+  "en": "Uncanny",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4a0"
@@ -4081,8 +4081,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "悲喜",
-  "en": "",
-  "status": "new",
+  "en": "Joy and Sorrow",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4a4"
@@ -4094,8 +4094,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "喪失",
-  "en": "",
-  "status": "new",
+  "en": "Loss",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4a8"
@@ -4107,8 +4107,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "盛宴",
-  "en": "",
-  "status": "new",
+  "en": "Grand Feast",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4ac"
@@ -4120,8 +4120,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "郷愁",
-  "en": "",
-  "status": "new",
+  "en": "Nostalgia",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4b0"
@@ -4133,8 +4133,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "忘我",
-  "en": "",
-  "status": "new",
+  "en": "Trance",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4b4"
@@ -4146,8 +4146,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "妄信",
-  "en": "",
-  "status": "new",
+  "en": "Blind Faith",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4b8"
@@ -4159,8 +4159,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "濫㌃",
-  "en": "",
-  "status": "new",
+  "en": "Origin",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4bc"
@@ -4172,8 +4172,8 @@
   "box": "sound_title",
   "max": 7,
   "jp": "終焉",
-  "en": "",
-  "status": "new",
+  "en": "The End",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4c0"
@@ -4185,8 +4185,8 @@
   "box": "sound_title",
   "max": 23,
   "jp": "聴いｔｅハ逝ケなイ唄",
-  "en": "",
-  "status": "new",
+  "en": "Do NoT LisTEn",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4c4"
@@ -4198,8 +4198,8 @@
   "box": "sound_title",
   "max": 11,
   "jp": "？？？？",
-  "en": "",
-  "status": "new",
+  "en": "????",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4c8"
@@ -4211,8 +4211,8 @@
   "box": "sound_title",
   "max": 11,
   "jp": "㊤㊥㊥㊥㊦",
-  "en": "",
-  "status": "new",
+  "en": "--",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4cc"
@@ -4224,8 +4224,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第零話㌻Ｄランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Episode 0: Rank D+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4d0"
@@ -4237,8 +4237,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第零話㌻Ｂランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Episode 0: Rank B+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4d4"
@@ -4250,8 +4250,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第零話㌻Ａランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Episode 0: Rank A+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4d8"
@@ -4263,8 +4263,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第零話㌻Ｓランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Episode 0: Rank S",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4dc"
@@ -4276,8 +4276,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第零話㌻既読率１００％",
-  "en": "",
-  "status": "new",
+  "en": "Episode 0: 100% Read",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4e0"
@@ -4289,8 +4289,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第一話㌻Ｄランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Episode 1: Rank D+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4e4"
@@ -4302,8 +4302,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第一話㌻Ｂランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Episode 1: Rank B+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4e8"
@@ -4315,8 +4315,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第一話㌻Ａランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Episode 1: Rank A+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4ec"
@@ -4328,8 +4328,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第一話㌻Ｓランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Episode 1: Rank S",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4f0"
@@ -4341,8 +4341,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第一話㌻既読率１００％",
-  "en": "",
-  "status": "new",
+  "en": "Episode 1: 100% Read",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4f4"
@@ -4354,8 +4354,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第二話㌻Ｄランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Episode 2: Rank D+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4f8"
@@ -4367,8 +4367,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第二話㌻Ｂランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Episode 2: Rank B+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d4fc"
@@ -4380,8 +4380,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第二話㌻Ａランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Episode 2: Rank A+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d500"
@@ -4393,8 +4393,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第二話㌻Ｓランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Episode 2: Rank S",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d504"
@@ -4406,8 +4406,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "第二話㌻既読率１００％",
-  "en": "",
-  "status": "new",
+  "en": "Episode 2: 100% Read",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d508"
@@ -4419,8 +4419,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "最終話㌻Ｄランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Final Episode: Rank D+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d50c"
@@ -4432,8 +4432,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "最終話㌻Ｂランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Final Episode: Rank B+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d510"
@@ -4445,8 +4445,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "最終話㌻Ａランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Final Episode: Rank A+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d514"
@@ -4458,8 +4458,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "最終話㌻Ｓランク以上",
-  "en": "",
-  "status": "new",
+  "en": "Final Episode: Rank S",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d518"
@@ -4471,8 +4471,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "最終話㌻既読率１００％",
-  "en": "",
-  "status": "new",
+  "en": "Final Episode: 100% Read",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d51c"
@@ -4484,8 +4484,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "総合既読率７０％以上",
-  "en": "",
-  "status": "new",
+  "en": "Total Read: 70%+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d520"
@@ -4497,8 +4497,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "総合既読率７５％以上",
-  "en": "",
-  "status": "new",
+  "en": "Total Read: 75%+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d524"
@@ -4510,8 +4510,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "総合既読率８０％以上",
-  "en": "",
-  "status": "new",
+  "en": "Total Read: 80%+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d528"
@@ -4523,8 +4523,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "総合既読率８５％以上",
-  "en": "",
-  "status": "new",
+  "en": "Total Read: 85%+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d52c"
@@ -4536,8 +4536,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "総合既読率９０％以上",
-  "en": "",
-  "status": "new",
+  "en": "Total Read: 90%+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d530"
@@ -4549,8 +4549,8 @@
   "box": "sound_unlock",
   "max": 23,
   "jp": "総合既読率９５％以上",
-  "en": "",
-  "status": "new",
+  "en": "Total Read: 95%+",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d534"
@@ -4562,8 +4562,8 @@
   "box": "sound_unlock",
   "max": 19,
   "jp": "総合既読率１００％",
-  "en": "",
-  "status": "new",
+  "en": "Total Read: 100%",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d538"
@@ -4575,8 +4575,8 @@
   "box": "sound_ui",
   "max": 27,
   "jp": "退出してもよろしいですか？",
-  "en": "",
-  "status": "new",
+  "en": "Leave this screen?",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d53c"
@@ -4588,8 +4588,8 @@
   "box": "sound_ui",
   "max": 7,
   "jp": "挿入歌",
-  "en": "",
-  "status": "new",
+  "en": "Insert Song",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d540"
@@ -4601,8 +4601,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：３２",
-  "en": "",
-  "status": "new",
+  "en": "1:32",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d6e0"
@@ -4614,8 +4614,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：５５",
-  "en": "",
-  "status": "new",
+  "en": "1:55",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d6e4",
@@ -4628,8 +4628,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：３３",
-  "en": "",
-  "status": "new",
+  "en": "1:33",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d6e8"
@@ -4641,8 +4641,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：４５",
-  "en": "",
-  "status": "new",
+  "en": "1:45",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d6ec"
@@ -4654,8 +4654,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：５３",
-  "en": "",
-  "status": "new",
+  "en": "1:53",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d6f0",
@@ -4668,8 +4668,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "２：１９",
-  "en": "",
-  "status": "new",
+  "en": "2:19",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d6f4",
@@ -4682,8 +4682,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：４６",
-  "en": "",
-  "status": "new",
+  "en": "1:46",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d6f8"
@@ -4695,8 +4695,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：２３",
-  "en": "",
-  "status": "new",
+  "en": "1:23",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d6fc"
@@ -4708,8 +4708,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：３０",
-  "en": "",
-  "status": "new",
+  "en": "1:30",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d700",
@@ -4723,8 +4723,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：２９",
-  "en": "",
-  "status": "new",
+  "en": "1:29",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d704"
@@ -4736,8 +4736,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：３９",
-  "en": "",
-  "status": "new",
+  "en": "1:39",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d708"
@@ -4749,8 +4749,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：５０",
-  "en": "",
-  "status": "new",
+  "en": "1:50",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d70c"
@@ -4762,8 +4762,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：３６",
-  "en": "",
-  "status": "new",
+  "en": "1:36",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d714"
@@ -4775,8 +4775,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "２：０２",
-  "en": "",
-  "status": "new",
+  "en": "2:02",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d718",
@@ -4789,8 +4789,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：３５",
-  "en": "",
-  "status": "new",
+  "en": "1:35",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d71c"
@@ -4802,8 +4802,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：１４",
-  "en": "",
-  "status": "new",
+  "en": "1:14",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d724"
@@ -4815,8 +4815,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "２：０９",
-  "en": "",
-  "status": "new",
+  "en": "2:09",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d72c",
@@ -4829,8 +4829,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：４９",
-  "en": "",
-  "status": "new",
+  "en": "1:49",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d730"
@@ -4842,8 +4842,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "３：０６",
-  "en": "",
-  "status": "new",
+  "en": "3:06",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d734"
@@ -4855,8 +4855,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：１３",
-  "en": "",
-  "status": "new",
+  "en": "1:13",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d738"
@@ -4868,8 +4868,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "２：１１",
-  "en": "",
-  "status": "new",
+  "en": "2:11",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d73c"
@@ -4881,8 +4881,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "５：２１",
-  "en": "",
-  "status": "new",
+  "en": "5:21",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d740"
@@ -4894,8 +4894,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "２：２３",
-  "en": "",
-  "status": "new",
+  "en": "2:23",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d744"
@@ -4907,8 +4907,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：３１",
-  "en": "",
-  "status": "new",
+  "en": "1:31",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d748",
@@ -4921,8 +4921,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：１９",
-  "en": "",
-  "status": "new",
+  "en": "1:19",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d750"
@@ -4934,8 +4934,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "２：１４",
-  "en": "",
-  "status": "new",
+  "en": "2:14",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d758",
@@ -4948,8 +4948,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "２：３１",
-  "en": "",
-  "status": "new",
+  "en": "2:31",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d75c"
@@ -4961,8 +4961,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "２：４０",
-  "en": "",
-  "status": "new",
+  "en": "2:40",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d760"
@@ -4974,8 +4974,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "２：５３",
-  "en": "",
-  "status": "new",
+  "en": "2:53",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d764"
@@ -4987,8 +4987,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：２６",
-  "en": "",
-  "status": "new",
+  "en": "1:26",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d768"
@@ -5000,8 +5000,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "２：４９",
-  "en": "",
-  "status": "new",
+  "en": "2:49",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d778"
@@ -5013,8 +5013,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "２：２８",
-  "en": "",
-  "status": "new",
+  "en": "2:28",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d77c"
@@ -5026,8 +5026,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "１：１８",
-  "en": "",
-  "status": "new",
+  "en": "1:18",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d780"
@@ -5039,8 +5039,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "３：０２",
-  "en": "",
-  "status": "new",
+  "en": "3:02",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d788"
@@ -5052,8 +5052,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "２：３４",
-  "en": "",
-  "status": "new",
+  "en": "2:34",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d78c"
@@ -5065,8 +5065,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "４：５１",
-  "en": "",
-  "status": "new",
+  "en": "4:51",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d790"
@@ -5078,8 +5078,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "５：１５",
-  "en": "",
-  "status": "new",
+  "en": "5:15",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d794"
@@ -5091,8 +5091,8 @@
   "box": "sound_time",
   "max": 11,
   "jp": "－：－－",
-  "en": "",
-  "status": "new",
+  "en": "-:--",
+  "status": "done",
   "notes": "",
   "refs": [
    "ptr:07d798"
@@ -5104,8 +5104,8 @@
   "box": "sound_time",
   "max": 3,
   "jp": "：",
-  "en": "",
-  "status": "new",
+  "en": ":",
+  "status": "done",
   "notes": "",
   "refs": [
    "pair:0730c8/0730d4"
