@@ -1249,7 +1249,7 @@
   "label": 53001,
   "msg": "3847ec",
   "jp": "「駄目よ㊤㊥㊦！　私達以外の人間に、[n][c:089c:8080800000000700]情報を漏らすわけにはいきません」[w]「ですが……」[p]",
-  "en": "\"No, we can't--! We must not [c:089c:8080800000000700]leak information to anyone but ourselves.\"[w]\"But, ma'am...\"[p]",
+  "en": "\"No, we can't--! We must not [c:089c:8080800000000700]let any information leak to anyone else.\"[w]\"But, ma'am...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -1315,7 +1315,7 @@
   "label": 53101,
   "msg": "384cb4",
   "jp": "ひょっとしたら、この捜査で自分の能力を見極め、[n]引き上げようとしてくれているのかもしれない。[w]となると、この場を見事に乗り切り、[n]ぜひ管理官のお眼鏡に叶わなければ！[p]",
-  "en": "Perhaps she was using this investigation to gauge my abilities, with a view to raising me up.[w]If so, I absolutely had to get through this situation in fine style and live up to the Superintendent's expectations![p]",
+  "en": "Perhaps she was using this investigation to gauge my abilities, with a view to recommending me for promotion.[w]If so, I absolutely had to get through this situation in fine style and live up to the Superintendent's expectations![p]",
   "status": "done",
   "notes": ""
  },
@@ -1557,7 +1557,7 @@
   "label": 53102,
   "msg": "385a48",
   "jp": "「小暮刑事。無理と言っても、[n]このまま立ち尽くしていては見つかるだけよ？」[w]そ、それもそうだ。[p]",
-  "en": "\"Detective Kogure. You may say it's impossible, but if we just stand here like this, we'll only be found, won't we?\"[w]Th-That was true enough.[p]",
+  "en": "\"Detective Kogure. You may say it's impossible, but if we just stay here like this, we'll only be found, won't we?\"[w]Th-That was true enough.[p]",
   "status": "done",
   "notes": ""
  },
@@ -1612,7 +1612,7 @@
   "label": 53102,
   "msg": "385d08",
   "jp": "御園管理官の肩を押し、[n]壁の裂け目に入り込むよう促すと、[n]自分も懐中電灯を消してその側にもぐりこむ。[p]",
-  "en": "I pushed Superintendent Misono by the shoulder, urging her into the crack in the wall. Then I turned off my flashlight and squeezed in beside her.[p]",
+  "en": "I pushed Superintendent Misono by the shoulder, urging her farther into the crack in the wall. Then I turned off my flashlight and squeezed in beside her.[p]",
   "status": "done",
   "notes": ""
  },
@@ -2085,7 +2085,7 @@
   "label": 53301,
   "msg": "387a48",
   "jp": "エレベーターの扉がゆっくりと閉まる。[w][c:038d:18018000]その扉の隙間から、糊のきいたスーツには[n]不似合いなどんよりした目が[n][c:0193:8080800000000300]こちらを見ていたが、すぐに見えなくなった。[p]",
-  "en": "The elevator doors slowly closed.[w][c:038d:18018000]Through the gap between them, a pair of dull, leaden eyes, ill-suited to that starched suit, [c:0193:8080800000000300]were looking at me. But they were soon lost from sight.[p]",
+  "en": "The elevator doors slowly closed.[w][c:038d:18018000]Through the narrowing gap, a pair of dull, leaden eyes, so at odds with that starched outfit, [c:0193:8080800000000300]were looking at me. But they were soon lost from sight.[p]",
   "status": "done",
   "notes": ""
  },
@@ -2140,7 +2140,7 @@
   "label": 53302,
   "msg": "387f28",
   "jp": "自分は会釈して先に降りた。[w][c:0193:808080801e000000][c:0193:000000001e000300][wait:30]その鼻先で、エレベーターの扉が閉まる。[p]",
-  "en": "I gave her a slight bow and got off first.[w][c:0193:808080801e000000][c:0193:000000001e000300][wait:30]Right before my nose, the elevator doors closed.[p]",
+  "en": "I gave her a slight bow and got off first.[w][c:0193:808080801e000000][c:0193:000000001e000300][wait:30]The elevator doors closed right in front of her nose.[p]",
   "status": "done",
   "notes": ""
  },
@@ -2723,7 +2723,7 @@
   "label": 56801,
   "msg": "38a354",
   "jp": "自分は敬礼すると、部屋の捜索にかかった。[w]また昨日と同じセリフだったが、[n]自分も素直に従うことにする。[p]",
-  "en": "I saluted and set about searching the room.[w]They were the same words as yesterday's, but I too would follow them obediently.[p]",
+  "en": "I saluted and set about searching the room.[w]Her words were the same as yesterday's, and once again I would simply obey them.[p]",
   "status": "done",
   "notes": ""
  },
@@ -2888,7 +2888,7 @@
   "label": 53901,
   "msg": "38ade4",
   "jp": "しかし結果は昨日と変わらず、[n]どこを調べても痕跡の[rb:かけら]欠片[/rb]すら見当たらない。[p]",
-  "en": "The results, however, were no different from the day before. Wherever we searched, there was not so much as a scrap of a trace.[p]",
+  "en": "The results, however, were no different from the day before. Wherever we searched, there was not the slightest trace to be found.[p]",
   "status": "done",
   "notes": ""
  },
@@ -3471,7 +3471,7 @@
   "label": 54002,
   "msg": "38cf58",
   "jp": "「若い頃は随分悩んだものなんです、[n]私は何をする為に、[n]こんな自分に生まれてきたんだろうって」[p]",
-  "en": "\"When I was younger, it troubled me terribly. What had I been born like this to do?\"[p]",
+  "en": "\"When I was younger, it troubled me terribly. What was I born to do, being the way I am?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -5198,7 +5198,7 @@
   "label": 54702,
   "msg": "3939e8",
   "jp": "気のせいだ、気のせいだと、[n]言い聞かせるように何度も呟く。[pause:00000000]すると㊤㊥[p]",
-  "en": "It is only my imagination, only my imagination, I muttered again and again, trying to convince myself. [pause:00000000]And then--[p]",
+  "en": "\"It is only my imagination, only my imagination,\" I muttered again and again, trying to convince myself. [pause:00000000]And then--[p]",
   "status": "done",
   "notes": ""
  },
@@ -5242,7 +5242,7 @@
   "label": 54702,
   "msg": "393be8",
   "jp": "耳もとに、ふぅっと息を吹きかけてくる。[p]",
-  "en": "A soft breath was blown into my ear.[p]",
+  "en": "Whoever it was blew softly into my ear.[p]",
   "status": "done",
   "notes": ""
  },
@@ -5935,7 +5935,7 @@
   "label": 55002,
   "msg": "396030",
   "jp": "「小暮さん？」[w][c:0389:00000000][c:038a][c:0386:0c00000000000000][c:0387][c:0388:0c000100][c:0389:00004000]ようやく、それが聞き覚えのある声であることに[n][c:0193:808080803c000000][c:089c:808080801e000500]気付き、自分は初めて目を開けた。[p]",
-  "en": "\"Kogure-san?\"[w][c:0389:00000000][c:038a][c:0386:0c00000000000000][c:0387][c:0388:0c000100][c:0389:00004000]At last I realized that it was a voice I knew, [c:0193:808080803c000000][c:089c:808080801e000500]and for the first time I opened my eyes.[p]",
+  "en": "\"Kogure-san?\"[w][c:0389:00000000][c:038a][c:0386:0c00000000000000][c:0387][c:0388:0c000100][c:0389:00004000]At last I realized that it was a voice I knew, [c:0193:808080803c000000][c:089c:808080801e000500]and only then did I open my eyes.[p]",
   "status": "done",
   "notes": ""
  },
@@ -6375,7 +6375,7 @@
   "label": 55402,
   "msg": "397fb8",
   "jp": "まあ、それなりに掃除もされているのだろうから、[n]ちょっと前のものは無くて当然だろう。[p]",
-  "en": "Well, the place was no doubt cleaned from time to time, so it was only natural that nothing would be left from any while ago.[p]",
+  "en": "Well, the place was no doubt cleaned from time to time, so it was only natural that any older traces would be gone.[p]",
   "status": "done",
   "notes": ""
  },
@@ -6716,7 +6716,7 @@
   "label": 55501,
   "msg": "399378",
   "jp": "「管理官、何かありましたか㊤㊦」[n]自分が言おうとした、そのときだ。[p]",
-  "en": "\"Superintendent, is there anything ther--\"[n]I was just about to ask, when it happened.[p]",
+  "en": "\"Superintendent, did you find anyth--\"[n]That was as far as I got when it happened.[p]",
   "status": "done",
   "notes": ""
  },
@@ -7607,7 +7607,7 @@
   "label": 55801,
   "msg": "39c498",
   "jp": "「そう言われましても……」[p]",
-  "en": "\"Even if you tell me that...\"[p]",
+  "en": "\"I'm sorry, but I don't know what to tell you...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -7629,7 +7629,7 @@
   "label": 55801,
   "msg": "39c528",
   "jp": "このままでは納得出来ないし、ここは㊤㊥㊥[n][c:0066][choice:5d0a0000]もっと調べて欲しいと頼む[/choice][choice:5e0a0000]隠密捜査だということを思い直す[/choice][c:0067]",
-  "en": "I could not leave it at this, so I decided to...[n][c:0066][choice:5d0a0000]Ask for a more thorough search[/choice][choice:5e0a0000]Remember it is a covert case[/choice][c:0067]",
+  "en": "I could not leave it at this, so I decided to...[n][c:0066][choice:5d0a0000]Ask for a more thorough search[/choice][choice:5e0a0000]Reconsider, since the case is covert[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -8223,7 +8223,7 @@
   "label": 59205,
   "msg": "39e7f4",
   "jp": "何故所持していた手帳が、[n]古いデザインのものだったのか。[p]",
-  "en": "Why had the notebook she carried been one of the old design?[p]",
+  "en": "Why had she been carrying a police notebook of the old design?[p]",
   "status": "done",
   "notes": ""
  },
@@ -8498,7 +8498,7 @@
   "label": 56202,
   "msg": "39f7ac",
   "jp": "恐らく目が点になり、口も開いていたことだろう。[w][c:089a][c:089b:78ff0000140000000600][c:089c:0000000000000600]しばらく自分が見ているものが、[n]上手く脳に繋がらなかった。[p]",
-  "en": "My eyes must have shrunk to pinpoints, and my mouth must have been hanging open.[w][c:089a][c:089b:78ff0000140000000600][c:089c:0000000000000600]For some time, what I was looking at would not connect properly with my brain.[p]",
+  "en": "I must have been staring blankly, with my mouth hanging open.[w][c:089a][c:089b:78ff0000140000000600][c:089c:0000000000000600]For some time, my brain could not properly take in what I was looking at.[p]",
   "status": "done",
   "notes": ""
  },
@@ -9455,7 +9455,7 @@
   "label": 56501,
   "msg": "3a33b8",
   "jp": "ここまで来たら、引き返すことは出来ない。[n]自分は、その写真に顔を近づけ、よく見てみた。[p]",
-  "en": "Having come this far, there was no turning back. I brought my face close to one of the photographs and took a good look at it.[p]",
+  "en": "I had come too far to turn back now. I brought my face close to one of the photographs and took a good look at it.[p]",
   "status": "done",
   "notes": ""
  },
@@ -9488,7 +9488,7 @@
   "label": 56501,
   "msg": "3a35b0",
   "jp": "やはり、と言うべきか。[n][wait:15]それは、自分が想像したとおりの女性だった。[n][c:089a][c:089b:28000000010000000600][c:089c:0000000000000600]毎晩自分が会っていた、あの女性……。[p]",
-  "en": "As I might have expected. [wait:15]She was the very woman I had imagined.[c:089a][c:089b:28000000010000000600][c:089c:0000000000000600] The woman I had been meeting every night...[p]",
+  "en": "Just as I had thought. [wait:15]It was the very woman I had expected to see.[c:089a][c:089b:28000000010000000600][c:089c:0000000000000600] The woman I had been meeting every night...[p]",
   "status": "done",
   "notes": ""
  },
@@ -9620,7 +9620,7 @@
   "label": 56601,
   "msg": "3a3d80",
   "jp": "自分は署長室に呼びだされ、[n]なんと、懲戒免職を言い渡されたのだ。[p]",
-  "en": "I was summoned to the station commander's office and, of all things, informed of my disciplinary dismissal.[p]",
+  "en": "I was summoned to the station commander's office and told, of all things, that I was being dismissed on disciplinary grounds.[p]",
   "status": "done",
   "notes": ""
  },
@@ -9796,7 +9796,7 @@
   "label": 56601,
   "msg": "3a4440",
   "jp": "しかも今、懲戒免職になったばかりの自分が、[n]巡査部長に昇格？[p]",
-  "en": "I had only just received a disciplinary dismissal, and now I was promoted to sergeant?[p]",
+  "en": "I had only just been dismissed on disciplinary grounds, and now I was being promoted to sergeant?[p]",
   "status": "done",
   "notes": ""
  },
@@ -10279,7 +10279,7 @@
   "label": 58001,
   "msg": "3a5eb0",
   "jp": "彼女はその懺悔の念から、[n]自分の前に現れたのかもしれない。[p]",
-  "en": "Perhaps it was out of remorse for that that she had appeared before me.[p]",
+  "en": "Perhaps it was out of that remorse that she had appeared before me.[p]",
   "status": "done",
   "notes": ""
  },
@@ -10378,7 +10378,7 @@
   "label": 58001,
   "msg": "3a6304",
   "jp": "そういえば以前に彼女自身が言っていた。[w]自分は施設で育ったと……[p]",
-  "en": "Now that I thought of it, she had once told me so herself.[w]She had said that she grew up in an orphanage...[p]",
+  "en": "Now that I thought of it, there was something she herself had once told me.[w]She had said that she grew up in an orphanage...[p]",
   "status": "done",
   "notes": ""
  },
@@ -10816,7 +10816,7 @@
   "label": 58006,
   "msg": "3a7870",
   "jp": "検証としてはもう一押し欲しい。[n]だが、それを口にする度胸は自分にはない。[p]",
-  "en": "As a deduction, it wanted one more push. But I did not have the courage to put it into words.[p]",
+  "en": "My deduction still needed one last push. But I did not have the courage to put it into words.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11079,7 +11079,7 @@
   "label": 58299,
   "msg": "3a8cb8",
   "jp": "自分は既に十分恐ろしい経験をしたし、[n]その恐ろしいものを改めて冷静に見つめ直す[n]必要など、どこにもないのだ。[p]",
-  "en": "I had already had a quite sufficiently terrifying experience, and there was no need whatsoever to take another calm, careful look at the terrifying thing in question.[p]",
+  "en": "I had already been through quite enough terror, and there was no need whatsoever to take another calm, careful look at the thing that had terrified me.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11717,7 +11717,7 @@
   "label": 64601,
   "msg": "3adcd0",
   "jp": "さっきまでは「あんた」と呼んで親しげだった口調が、[n]ぎこちない敬語と「お嬢さん」なんて[n]時代錯誤の呼び方に変わっていた。[p]",
-  "en": "The friendly fellow who had been so free with his \"you\" a moment ago had turned to awkward courtesies, and to a form of address as antiquated as \"young miss\".[p]",
+  "en": "The driver, who had been so familiar with me a moment ago, had turned awkwardly polite, and was even calling me something as antiquated as \"young miss\".[p]",
   "status": "done",
   "notes": ""
  },
@@ -11948,7 +11948,7 @@
   "label": 64602,
   "msg": "3ae6f0",
   "jp": "さっきまでは「あんた」と呼んで親しげだった口調が、[n]ぎこちない敬語と「お嬢さん」なんて[n]時代錯誤の呼び方に変わっていた。[p]",
-  "en": "The friendly fellow who had been so free with his \"you\" a moment ago had turned to awkward courtesies, and to a form of address as antiquated as \"young miss\".[p]",
+  "en": "The driver, who had been so familiar with me a moment ago, had turned awkwardly polite, and was even calling me something as antiquated as \"young miss\".[p]",
   "status": "done",
   "notes": ""
  },
@@ -13400,7 +13400,7 @@
   "label": 60801,
   "msg": "3b3730",
   "jp": "お屋敷の中で大人ばかりに囲まれて[n]暮らしているせいか、あたしはひどく人見知りが[n]激しいのだけれど……[p]",
-  "en": "Maybe it's because I live in a big house with only grown-ups around me, but I'm terribly shy with strangers...[p]",
+  "en": "Maybe it was from living in a big house with only grown-ups around me. I was terribly shy with strangers...[p]",
   "status": "done",
   "notes": ""
  },
@@ -13477,7 +13477,7 @@
   "label": 60801,
   "msg": "3b3ad8",
   "jp": "なんだろう、この不思議な気持ち？[w][c:089c:000000001e000600]この子ともっと仲良くなりたい。[n]この子のことをもっと知りたい。[p]",
-  "en": "What was this funny feeling?[w][c:089c:000000001e000600]I wanted to be better friends with her. I wanted to know more about her.[p]",
+  "en": "What was this funny feeling?[w][c:089c:000000001e000600]I wanted to make friends with her. I wanted to know more about her.[p]",
   "status": "done",
   "notes": ""
  },
@@ -14434,7 +14434,7 @@
   "label": 65202,
   "msg": "3b6e0c",
   "jp": "あたし以外の誰かが、[n]このお人形のことを気に入ってくれている。[w]そのことが何だか嬉しくて、[n]あたしはお人形の為の歌を口ずさむ。[p]",
-  "en": "Somebody who wasn't me liked my doll.[w]That made me so happy that I started humming my song for her.[p]",
+  "en": "Somebody besides me liked my doll.[w]That made me so happy that I started singing my song for her.[p]",
   "status": "done",
   "notes": ""
  },
@@ -15732,7 +15732,7 @@
   "label": 65503,
   "msg": "3bbd68",
   "jp": "「おやまぁ。[n]かごめはその子のことを、好きになりたいんだねぇ」[p]",
-  "en": "\"My, my. You want to be very fond of this girl, don't you, Kagome dear?\"[p]",
+  "en": "\"My, my. So you want to get to like this girl, do you, Kagome dear?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -16095,7 +16095,7 @@
   "label": 65551,
   "msg": "3bcd54",
   "jp": "「どうだろう？㌻[n]それにね、座敷わらしは死んでしまった子供がなるとも[n]言われているんだよ」[p]",
-  "en": "\"Who knows? They also say, dear, that a zashiki-warashi is what a child becomes when it has died.\"[p]",
+  "en": "\"Who knows? They also say, dear, that a child who has died may become a zashiki-warashi.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -17767,7 +17767,7 @@
   "label": 61701,
   "msg": "3c2a0c",
   "jp": "あたしも『お母さん』になりきって答えると、[n]一生懸命お人形のごはんを探す。[p]",
-  "en": "I pretended to be 'Mom' too, and looked as hard as I could for some food for my doll.[p]",
+  "en": "I answered as if I really were 'Mom', and looked as hard as I could for some food for my doll.[p]",
   "status": "done",
   "notes": ""
  },
@@ -19362,7 +19362,7 @@
   "label": 66103,
   "msg": "3c855c",
   "jp": "けれど、全部言葉にしてしまったら、[n]ちーちゃんへの感謝の気持ちが薄れちゃいそうだから。[w]だからあたしは、[n]喉まで出かかったお礼の言葉をゆっくり飲み込んだ。[p]",
-  "en": "But if I put them all into words, it felt like my thank-you feelings might get thinner.[w]So when the thank-yous came up to my throat, I slowly swallowed them back down.[p]",
+  "en": "But if I said every bit of it out loud, I felt like the thankful feeling might get smaller.[w]So I slowly swallowed the thank-yous that had come all the way up to my throat.[p]",
   "status": "done",
   "notes": ""
  },
@@ -20033,7 +20033,7 @@
   "label": 66202,
   "msg": "3cabb8",
   "jp": "目を閉じれば、[n][c:0193:000000003c000000]あの頃の思い出が蘇ってくるようだ。[p]",
-  "en": "When I closed my eyes,[c:0193:000000003c000000] I could almost feel the memories of those days coming back to life.[p]",
+  "en": "With my eyes closed like that,[c:0193:000000003c000000] I could almost feel the memories of those days coming back to life.[p]",
   "status": "done",
   "notes": ""
  },
@@ -20341,7 +20341,7 @@
   "label": 62001,
   "msg": "3cbc34",
   "jp": "もう二度と着ることのない浴衣より、[n]使うことのない髪飾りより、[n]ちーちゃんの方がずっと大事。[p]",
-  "en": "A yukata I'd never wear again and a hair ornament I'd never use didn't matter. Chii-chan mattered much, much more.[p]",
+  "en": "A yukata and a hair ornament I'd never wear again didn't matter. Chii-chan mattered much, much more.[p]",
   "status": "done",
   "notes": ""
  },
@@ -20913,7 +20913,7 @@
   "label": 62101,
   "msg": "3cd7c0",
   "jp": "いつもはあたしのことなんて気にしないのに、[n]どうしてあんなに怒ったんだろう……？[p]",
-  "en": "Nobody ever pays any attention to me. So why did he get so mad...?[p]",
+  "en": "He never pays any attention to me. So why did he get so mad...?[p]",
   "status": "done",
   "notes": ""
  },
@@ -21628,7 +21628,7 @@
   "label": 66401,
   "msg": "3cfa40",
   "jp": "おこづかいを持ってるのはあたしだけで、[n]ちーちゃんはお金を持ってないんだっけ。[w]あたしは手のひらにあるおこづかいをじっと見ると、[n]それとちーちゃんの顔を見比べる。[p]",
-  "en": "Oh, right. I'm the only one with pocket money. Chii-chan doesn't have any.[w]I stared at the pocket money in my palm, then looked from it to Chii-chan's face and back.[p]",
+  "en": "I'm the only one with pocket money. Chii-chan doesn't have any.[w]I stared at the pocket money in my palm, then looked from it to Chii-chan's face and back.[p]",
   "status": "done",
   "notes": ""
  },
@@ -22233,7 +22233,7 @@
   "label": 66502,
   "msg": "3d1a68",
   "jp": "少しはそう、伝わったのかな？[w]握ったちーちゃんの指は、[n]秋の風みたいにひんやり冷たかった。[p]",
-  "en": "I wonder if I got that across to her, even just a little?[w]Chii-chan's finger was as chilly as the autumn wind.[p]",
+  "en": "I wonder if she understood, even just a little?[w]Chii-chan's finger was as chilly as the autumn wind.[p]",
   "status": "done",
   "notes": ""
  },
@@ -22552,7 +22552,7 @@
   "label": 66503,
   "msg": "3d2998",
   "jp": "同じように指輪をかかげたちーちゃんが答えて、[n]それから改めてぽつりと呟いた。[p]",
-  "en": "Chii-chan held up her ring just like I was doing. Then she murmured, all over again:[p]",
+  "en": "Chii-chan answered, holding up her ring just like I was. Then, after a moment, she murmured:[p]",
   "status": "done",
   "notes": ""
  },
@@ -22992,7 +22992,7 @@
   "label": 62501,
   "msg": "3d4300",
   "jp": "ちーちゃんは、不思議な女の子だ。[n]この村に越してきたのは最近のことのはずなのに、[n]あたしよりこのあたりのことに詳しい。[p]",
-  "en": "Chii-chan is a mysterious girl. She only just moved to this village, but she knows more about the places around here than I do.[p]",
+  "en": "Chii-chan is a mysterious girl. She's supposed to have moved to this village only a little while ago, but she knows more about the places around here than I do.[p]",
   "status": "done",
   "notes": ""
  },
@@ -24796,7 +24796,7 @@
   "label": 66902,
   "msg": "3da0b4",
   "jp": "『ならなかったのに』と言おうとして、[n]喉の奥に言葉を詰まらせてしまう。[p]",
-  "en": "'This wouldn't have happened,' I tried to say, but the words got stuck in the back of my throat.[p]",
+  "en": "'...wouldn't have happened,' I tried to say, but the words got stuck in the back of my throat.[p]",
   "status": "done",
   "notes": ""
  },
@@ -25907,7 +25907,7 @@
   "label": 62701,
   "msg": "3dda38",
   "jp": "もちろん、そのわけはちーちゃんだ。[n]あの子の言葉が耳にこびりついていたから。[p]",
-  "en": "It was because of Chii-chan, of course. I couldn't get what she'd said out of my ears.[p]",
+  "en": "It was because of Chii-chan, of course. Her words were still ringing in my ears.[p]",
   "status": "done",
   "notes": ""
  },
@@ -26325,7 +26325,7 @@
   "label": 62801,
   "msg": "3dec28",
   "jp": "ちーちゃんの言葉が、耳の奥にこびりついて離れない。[w]何度思い返したって悲しいだけなのに、[n]何度も何度も繰り返してしまう。[p]",
-  "en": "What Chii-chan said is stuck deep in my ears and won't go away.[w]It only makes me sad to remember it, but I keep playing it over and over and over.[p]",
+  "en": "Chii-chan's words keep ringing deep in my ears and won't go away.[w]It only makes me sad to remember them, but I keep playing them over and over and over.[p]",
   "status": "done",
   "notes": ""
  },
@@ -28569,7 +28569,7 @@
   "label": 63401,
   "msg": "3e5edc",
   "jp": "黙り込んだあたしには相変わらずお構いなしで、[n]小倉って人は続ける。[p]",
-  "en": "I'd gone quiet, but that didn't bother the man called Ogura one bit, any more than before. He kept right on going.[p]",
+  "en": "I kept quiet, but the man called Ogura didn't mind one bit, same as before. He kept right on going.[p]",
   "status": "done",
   "notes": ""
  },
@@ -28932,7 +28932,7 @@
   "label": 68102,
   "msg": "3e70ec",
   "jp": "「うーん……本当に知らないの？㌻[w]もしかして、君と千鶴ちゃんが友達っていうのは、[n]嘘だったり……」[p]",
-  "en": "\"Hmmm... You really don't know?[w]You and Chizuru-chan being friends, that wouldn't happen to be a lie, would it...?\"[p]",
+  "en": "\"Hmmm... You really don't know?[w]Hey, you and Chizuru-chan being friends, that wasn't just a lie, was--\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -28943,7 +28943,7 @@
   "label": 68102,
   "msg": "3e7174",
   "jp": "「本当だもん！㌻[pause:00000000]お友達なの！㌻[w]でも知らないったら知らないのっ！㌻[w]それに、ちーちゃんはおうちにだって[n]来たことが㊤㊥㊦」[p]",
-  "en": "\"It's true! [pause:00000000]We are friends![w]But I don't know, so I don't know![w]And Chii-chan's even been to my house--\"[p]",
+  "en": "\"It's true! [pause:00000000]We are friends![w]But I said I don't know, and I don't![w]And Chii-chan's even been to my house--\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -29669,7 +29669,7 @@
   "label": 67303,
   "msg": "3e996c",
   "jp": "「火事で家族を失って、[n]それを憎むことも出来ないなんてね」[p]",
-  "en": "\"To lose your family in a fire and not even be able to hate it for that...\"[p]",
+  "en": "\"To lose my family in a fire, and be incapable even of hatred...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -30186,7 +30186,7 @@
   "label": 69005,
   "msg": "3eb5a8",
   "jp": "では、さっき見えた千鶴ちゃんの姿は……[n][c:0066][choice:140a0000]ただの見間違いかもしれない。[/choice][choice:150a0000]やはり千鶴ちゃんだった。[/choice][c:0067]",
-  "en": "Then the Chizuru-chan I had just seen...[n][c:0066][choice:140a0000]may have been a mistake.[/choice][choice:150a0000]really was Chizuru-chan.[/choice][c:0067]",
+  "en": "Then the Chizuru-chan I had just seen...[n][c:0066][choice:140a0000]may have been a mere trick of the eye.[/choice][choice:150a0000]really was Chizuru-chan.[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -30406,7 +30406,7 @@
   "label": 63501,
   "msg": "3ec410",
   "jp": "「火事で家族を失って、[n]それを憎むことも出来ないなんてね」[p]",
-  "en": "\"To lose your family in a fire and not even be able to hate it for that...\"[p]",
+  "en": "\"To lose my family in a fire, and be incapable even of hatred...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -31429,7 +31429,7 @@
   "label": 63801,
   "msg": "3f039c",
   "jp": "私は、老婆の手を取った。[n]指輪は、赤く光っていた。[p]",
-  "en": "I took the old woman's hand. The ring was shining red.[p]",
+  "en": "I held the old woman's hand in mine. The ring was shining red.[p]",
   "status": "done",
   "notes": ""
  },
@@ -31770,7 +31770,7 @@
   "label": 69103,
   "msg": "3f1f5c",
   "jp": "もし……もしもだ。[w]あの指輪が私達の物だとしたら、[n]見分ける方法はたった一つ。[p]",
-  "en": "If... and only if...[w]that ring is one of ours, there is only one way to tell.[p]",
+  "en": "If... and I do mean if...[w]that ring is one of ours, there is only one way to tell.[p]",
   "status": "done",
   "notes": ""
  },
@@ -32386,7 +32386,7 @@
   "label": 67401,
   "msg": "3f4604",
   "jp": "「答える義務はないわ。[w]何故、あなたにそんなことを[n]聞かれなければならないの？」[p]",
-  "en": "\"I needn't answer that.[w]Why should I have to be asked such a thing by you?\"[p]",
+  "en": "\"I needn't answer that.[w]What gives you the right to ask me such a thing?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -33002,7 +33002,7 @@
   "label": 67653,
   "msg": "3f6bf0",
   "jp": "だからあたしは、[n]泣きながら火の海の中を駆け抜ける。[p]",
-  "en": "So I run through the sea of fire, crying the whole way.[p]",
+  "en": "So I ran through the sea of fire, crying the whole way.[p]",
   "status": "done",
   "notes": ""
  },
@@ -33013,7 +33013,7 @@
   "label": 67653,
   "msg": "3f6c44",
   "jp": "すごく悲しいけど。[pause:00000000]すごく怖いけど。[p]",
-  "en": "I'm so, so sad. [pause:00000000]I'm so, so scared.[p]",
+  "en": "I was so, so sad. [pause:00000000]I was so, so scared.[p]",
   "status": "done",
   "notes": ""
  },
@@ -33838,7 +33838,7 @@
   "label": 64201,
   "msg": "3f96ac",
   "jp": "今まで全てを忘れていたのは、祖母の死に直面し、[n]さらに千鶴ちゃんの最期まで目撃してしまったから[n]㊤㊥㊦だろう。[p]",
-  "en": "If I had forgotten everything until now, it must be because I came face to face with my grandmother's death and then witnessed Chizuru-chan's last moments as well--[p]",
+  "en": "No doubt I had forgotten everything until now because I came face to face with my grandmother's death and then witnessed Chizuru-chan's last moments as well.[p]",
   "status": "done",
   "notes": ""
  },
@@ -33882,7 +33882,7 @@
   "label": 64201,
   "msg": "3f98c0",
   "jp": "いかなるときも、どんな事態でも、[n]自分自身の心の奥底でさえも、[n]冷静に制御し、分析し、整理出来る。[w]できなければならない。[p]",
-  "en": "At any time, in any situation, even in the depths of my own heart, I can coolly control, analyze, and put things in order.[w]I must be able to.[p]",
+  "en": "At any time, in any situation, I can coolly control, analyze, and put in order even the depths of my own heart.[w]I must be able to.[p]",
   "status": "done",
   "notes": ""
  },
@@ -34091,7 +34091,7 @@
   "label": 67702,
   "msg": "3fa41c",
   "jp": "「もう、ここにいる意味もないわね」[p]",
-  "en": "\"I don't see any point in staying here, either.\"[p]",
+  "en": "\"Then there's no point in my being here anymore.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -34179,7 +34179,7 @@
   "label": 67751,
   "msg": "3fa9b4",
   "jp": "この老婆なら、[n]何故彼女が昔のままの姿でいたのか、[n]その答えに近づく何かを知っているはずだと、[n]私は信じて疑わなかった。[p]",
-  "en": "I had not the slightest doubt that this old woman knew something, something that would bring me closer to why she still looked just as she used to.[p]",
+  "en": "I had not the slightest doubt that this old woman knew something, something that would bring me closer to why Chizuru-chan still looked just as she had in those days.[p]",
   "status": "done",
   "notes": ""
  },
@@ -34300,7 +34300,7 @@
   "label": 67851,
   "msg": "3fb2f0",
   "jp": "「父親ですって？㌻そんな人は㊤㊥㊦」[n][c:0066][choice:080a0000]「知っているわけがないでしょう」[/choice][choice:090a0000]「もう、この世にはいないんじゃないかしら」[/choice][c:0067]",
-  "en": "\"Her father? That man...\"[n][c:0066][choice:080a0000]\"How would I know him?\"[/choice][choice:090a0000]\"He's no longer alive, is he?\"[/choice][c:0067]",
+  "en": "\"Her father? That man...\"[n][c:0066][choice:080a0000]\"How could I possibly know who he is?\"[/choice][choice:090a0000]\"He's no longer alive, is he?\"[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -34344,7 +34344,7 @@
   "label": 67901,
   "msg": "3fb63c",
   "jp": "「知りたいかい？㌻[w]あの千鶴の父親が誰だったかを？㌻[w]あんたもよぉーく知ってる男なんだけどねぇ」[p]",
-  "en": "\"Do you want to know?[w]Want to know who that Chizuru's father was?[w]He's a man you know very, very well yourself.\"[p]",
+  "en": "\"Do you want to know?[w]Want to know who Chizuru's father was?[w]He's a man you know very, very well yourself.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -35378,7 +35378,7 @@
   "label": 64401,
   "msg": "3feb54",
   "jp": "「私は賀茂泉に復讐してやりたかった……！㌻[w]そうすることが、[n]あの子の為にもなることだと信じていたのに……！」[p]",
-  "en": "\"I wanted my revenge on the Kamoizumi...![w]I believed it was for her sake, too, and yet...!\"[p]",
+  "en": "\"I wanted my revenge on the Kamoizumi family...![w]I believed it was for her sake, too, and yet...!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -35455,7 +35455,7 @@
   "label": 64401,
   "msg": "3fef4c",
   "jp": "老婆の言葉が引き金となって、[n]私の脳裏におばあちゃんの言葉が蘇った。[p]",
-  "en": "The old woman's words were the trigger, and Grandma's words came back to life in my mind.[p]",
+  "en": "At the old woman's words, something Grandma once said came back to me.[p]",
   "status": "done",
   "notes": ""
  },
@@ -35774,7 +35774,7 @@
   "label": 64401,
   "msg": "3ffd98",
   "jp": "昔、おばあちゃんに聞いたことがある。[n]枕元で、寝物語に㊤㊦。[p]",
-  "en": "Grandma told me about it once, long ago. It was a bedtime story, at my pillow--[p]",
+  "en": "Grandma told me about it once, long ago, beside my pillow, as a bedtime story--[p]",
   "status": "done",
   "notes": ""
  },

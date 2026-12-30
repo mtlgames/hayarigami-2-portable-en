@@ -897,7 +897,7 @@
   "label": 20356,
   "msg": "1835e0",
   "jp": "そして、それを手掛かりにぼくが行き着いたのは、[n]俄には信じがたい考えだった。[p]",
-  "en": "And the idea I had arrived at, with that as my clue, was hard to believe on the spot.[p]",
+  "en": "And the idea to which that clue had led me was one I could scarcely believe.[p]",
   "status": "done",
   "notes": ""
  },
@@ -1260,7 +1260,7 @@
   "label": 20906,
   "msg": "184d24",
   "jp": "そんな言い方をされているとは露知らず、[n]向かいのソファでは小暮さんが、口を[n][c:0399:00006801]もごもごさせながら安眠を貪っている。[p]",
-  "en": "Blissfully unaware of how he was being talked about, Kogure-san slept greedily on, on the sofa opposite, [c:0399:00006801]his mouth working away.[p]",
+  "en": "Blissfully unaware of how he was being talked about, Kogure-san was fast asleep on the sofa opposite, [c:0399:00006801]his mouth working away.[p]",
   "status": "done",
   "notes": ""
  },
@@ -1337,7 +1337,7 @@
   "label": 20906,
   "msg": "185074",
   "jp": "「まず彼が娘にテニスをやらせていたことは、[n]いくら[name:0]くんでも、覚えているでしょ」[w]『いくら[name:0]くんでも』という言い方が[n]気にならなくはないが、ぼくは聞き流す。[p]",
-  "en": "\"First of all, he had his daughter playing tennis. Even you must remember that much, [name:0]-kun.\"[w]I can't say the phrase 'even you, [name:0]-kun' didn't bother me, but I let it pass.[p]",
+  "en": "\"First of all, he had his daughter playing tennis. Even you, [name:0]-kun, must remember that much.\"[w]I can't say the phrase 'even you, [name:0]-kun' didn't bother me, but I let it pass.[p]",
   "status": "done",
   "notes": ""
  },
@@ -1590,7 +1590,7 @@
   "label": 20906,
   "msg": "185cd4",
   "jp": "怪訝そうなぼくの顔に、警部補はニヤリ。[n]仕方ないわねえ、私が教えなきゃダメなの？[w]とでも言いたげな顔だ。[p]",
-  "en": "The Lieutenant smirked at my puzzled face. Honestly, must I explain everything to you?[w]her expression seemed to say.[p]",
+  "en": "The Lieutenant smirked at my puzzled face. 'Honestly, must I explain everything to you?'[w]her expression seemed to say.[p]",
   "status": "done",
   "notes": ""
  },
@@ -2888,7 +2888,7 @@
   "label": 21007,
   "msg": "189d38",
   "jp": "かなりの錯乱状態のようだ。[p]",
-  "en": "She was clearly in a state of severe derangement.[p]",
+  "en": "She seemed completely beside herself.[p]",
   "status": "done",
   "notes": ""
  },
@@ -2954,7 +2954,7 @@
   "label": 21007,
   "msg": "189fb8",
   "jp": "「……今更やってしまったことに後悔は[n]しないけど、この舞さんの勇気には[n]必ず応えてあげて」[p]",
-  "en": "\"...What's done is done, and I won't start regretting it now. But Mai-san was brave. See to it that you do right by her.\"[p]",
+  "en": "\"...What's done is done, and I won't start regretting it now. But see to it that you do justice to Mai-san's courage.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -3592,7 +3592,7 @@
   "label": 20756,
   "msg": "18c530",
   "jp": "「あそこに見えるのが宮本さんの家であります！」[w]小暮さんが前方を示して言う。[p]",
-  "en": "\"That is Miyamoto-san's house over there!\"[w]Kogure-san said, pointing ahead.[p]",
+  "en": "\"That is Miyamoto-san's house over there, sir!\"[w]Kogure-san said, pointing ahead.[p]",
   "status": "done",
   "notes": ""
  },
@@ -3889,7 +3889,7 @@
   "label": 20756,
   "msg": "18d240",
   "jp": "ぼくがダッシュボードを開け、[n]非常用のスパナでガラス窓を破ろうとした時。[p]",
-  "en": "I had just opened the dashboard and was about to smash the window with the emergency wrench.[p]",
+  "en": "I had just opened the glove compartment and was about to smash the window with the emergency wrench.[p]",
   "status": "done",
   "notes": ""
  },
@@ -4571,7 +4571,7 @@
   "label": 20756,
   "msg": "18f730",
   "jp": "動かなくなった曽我さんの体に重なるように、[n][c:038d:a3018000]舞さんもその場に崩れ落ちる。[p]",
-  "en": "As if to lay herself over Soga-san's motionless body,[c:038d:a3018000] Mai-san crumpled to the floor where she stood.[p]",
+  "en": "Mai-san, too, [c:038d:a3018000]crumpled where she stood, falling across Soga-san's motionless body.[p]",
   "status": "done",
   "notes": ""
  },
@@ -5363,7 +5363,7 @@
   "label": 20956,
   "msg": "19290c",
   "jp": "『ええ、大丈夫です。[w]お父さんも曽我さんも事故に遭われたんですから……[w]しっかりしないといけませんよね』[p]",
-  "en": "'Yes, I'll be all right.[w]After all, her father and Soga-san have both met with accidents...[w]I have to be strong, don't I?'[p]",
+  "en": "'Yes, I'll be all right.[w]After all, her father and Soga-san were both in that accident...[w]I have to be strong, don't I?'[p]",
   "status": "done",
   "notes": ""
  },
@@ -5473,7 +5473,7 @@
   "label": 20956,
   "msg": "192f00",
   "jp": "なんとなしに、耳に残っている言葉を口に出してみる。[w]そういえば舞さんが意識を失う前にも、[n]若菜さんへ向けた夢の言葉を呟いていた。[p]",
-  "en": "For no real reason, I spoke aloud the words still lingering in my ears.[w]Come to think of it, Mai-san had murmured words from the dream before she lost consciousness, too, words meant for Wakana-san.[p]",
+  "en": "For no real reason, I spoke aloud the words still lingering in my ears.[w]Come to think of it, before she lost consciousness, too, Mai-san had murmured something about a dream, words meant for Wakana-san.[p]",
   "status": "done",
   "notes": ""
  },
@@ -5605,7 +5605,7 @@
   "label": 20956,
   "msg": "1934e8",
   "jp": "『死ぬ』って誰のこと？　そう聞こうとしても、[n]声が出てくれず二人を見ているしかない。[w]ただ、その声には聞き覚えがある。[p]",
-  "en": "'Dying'? Who? I tried to ask, but no voice would come, and I could only watch the two of them.[w]Still, I had heard that voice before.[p]",
+  "en": "'Gonna die'? Who? I tried to ask, but no voice would come, and I could only watch the two of them.[w]Still, I had heard that voice before.[p]",
   "status": "done",
   "notes": ""
  },
@@ -6089,7 +6089,7 @@
   "label": 20956,
   "msg": "19524c",
   "jp": "だが、どんなに答えを求めようと、[n]関係者が全員死に絶えた今[n]舞さんが目を覚ますことが無ければ、[n]永遠にその答えが見つかることは無い。[p]",
-  "en": "But however much I might seek the answer, everyone involved was dead. Unless Mai-san woke up, that answer would never be found, not in all eternity.[p]",
+  "en": "But however much I might seek the answer, everyone else involved was dead. Unless Mai-san woke up, that answer would never be found.[p]",
   "status": "done",
   "notes": ""
  },
@@ -6936,7 +6936,7 @@
   "label": 21056,
   "msg": "198c28",
   "jp": "揺れる車両の中で血だらけの手を握りながら、[n]ぼんやりとしている姿は今も忘れることが出来ない。[n]そうして病院に運ばれた舞さんも、[n]あれ以来二度と正気を取り戻すことはなかった。[p]",
-  "en": "Even now I can't forget the sight of her in that swaying vehicle, staring blankly as she held his blood-covered hand. And Mai-san, taken to the hospital like that, never once regained her sanity afterward.[p]",
+  "en": "Even now I can't forget the sight of her in that swaying ambulance, staring blankly as she clutched a blood-covered hand. And though she was taken to the hospital, Mai-san never regained her sanity.[p]",
   "status": "done",
   "notes": ""
  },
@@ -7981,7 +7981,7 @@
   "label": 21406,
   "msg": "19c670",
   "jp": "ＪＯＦ事件の６ケースをまとめたものが終わると、[n]次は、一見事件には関係なさそうなものが貼って[n]あった。[pause:00000000]小動物が相次いで殺されたという[n]新聞の切り抜きだ。[p]",
-  "en": "After the summaries of the six JOF cases came something pasted in that, at first glance, seemed to have no connection to them.[pause:00000000] They were newspaper clippings about small animals being killed one after another.[p]",
+  "en": "After the summaries of the six JOF cases, the next things pasted in seemed, at first glance, to have no connection to them.[pause:00000000] They were newspaper clippings about small animals being killed one after another.[p]",
   "status": "done",
   "notes": ""
  },
@@ -8157,7 +8157,7 @@
   "label": 21406,
   "msg": "19d084",
   "jp": "「小暮さん……[n]ぼく達は、勘違いをしてたみたいですね……」[p]",
-  "en": "\"Kogure-san... It looks like we've been under a misapprehension...\"[p]",
+  "en": "\"Kogure-san... It looks like we've had it all wrong...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -8168,7 +8168,7 @@
   "label": 21406,
   "msg": "19d0e0",
   "jp": "そう。[w]大変な勘違いだ。[p]",
-  "en": "Yes.[w]A terrible misapprehension.[p]",
+  "en": "Yes.[w]Terribly, terribly wrong.[p]",
   "status": "done",
   "notes": ""
  },
@@ -8277,7 +8277,7 @@
   "label": 23071,
   "msg": "19d900",
   "jp": "道明寺から渡された野上元刑事のノートから[n]一つの推理が成り立つ。[p]",
-  "en": "The notebook of former detective Nogami's that Domyoji gave us allows for one deduction.[p]",
+  "en": "The notebook Domyoji gave us, the one that belonged to former detective Nogami, allows for one deduction.[p]",
   "status": "done",
   "notes": ""
  },
@@ -8760,7 +8760,7 @@
   "label": 23072,
   "msg": "19efb4",
   "jp": "曽我若菜の人格のときに、ぼくらを襲ったのだ。[p]",
-  "en": "She attacked us while she was in the personality of Wakana Soga.[p]",
+  "en": "She attacked us while Wakana Soga's personality was in control.[p]",
   "status": "done",
   "notes": ""
  },
@@ -9297,7 +9297,7 @@
   "label": 23074,
   "msg": "1a08fc",
   "jp": "そう。つまり若菜さんは初めから[n]全て分かった上で、自分を舞さんだと名乗り、[n]自作自演をしていたのだ。[p]",
-  "en": "Yes. In other words, Wakana-san knew everything from the very beginning. She called herself Mai-san and staged the whole thing herself.[p]",
+  "en": "Yes. In other words, Wakana-san knew everything from the very beginning. She called herself Mai and staged the whole thing herself.[p]",
   "status": "done",
   "notes": ""
  },
@@ -9845,7 +9845,7 @@
   "label": 23081,
   "msg": "1a2b60",
   "jp": "正確には舞さんではない。[n]曽我若菜の人格のときに、ぼくらを襲ったのだ。[p]",
-  "en": "To be exact, it wasn't Mai-san. She attacked us while she was in the personality of Wakana Soga.[p]",
+  "en": "To be exact, it wasn't Mai-san. She attacked us while Wakana Soga's personality was in control.[p]",
   "status": "done",
   "notes": ""
  },
@@ -10745,7 +10745,7 @@
   "label": 22306,
   "msg": "1a5830",
   "jp": "「着いたであります！」[w]けたたましいブレーキ音をあげるとともに、[n]小暮さんが大声で言った。[p]",
-  "en": "\"We have arrived!\"[w]Kogure-san shouted, to a piercing screech of brakes.[p]",
+  "en": "\"We have arrived, ma'am!\"[w]Kogure-san shouted, to a piercing screech of brakes.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11009,7 +11009,7 @@
   "label": 22306,
   "msg": "1a64fc",
   "jp": "[c:00cd:02ff]「放せ!㌻[c:00ce][c:00cd:02ff]放せぇぇぇ！！！」[w][c:00ce]焦点の定まらない目を見開いて叫んでいる。[p]",
-  "en": "[c:00cd:02ff]\"Let go![c:00ce][c:00cd:02ff] Let go of meee!!!\"[w][c:00ce]he screamed, his eyes wide and unfocused.[p]",
+  "en": "[c:00cd:02ff]\"Let go![c:00ce][c:00cd:02ff] LET GO OF ME!!!\"[w][c:00ce]he screamed, his eyes wide and unfocused.[p]",
   "status": "done",
   "notes": ""
  },
@@ -12175,7 +12175,7 @@
   "label": 22506,
   "msg": "1aad50",
   "jp": "ぼくが呼んだ救急車は、もはや息絶えた草壁さん[n]よりも彼女に役立った。[w]だが、病院に運ばれた彼女も、もう二度と正気を[n]取り戻すことはなかった。[p]",
-  "en": "The ambulance I had called was of more use to her than to Kusakabe-san, who was already dead.[w]But though she was taken to the hospital, she, too, never regained her sanity.[p]",
+  "en": "The ambulance I had called was of more use to her than to Kusakabe-san, who was already dead.[w]But even though she was taken to the hospital, she never regained her sanity.[p]",
   "status": "done",
   "notes": ""
  },
@@ -13572,7 +13572,7 @@
   "label": 30301,
   "msg": "1b3ae8",
   "jp": "恐らく賀茂泉警部補が百年粘っても、[n]あの人の態度を変えるのは難しいだろう。[p]",
-  "en": "But Lieutenant Kamoizumi could probably keep at it for a hundred years and still not change her ways.[p]",
+  "en": "But Lieutenant Kamoizumi could probably keep at it for a hundred years and still not change the Inspector's ways.[p]",
   "status": "done",
   "notes": ""
  },
@@ -14133,7 +14133,7 @@
   "label": 30401,
   "msg": "1b5ad8",
   "jp": "ぼくはひとまず当たり障りのない質問を[n]賀茂泉警部補にぶつけてみた。[p]",
-  "en": "For the time being, I decided to try some harmless question on Lieutenant Kamoizumi.[p]",
+  "en": "For the time being, I decided to ask Lieutenant Kamoizumi something harmless.[p]",
   "status": "done",
   "notes": ""
  },
@@ -14617,7 +14617,7 @@
   "label": 30503,
   "msg": "1b7488",
   "jp": "賀茂泉警部補の苛立ちがどんどんつのっている。[w][wait:15]そこまで、ぼくは怒らせるような事を言ったのだろうか。[w][wait:30]運転している小暮さんも、突然の彼女の沸騰に[n]目を白黒させていた。[p]",
-  "en": "Lieutenant Kamoizumi's irritation was mounting by the second.[w][wait:15]Had I really said anything to make her that angry?[w][wait:30]At the wheel, Kogure-san was goggling at her sudden boiling over.[p]",
+  "en": "Lieutenant Kamoizumi's irritation was mounting by the second.[w][wait:15]Had I really said anything to make her that angry?[w][wait:30]Even Kogure-san, at the wheel, was goggling at the way she had suddenly boiled over.[p]",
   "status": "done",
   "notes": ""
  },
@@ -15277,7 +15277,7 @@
   "label": 30701,
   "msg": "1b9e04",
   "jp": "それが初日を目前に控えてのことでは、[n]死んでも死にきれないだろう。[p]",
-  "en": "But to die with opening night right around the corner? No actor could rest in peace after that.[p]",
+  "en": "To die with opening night right around the corner? No actor could rest in peace after that.[p]",
   "status": "done",
   "notes": ""
  },
@@ -15926,7 +15926,7 @@
   "label": 30902,
   "msg": "1bc650",
   "jp": "[rb:どんちょう]緞帳[/rb]やライトがあちこちから吊るされているそこには、[n]闇に紛れるように渡り廊下みたいなものが[n]渡されている。[p]",
-  "en": "There, where curtains and lights hung here and there, something like a walkway ran across, all but lost in the darkness.[p]",
+  "en": "Up among the curtains and lights that hung here and there, something like a walkway ran across, all but lost in the darkness.[p]",
   "status": "done",
   "notes": ""
  },
@@ -15992,7 +15992,7 @@
   "label": 30903,
   "msg": "1bca44",
   "jp": "[rb:どんちょう]緞帳[/rb]やライトがあちこちから吊るされているそこには、[n]闇に紛れるように渡り廊下みたいなものが[n]渡されている。[p]",
-  "en": "There, where curtains and lights hung here and there, something like a walkway ran across, all but lost in the darkness.[p]",
+  "en": "Up among the curtains and lights that hung here and there, something like a walkway ran across, all but lost in the darkness.[p]",
   "status": "done",
   "notes": ""
  },
@@ -16597,7 +16597,7 @@
   "label": 31101,
   "msg": "1bf42c",
   "jp": "「[name:0]！　[n]勝手に第一発見者を連れ回すな！！」[p]",
-  "en": "\"[name:0]! Who said you could drag the first witness all over the place!?\"[p]",
+  "en": "\"[name:0]! Quit dragging the man who found the body all over the place without permission!!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -16784,7 +16784,7 @@
   "label": 31201,
   "msg": "1c04e4",
   "jp": "「先輩、これからどうするでありますか？」[w]「そうね、ひとまず劇団の代表に会って話を[n]聞きたいんだけど……[w]まだ姿を見せていないみたいね」[p]",
-  "en": "\"What shall we do now, Senpai, sir?\"[w]\"Let me see. First of all, I would like to meet the company's Chief and hear what he has to say...[w]but he doesn't appear to have shown his face yet.\"[p]",
+  "en": "\"What shall we do now, Senpai?\"[w]\"Let me see. First of all, I would like to meet the company's Chief and hear what he has to say...[w]but he doesn't appear to have shown his face yet.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -17444,7 +17444,7 @@
   "label": 31201,
   "msg": "1c28a4",
   "jp": "「ああ、恋人が亡くなって間もないから……」[w]「元々感情の起伏が激しい人なんですけど、[n]五十嵐さんのことを聞いてからは、ちょっと手が[n]つけられない状態で……」[p]",
-  "en": "\"Ah, of course, he's only just lost her...\"[w]\"He's always been someone with strong ups and downs, but ever since he heard about Igarashi-san, um, no one can do anything with him...\"[p]",
+  "en": "\"Ah, of course, he's only just lost her...\"[w]\"He's always been someone with violent mood swings, but ever since he heard about Igarashi-san, um, no one can do anything with him...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -17565,7 +17565,7 @@
   "label": 31201,
   "msg": "1c2f70",
   "jp": "「匂いからすると、血みたいね。[n]でもいつの間に……？」[p]",
-  "en": "\"Judging by the smell, it is blood. But when did it get there...?\"[p]",
+  "en": "\"Judging by the smell, it appears to be blood. But when did it get there...?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -17653,7 +17653,7 @@
   "label": 31201,
   "msg": "1c338c",
   "jp": "「じゃあ、一体この血は、いつの間に[n]どこから出てきたのでありますか！？　[w]これじゃあ、まるで……」[p]",
-  "en": "\"Then when did this blood get here, and where in the world did it come from!?[w]At this rate, it is just as if...\"[p]",
+  "en": "\"Then when did this blood get here, and where in the world did it come from!?[w]Why, it is just as if...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -17961,7 +17961,7 @@
   "label": 39110,
   "msg": "1c5030",
   "jp": "ということは、やはりこれは…………[n][c:0066][choice:210f0000]これは本物の心霊写真[c:00d9:0800][/choice][choice:220f0000]本物のはずはない[c:00d9:0800][/choice][c:0067]",
-  "en": "Which meant that this really was...[n][c:0066][choice:210f0000]A genuine spirit photo[c:00d9:0800][/choice][choice:220f0000]It can't be genuine[c:00d9:0800][/choice][c:0067]",
+  "en": "Which meant that this, after all...[n][c:0066][choice:210f0000]Is a genuine spirit photo[c:00d9:0800][/choice][choice:220f0000]Can't be genuine[c:00d9:0800][/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -18016,7 +18016,7 @@
   "label": 39112,
   "msg": "1c5548",
   "jp": "ということは、この写真は………[n][c:0066][choice:210f0000]本物の心霊写真[c:00d9:0800][/choice][choice:220f0000]本物のはずはない[c:00d9:0800][/choice][c:0067]",
-  "en": "Which meant that this photo was...[n][c:0066][choice:210f0000]A genuine spirit photo[c:00d9:0800][/choice][choice:220f0000]It can't be genuine[c:00d9:0800][/choice][c:0067]",
+  "en": "Which meant that this photo...[n][c:0066][choice:210f0000]Is a genuine spirit photo[c:00d9:0800][/choice][choice:220f0000]Can't be genuine[c:00d9:0800][/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -18049,7 +18049,7 @@
   "label": 31401,
   "msg": "1c5940",
   "jp": "血塗れの椅子を眺めていたぼくらだけでなく、[n]鑑識やあの佐々木課長までもが手を止め、[n][wait:15]声の主に目を向ける。[p]",
-  "en": "Not only the three of us, who had been looking at the bloodied seat, but the forensic team and even Chief Sasaki stopped what they were doing [wait:15]and turned to look at its owner.[p]",
+  "en": "Not only the three of us, who had been looking at the bloodied seat, but the forensic team and even Chief Sasaki stopped what they were doing [wait:15]and turned to look at the speaker.[p]",
   "status": "done",
   "notes": ""
  },
@@ -18071,7 +18071,7 @@
   "label": 31401,
   "msg": "1c5ac0",
   "jp": "「そう、[var:c512]。[w][c:038d:37008000]日本の演劇界が誇る、天才[var:c712]よ」[p]",
-  "en": "\"Yes. [var:c512].[w][c:038d:37008000]The genius of a [var:c712] who is the pride of the Japanese theater world.\"[p]",
+  "en": "\"Yes. [var:c512].[w][c:038d:37008000]A genius of a [var:c712], and the pride of the Japanese theater world.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -18610,7 +18610,7 @@
   "label": 39111,
   "msg": "1c7b2c",
   "jp": "こんなものを見つけたら、普通はまず[n]身近な相手に相談するはずだ。[w]それをしなかったということは……[n]誰か知られたくない相手がいたからか？[p]",
-  "en": "Anyone who found a thing like this would normally talk to someone close to them first.[w]If she hadn't done so... was it because there was someone she didn't want to know?[p]",
+  "en": "Anyone who found a thing like this would normally talk to someone close to them first.[w]If she hadn't done so... was it because there was someone she wanted to keep it from?[p]",
   "status": "done",
   "notes": ""
  },
@@ -18621,7 +18621,7 @@
   "label": 39111,
   "msg": "1c7be0",
   "jp": "状況的に同じ劇団の共演者が付き添っても[n]おかしくはないはずなのに、敢えてそれを[n]しなかった……[p]",
-  "en": "Under the circumstances, it wouldn't have been odd for another actor from the company to come along with her, and yet she had chosen not to have that...[p]",
+  "en": "Under the circumstances, it wouldn't have been odd for a fellow actor from the company to come along with her, and yet she had made a point of coming alone...[p]",
   "status": "done",
   "notes": ""
  },
@@ -18676,7 +18676,7 @@
   "label": 39113,
   "msg": "1c8004",
   "jp": "ということは、この写真は………[n][c:0066][choice:210f0000]本物の心霊写真[c:00d9:0800][/choice][choice:220f0000]本物のはずはない[c:00d9:0800][/choice][c:0067]",
-  "en": "Which meant that this photo was...[n][c:0066][choice:210f0000]A genuine spirit photo[c:00d9:0800][/choice][choice:220f0000]It can't be genuine[c:00d9:0800][/choice][c:0067]",
+  "en": "Which meant that this photo...[n][c:0066][choice:210f0000]Is a genuine spirit photo[c:00d9:0800][/choice][choice:220f0000]Can't be genuine[c:00d9:0800][/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -18795,7 +18795,7 @@
   "label": 31501,
   "msg": "1c8970",
   "jp": "がらんとした板張りの稽古場。[w]その真ん中で身も世もなく嘆く姿は、[n]よく出来た芝居のワンシーンのようだった。[p]",
-  "en": "A bare rehearsal room with a wooden floor.[w]The man in the middle of it, beside himself with grief, might have been a scene from a well-made play.[p]",
+  "en": "A bare rehearsal room with a wooden floor.[w]The sight of him in the middle of it, beside himself with grief, might have been a scene from a well-made play.[p]",
   "status": "done",
   "notes": ""
  },
@@ -18916,7 +18916,7 @@
   "label": 31501,
   "msg": "1c8ff0",
   "jp": "突然過ぎる人の死は、残された人達の[n]心まで狂わせてしまう。[w][c:089c:8080800014000000][wait:20][c:089c:8080800000000000][c:0899:05000000]ぼくらはそんな光景を、今まで何度[n]目にしてきたことだろう。[p]",
-  "en": "A death that comes too suddenly will derange even the hearts of those left behind.[w][c:089c:8080800014000000][wait:20][c:089c:8080800000000000][c:0899:05000000]How many times had we witnessed scenes like this one?[p]",
+  "en": "A death that comes too suddenly can drive even those left behind out of their minds.[w][c:089c:8080800014000000][wait:20][c:089c:8080800000000000][c:0899:05000000]How many times had we witnessed scenes like this one?[p]",
   "status": "done",
   "notes": ""
  },
@@ -19983,7 +19983,7 @@
   "label": 31703,
   "msg": "1cc9f4",
   "jp": "「この作品がようやく報われる……[pause:00000000]って」[n]「報われる……？」[p]",
-  "en": "\"That this play would finally get its due... [pause:00000000]I thought.\"[n]\"Its due...?\"[p]",
+  "en": "\"I thought... this play would finally get its due...[pause:00000000]\"[n]\"Its due...?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -20390,7 +20390,7 @@
   "label": 31901,
   "msg": "1ce298",
   "jp": "「それは[var:e412]だったんじゃない？」[p]",
-  "en": "\"Those were probably, like, a [var:e412], right?\"[p]",
+  "en": "\"That was probably, like, a [var:e412], right?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -20709,7 +20709,7 @@
   "label": 32001,
   "msg": "1cf3cc",
   "jp": "「こうして先輩と二人で事件を検証するのも、[n]随分と久しぶりでありますな」[p]",
-  "en": "\"It has been quite some time since I last examined a case like this, just the two of us, Senpai, sir.\"[p]",
+  "en": "\"It has been quite some time since the two of us last examined a case together like this, Senpai, sir.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -21259,7 +21259,7 @@
   "label": 32102,
   "msg": "1d184c",
   "jp": "「もしかして、それを苦に自殺とか？」[w]「あくまで可能性の話ですが、[n]決してないわけじゃないと思うんです」[p]",
-  "en": "\"And that perhaps it tormented her into suicide?\"[w]\"It's only a possibility, but I don't think we can rule it out.\"[p]",
+  "en": "\"Then perhaps that drove her to suicide, sir?\"[w]\"It's only a possibility, but I don't think we can rule it out.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -21633,7 +21633,7 @@
   "label": 39218,
   "msg": "1d35a0",
   "jp": "焦った犯人はどうにかして佐伯さんから鍵の[n]番号を聞き出すと、そこに五十嵐さんの遺体を[n]運び込み、敢えて落下事故を演出してみせた。[p]",
-  "en": "The panicked culprit somehow got the number of the lock out of Saeki-san, carried Igarashi-san's body up there, and deliberately staged a fatal fall.[p]",
+  "en": "The panicked culprit somehow got the combination of the lock out of Saeki-san, carried Igarashi-san's body up there, and deliberately staged a fatal fall.[p]",
   "status": "done",
   "notes": ""
  },
@@ -21688,7 +21688,7 @@
   "label": 38301,
   "msg": "1d3954",
   "jp": "「いえ、思いません………」[w]思いませんけど、ちょっとからかってみたかった[n]だけです、とは死んでも口にしない。[p]",
-  "en": "\"No, I don't...\"[w]I didn't suppose so at all, I'd only wanted to tease her a little. Not that I would ever say that aloud, even on pain of death.[p]",
+  "en": "\"No, I don't...\"[w]I didn't suppose so at all. I'd only wanted to tease her a little. Not that I would ever say that aloud, even on pain of death.[p]",
   "status": "done",
   "notes": ""
  },
@@ -22557,7 +22557,7 @@
   "label": 39214,
   "msg": "1d6b18",
   "jp": "三年前に初演されているにも関わらず、その時[n]主演するはずだった看板女優の辻さやか。[w]彼女も舞台の初日前日に、[n]交通事故で亡くなってる。[p]",
-  "en": "The play had been given its premiere three years ago, and yet the star actress who was to have had the lead back then, Sayaka Tsuji,[w]had also died, in a traffic accident on the day before opening night.[p]",
+  "en": "The play had its premiere three years ago, and the star actress who was to have had the lead back then was Sayaka Tsuji.[w]She, too, had died the day before opening night, in a traffic accident.[p]",
   "status": "done",
   "notes": ""
  },
@@ -23569,7 +23569,7 @@
   "label": 32501,
   "msg": "1dadbc",
   "jp": "[rb:あご]顎[/rb]に指を添えて考え込む賀茂泉警部補に触発され、[n]小暮さんも難しい顔を浮かべて腕組みをする。[w]簡単にカードの持ち主が分かるかと思われたが、[n]どうやら新しい謎が生まれてしまったようだ。[p]",
-  "en": "Lieutenant Kamoizumi put a finger to her chin and sank into thought. Inspired by her example, Kogure-san folded his arms and put on a difficult face as well.[w]I'd thought we would find out easily enough who had the card, but instead a new mystery seemed to have been born.[p]",
+  "en": "Lieutenant Kamoizumi put a finger to her chin and sank into thought. Following her example, Kogure-san folded his arms and frowned in concentration.[w]I'd thought we would find out easily enough who had the card, but instead a new mystery seemed to have been born.[p]",
   "status": "done",
   "notes": ""
  },
@@ -23778,7 +23778,7 @@
   "label": 32601,
   "msg": "1dbbc4",
   "jp": "中には[rb:もんがいかん]門外漢[/rb]も甚だしいぼくでさえ、名前を[n]聞いたことのある賞のトロフィーも置かれている。[p]",
-  "en": "Among them stood a trophy for an award whose name even I knew, about as complete an outsider as there could be.[p]",
+  "en": "Among them stood a trophy for an award that even I, about as complete an outsider as there could be, had heard of.[p]",
   "status": "done",
   "notes": ""
  },
@@ -24031,7 +24031,7 @@
   "label": 32601,
   "msg": "1dc980",
   "jp": "安藤さんはスノコに通じる鍵の番号を[n]知っている以上、犯人である可能性は高い。[p]",
-  "en": "Ando-san knew the number of the lock that led to the grid. That alone made him a strong suspect.[p]",
+  "en": "Ando-san knew the combination to the lock that led to the grid. That alone made him a strong suspect.[p]",
   "status": "done",
   "notes": ""
  },
@@ -24713,7 +24713,7 @@
   "label": 32801,
   "msg": "1df1b4",
   "jp": "「いいんですよ、あいつも芸術家の御多分に[n]漏れず、神経質なところがありますから。[w]㊤㊥㊦それより、役に立つ話は聞けましたか？」[w]「ええ、まぁ……」[p]",
-  "en": "\"Please, don't worry. He's no exception to the rule about artists, he can be highly strung.[w]More to the point, did you learn anything useful?\"[w]\"Well, sort of...\"[p]",
+  "en": "\"Please, don't worry. Like most artists, he can be a bit high-strung.[w]More to the point, did you learn anything useful?\"[w]\"Well, sort of...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -24779,7 +24779,7 @@
   "label": 32801,
   "msg": "1df56c",
   "jp": "「一度ならず二度までも主演女優が死んだ舞台[n]となると、マイナスイメージが付き纏うってんで、[n]今まさに[rb:も]揉[/rb]めてる最中ですよ」[p]",
-  "en": "\"A play whose leading actress has died not once but twice is bound to have a negative image hanging over it, they say. We're right in the middle of a dispute about it.\"[p]",
+  "en": "\"A play that has lost its leading lady not once but twice is bound to have a negative image hanging over it, they say. We're right in the middle of a dispute about it.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -25406,7 +25406,7 @@
   "label": 32901,
   "msg": "1e1838",
   "jp": "「佐伯さんも安藤さんも、ともにスノコに通じる[n]鍵の番号は知っていたようであります」[p]",
-  "en": "\"It appears that both Saeki-san and Ando-san knew the number of the lock that leads to the grid.\"[p]",
+  "en": "\"It appears that both Saeki-san and Ando-san knew the combination to the lock that leads to the grid, ma'am.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -25439,7 +25439,7 @@
   "label": 32901,
   "msg": "1e19fc",
   "jp": "「まずは状況と証拠を固めて、その上で[n]慎重に進めていかないと……」[w]「そうでありますね」[p]",
-  "en": "\"First we secure the circumstances and the evidence, and then we proceed with care...\"[w]\"That is true, ma'am.\"[p]",
+  "en": "\"We must first establish the circumstances and secure the evidence, and then proceed with care...\"[w]\"That is true, ma'am.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -25769,7 +25769,7 @@
   "label": 32912,
   "msg": "1e2ca8",
   "jp": "「ないのは予定じゃなくて、車の購入資金だって」[w]「そんなことないです。[w]ぼくだって一応、貯金ぐらいありますよ」[p]",
-  "en": "\"It is not plans that you lack, it is the money to buy one.\"[w]\"That's not true.[w]Even I have some savings, you know.\"[p]",
+  "en": "\"What you lack is not plans but the money to buy a car.\"[w]\"That's not true.[w]Even I have some savings, you know.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -26418,7 +26418,7 @@
   "label": 33001,
   "msg": "1e56b0",
   "jp": "「そして３人で撮影する時、[n]ピントの真ん中にあたるのはセンターの人物だ」[p]",
-  "en": "\"And when three people pose together, the center of the focus falls on the one in the middle.\"[p]",
+  "en": "\"And when three people pose together, the camera is focused on the one in the center.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -27067,7 +27067,7 @@
   "label": 33001,
   "msg": "1e7c68",
   "jp": "「それに、これが人の手で作られたものだと[n]すれば、写真加工の技術の線から誰の仕業かと[n]たどることも出来るだろう」[p]",
-  "en": "\"What's more, if it was made by human hands, you should be able to trace whose work it is from the photo-editing angle.\"[p]",
+  "en": "\"What's more, if it was made by human hands, you could probably trace whose work it is through the photo-editing skills involved.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -30070,7 +30070,7 @@
   "label": 33701,
   "msg": "1f502c",
   "jp": "[c:00cd:ffff]「この間音響がチェックしてて気付いたらしいん[n][c:00ce][c:00cd:ffff]だけど、入ってるはずのない女の人の声で、[n][c:00ce][c:00cd:ffff]『殺してやる』って聞こえたって……」[p]",
-  "en": "[c:00cd:ffff]\"Apparently sound noticed it when they were checking it the other day.[c:00ce][c:00cd:ffff] There's this woman's voice that's not supposed to be there,[c:00ce][c:00cd:ffff] and it goes, 'I'll kill you'...\"[p]",
+  "en": "[c:00cd:ffff]\"Apparently the sound guys noticed it when they were checking the CD the other day.[c:00ce][c:00cd:ffff] There's this woman's voice that's not supposed to be there,[c:00ce][c:00cd:ffff] and it goes, 'I'll kill you'...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -30730,7 +30730,7 @@
   "label": 33801,
   "msg": "1f7ad4",
   "jp": "煙草の先端に灯った小さな火が、最初は[n]動揺からか細かに揺れていたのだが、煙草が[n]短くなるにつれ、徐々にそれも落ち着いていく。[w]これならばもう、話を聞いても大丈夫だろう。[p]",
-  "en": "At first the little flame at its tip quivered, perhaps because he was so shaken, but as the cigarette burned shorter, it gradually grew steady.[w]By now, I judged, it would be all right to ask him some questions.[p]",
+  "en": "At first the small glow at the tip of his cigarette quivered, perhaps because he was so shaken, but as the cigarette burned shorter, it gradually grew steady.[w]By now, I judged, it would be all right to ask him some questions.[p]",
   "status": "done",
   "notes": ""
  },
@@ -31258,7 +31258,7 @@
   "label": 33801,
   "msg": "1f9a68",
   "jp": "仕方がない。ここは㊤㊥㊥[n][c:0066][choice:f90e0000]「編纂室へ帰ろう」[/choice][choice:fa0e0000]「安藤さんに会いにいこう」[/choice][choice:fb0e0000]「第一発見者に会って話を聞こう」[/choice][c:0067]",
-  "en": "Oh, well. Our next move was...[n][c:0066][choice:f90e0000]\"Back to the Compilation Office.\"[/choice][choice:fa0e0000]\"Let's go see Ando-san.\"[/choice][choice:fb0e0000]\"Let's talk to whoever found the body.\"[/choice][c:0067]",
+  "en": "Oh, well. Our next move was...[n][c:0066][choice:f90e0000]\"Back to the Compilation Office.\"[/choice][choice:fa0e0000]\"Let's go see Ando-san.\"[/choice][choice:fb0e0000]\"Let's see the man who found the body.\"[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -32050,7 +32050,7 @@
   "label": 34001,
   "msg": "1fc7f4",
   "jp": "「いや！㌻[pause:00000000]言わないでぇっ！！」[p]",
-  "en": "\"No![pause:00000000] Don't say iiit!!\"[p]",
+  "en": "\"No![pause:00000000] Don't say it!!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -32325,7 +32325,7 @@
   "label": 34101,
   "msg": "1fd8c4",
   "jp": "「そうです。[w]それにあのロッカーには全部鍵がついていて、[n]合鍵がないと開けられないから、誰かが勝手に[n]入れておくなんて出来ないはずなんです……！」[p]",
-  "en": "\"Yes.[w]And, um, those lockers all have locks. You can't open them without the spare key. So nobody should have been able to just put it in there...!\"[p]",
+  "en": "\"Yes.[w]And, um, those lockers all have locks. You can't open someone else's without the spare key. So nobody should have been able to just put it in there...!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -32402,7 +32402,7 @@
   "label": 34101,
   "msg": "1fdddc",
   "jp": "「いえ、家はすぐ近くですか……ら…………」[w]言いながら携帯電話を開いた初芝さんの顔から、[n]さーっと血の気が引いていく。[p]",
-  "en": "\"Oh, no, my house is close by, s... o...\"[w]As she spoke, Hatsushiba-san opened her cell phone, and the blood drained from her face.[p]",
+  "en": "\"Oh, no, my house is just around the... corner...\"[w]As she spoke, Hatsushiba-san opened her cell phone, and the blood drained from her face.[p]",
   "status": "done",
   "notes": ""
  },

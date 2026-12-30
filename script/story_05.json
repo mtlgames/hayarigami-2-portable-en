@@ -1194,7 +1194,7 @@
   "label": 41401,
   "msg": "284184",
   "jp": "「どうしたんです、小暮さん？」[w]「はぁ……実は自分、[n]恥ずかしながらカナヅチでありまして…………」[p]",
-  "en": "\"What's the matter, Kogure-san?\"[w]\"Well, sir... The truth is, I am ashamed to say, in the water I sink like a hammer...\"[p]",
+  "en": "\"What's the matter, Kogure-san?\"[w]\"Well, sir... The truth is, I am ashamed to say, in the water I sink like a stone...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -2932,7 +2932,7 @@
   "label": 41431,
   "msg": "289bac",
   "jp": "話の腰を折られた楡枝支配人は、[n]困惑したようにぼくと賀茂泉警部補のやりとりを[n]見守っている。[p]",
-  "en": "Interrupted in mid-story, Manager Nireeda watched the exchange between me and Lieutenant Kamoizumi in apparent bewilderment.[p]",
+  "en": "Cut off just as her story was about to begin, Manager Nireeda watched the exchange between me and Lieutenant Kamoizumi in apparent bewilderment.[p]",
   "status": "done",
   "notes": ""
  },
@@ -3911,7 +3911,7 @@
   "label": 41611,
   "msg": "28d4a4",
   "jp": "「放っておきなさい、[name:0]くん。[n]一度痛い目に合えば、[n]少しは学習するに違いないから」[p]",
-  "en": "\"Leave her be, [name:0]-kun. Once she has been properly burned, she is bound to learn something.\"[p]",
+  "en": "\"Leave her be, [name:0]-kun. One painful experience, and she is bound to learn at least a little something.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -4692,7 +4692,7 @@
   "label": 41802,
   "msg": "29015c",
   "jp": "繰り返すゆうかさんの瞳を正面から見据え、[n]賀茂泉警部補がゆっくりと頷いた。[w]ぼくや小暮さんの間にも、緊張が高まっていく。[p]",
-  "en": "Looking straight into Yuuka-san's eyes as she echoed the words, Lieutenant Kamoizumi slowly nodded.[w]The tension mounted between Kogure-san and me as well.[p]",
+  "en": "Looking straight into Yuuka-san's eyes as she echoed the words, Lieutenant Kamoizumi slowly nodded.[w]The tension mounted in Kogure-san and me as well.[p]",
   "status": "done",
   "notes": ""
  },
@@ -4703,7 +4703,7 @@
   "label": 41802,
   "msg": "2901f8",
   "jp": "天上天下唯我独尊を地で行く賀茂泉警部補が、[n]「世界でもっとも恐ろしい」とまで言うものとは、[n]一体なんなのだろう？[p]",
-  "en": "Lieutenant Kamoizumi honestly believed that she alone was to be revered in heaven and on earth. What could something be, for her to call it \"the most terrifying in the world\"?[p]",
+  "en": "Lieutenant Kamoizumi went through life as if she alone were to be revered in heaven and on earth. What could it possibly be, if even she called it \"the most terrifying thing in the world\"?[p]",
   "status": "done",
   "notes": ""
  },
@@ -5539,7 +5539,7 @@
   "label": 41901,
   "msg": "292eb8",
   "jp": "すっかり話に当てられて、[n]ゆうかさんは陰鬱な表情を浮かべている。[n]それを見て、兄さんはゆうかさんに、[n]曰くありげな顔を向けた。[p]",
-  "en": "Thoroughly affected by the story, Yuuka-san wore a gloomy look. Seeing that, my brother turned a meaningful face toward her.[p]",
+  "en": "The story had thoroughly gotten to Yuuka-san, and her face was gloomy. Seeing that, my brother gave her a meaningful look.[p]",
   "status": "done",
   "notes": ""
  },
@@ -6606,7 +6606,7 @@
   "label": 42101,
   "msg": "297138",
   "jp": "「大丈夫か？㌻顔色が悪いようだが」[w][wait:40]「そんなことないよ。㊤㊥㊦うん、大丈夫」[p]",
-  "en": "\"Are you all right? You look pale.\"[w][wait:40]\"It's nothing like that. --Yeah, I'm fine.\"[p]",
+  "en": "\"Are you all right? You look pale.\"[w][wait:40]\"No, it's nothing. --Yeah, I'm fine.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -7948,7 +7948,7 @@
   "label": 42303,
   "msg": "29b3ac",
   "jp": "それからたった数十分、[n]酒にあっさり呑まれたゆうかさんは、[n]ぼくの隣で理不尽な愚痴を吐き出す[n]マシンと化していた。[p]",
-  "en": "A few dozen minutes later, the alcohol had swallowed Yuuka-san whole, and the seat beside me was occupied by a machine for spewing unreasonable complaints.[p]",
+  "en": "Less than an hour later, the drink had gotten the better of Yuuka-san, and the seat beside me was occupied by a machine for spewing unreasonable complaints.[p]",
   "status": "done",
   "notes": ""
  },
@@ -8619,7 +8619,7 @@
   "label": 42501,
   "msg": "29d51c",
   "jp": "「歳を取るってことは、[n]別れの数が増えていくってことだからな。[w]㊤㊥㊦ほら、もっと飲めよ」[p]",
-  "en": "\"Getting older means the number of partings keeps going up, that's all.[w]--Here, drink up.\"[p]",
+  "en": "\"The older you get, the more goodbyes there are, that's all.[w]--Here, drink up.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -9213,7 +9213,7 @@
   "label": 42601,
   "msg": "29f548",
   "jp": "「あら、こんな時間に……？[w]すみません、ちょっと失礼しますね」[w][c:038d:70008000][c:0399:00000100]「はい」[p]",
-  "en": "\"Oh my, at this hour...?[w]I'm sorry, please excuse me a moment.\"[w][c:038d:70008000][c:0399:00000100]\"Yes?\"[p]",
+  "en": "\"Oh my, at this hour...?[w]I'm sorry, please excuse me a moment.\"[w][c:038d:70008000][c:0399:00000100]\"Of course.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -9433,7 +9433,7 @@
   "label": 42801,
   "msg": "2a05a8",
   "jp": "飲み過ぎた翌日の目覚めほど不愉快なものは、[n]この世に二つとないだろう。[w]点滴が功を奏したのか、吐き気こそないが、[n]砂でも詰まっているかのように頭が重い。[p]",
-  "en": "There can't be two things in this world as unpleasant as waking up the day after drinking too much.[w]Perhaps thanks to the drip I didn't feel sick, but my head was as heavy as if it had been packed with sand.[p]",
+  "en": "There can't be anything in this world quite as unpleasant as waking up the day after drinking too much.[w]Perhaps thanks to the drip I didn't feel sick, but my head was as heavy as if it had been packed with sand.[p]",
   "status": "done",
   "notes": ""
  },
@@ -10126,7 +10126,7 @@
   "label": 43201,
   "msg": "2a3340",
   "jp": "「相手は道明寺と名乗ったんですか！？」[w]「はぁ……男性の…………何か問題でも？」[p]",
-  "en": "\"The person on the phone gave his name as Domyoji!?\"[w]\"Er, yes, sir... a man, he was... Is something wrong?\"[p]",
+  "en": "\"The person who answered gave the name Domyoji!?\"[w]\"Er, yes, sir... It was a man... Is something wrong?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -10280,7 +10280,7 @@
   "label": 43201,
   "msg": "2a3b1c",
   "jp": "いずれにしても、ぼくは道明寺を一筋縄で[n]信用出来る相手だとは思っていない。[w]ただ一つ確かなことは、[n]彼がこの事件を既に把握していること。[p]",
-  "en": "In any case, I didn't consider Domyoji someone I could simply trust.[w]Only one thing was certain: he already knew all about this case.[p]",
+  "en": "In any case, I didn't consider Domyoji someone I could simply trust.[w]This much was certain: he already knew all about this case.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11732,7 +11732,7 @@
   "label": 43301,
   "msg": "2a86cc",
   "jp": "どうにかボルテージの下がった[n]賀茂泉警部補だったが……立ち去り際、[n]細い指でびしっと副支配人を指さした。[p]",
-  "en": "Lieutenant Kamoizumi's voltage had come down at last, but... as she was leaving, she jabbed a slender finger straight at the assistant manager.[p]",
+  "en": "Lieutenant Kamoizumi had simmered down somewhat, but... as she was leaving, she jabbed a slender finger straight at the assistant manager.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11809,7 +11809,7 @@
   "label": 43401,
   "msg": "2a8ce8",
   "jp": "「そうやって口を塞いだところで、いずれ人の噂は[n]広まるものだし、そうして捜査を遅らせれば[n]遅らせるだけ、こうして被害も拡大して[n]取り返しがつかなくなるというのに」[p]",
-  "en": "\"You may keep people's mouths shut like that, but sooner or later rumors will spread. And the longer you delay the investigation, the more victims there will be, just like this, until it is past repairing.\"[p]",
+  "en": "\"You may keep people's mouths shut like that, but sooner or later rumors will spread. And the longer you delay the investigation, the more victims there will be, just like this, until the damage is beyond repair.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -11875,7 +11875,7 @@
   "label": 43401,
   "msg": "2a9130",
   "jp": "いくら真実から目を背け、[n]無かったことにしようとしても……[n]心の奥底の不安までは偽りきれない。[p]",
-  "en": "However much you avert your eyes from the truth and try to pretend it never happened... you can't deceive the fear at the bottom of your heart.[p]",
+  "en": "However much you avert your eyes from the truth and try to pretend it never happened... you can't lie away the fear at the bottom of your heart.[p]",
   "status": "done",
   "notes": ""
  },
@@ -12645,7 +12645,7 @@
   "label": 43802,
   "msg": "2abb80",
   "jp": "「正直申しまして、それはかなり苦しいです。[w]ご覧のとおり、今のような観光シーズンでも、[n]これだけのお客様しかお見えでないので……」[p]",
-  "en": "\"To be frank, we are in considerable difficulty.[w]As you can see, even now, in the tourist season, this is all the guests we have...\"[p]",
+  "en": "\"To be frank, we are in considerable difficulty.[w]As you can see, even now, in the tourist season, these few guests are all we have...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -13976,7 +13976,7 @@
   "label": 44025,
   "msg": "2b1408",
   "jp": "これはひょっとして、模倣犯の仕業ではないか？[w]そこにどんな理由があるのかはまだ見えてこないが、[n]その何者かは過去に起こった事件を調べ、[n]それを巧みに利用した。[p]",
-  "en": "Could this be the work of a copycat?[w]I couldn't yet see what the reason might be, but that someone had looked into the past cases and made clever use of them.[p]",
+  "en": "Could this be the work of a copycat?[w]I couldn't yet see what the reason might be, but whoever it was had looked into the past cases and made clever use of them.[p]",
   "status": "done",
   "notes": ""
  },
@@ -14625,7 +14625,7 @@
   "label": 44401,
   "msg": "2b3b34",
   "jp": "「捜査に首をつっこんで厄介事のタネを増やしてきた、[n]の間違いじゃないのか？」[p]",
-  "en": "\"Don't you mean cases where you stuck your nose in and sowed the seeds of more trouble?\"[p]",
+  "en": "\"Don't you mean cases where you stuck your nose in and made even more trouble?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -15175,7 +15175,7 @@
   "label": 44502,
   "msg": "2b5c70",
   "jp": "「確かに……ぼくらでは気付かないことにも、[n]兄さん達なら気付くかもしれない」[p]",
-  "en": "\"That's true... You two might notice things that we'd miss.\"[p]",
+  "en": "\"That's true... You and Yuuka-san might notice things that we'd miss, Nii-san.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -15472,7 +15472,7 @@
   "label": 44611,
   "msg": "2b6dec",
   "jp": "血なまぐさい話にも関わらず、[n]目を輝かせるゆうかさんには[n]思わず苦笑を漏らしてしまう。[p]",
-  "en": "Despite the gory subject, Yuuka-san's eyes were shining. I couldn't help but let out a wry smile.[p]",
+  "en": "Despite the gory subject, Yuuka-san's eyes were shining. I couldn't help a wry smile.[p]",
   "status": "done",
   "notes": ""
  },
@@ -15505,7 +15505,7 @@
   "label": 44621,
   "msg": "2b711c",
   "jp": "「小娘！㌻これは現実の事件だぞ！　[n]映画みたいとは不謹慎な……！」[p]",
-  "en": "\"Hey, girlie! This is a real case! Calling it a movie is downright disrespectful...!\"[p]",
+  "en": "\"Hey, girlie! This is a real case! Comparing it to a movie is downright disrespectful...!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -16242,7 +16242,7 @@
   "label": 44701,
   "msg": "2b9998",
   "jp": "国民の血税で支えられている国家公務員としては[n]心苦しい限りだが、とりあえず、ぼくらの不在で[n]誰かが困り果てるということもないだろう。[p]",
-  "en": "As a public servant supported by the hard-earned taxes of the people, it pained me deeply. But at any rate, nobody was likely to be at their wits' end because we weren't there.[p]",
+  "en": "As a public servant supported by the hard-earned taxes of the people, I felt deeply guilty about it. But at any rate, nobody was likely to be at their wits' end because we weren't there.[p]",
   "status": "done",
   "notes": ""
  },
@@ -16660,7 +16660,7 @@
   "label": 44701,
   "msg": "2bb0b8",
   "jp": "「私達が研究しているのは子供じみた[n]怪談ではなく、何故その噂が生まれてくるのかという[n]システムなんです！」[p]",
-  "en": "\"What we research isn't childish ghost stories. It's the system, like, why those rumors are born in the first place!\"[p]",
+  "en": "\"We don't research childish ghost stories! We research the system, like, how and why those rumors get started in the first place!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -17936,7 +17936,7 @@
   "label": 45101,
   "msg": "2bffe8",
   "jp": "「ある意味ではそうね。[n]だけどマッドといっても、[n]完全に狂乱しているわけではない」[p]",
-  "en": "\"In a sense, yes. But though I say mad, this is not someone completely out of their mind.\"[p]",
+  "en": "\"In a sense, yes. But 'mad' does not mean this is someone completely out of their mind.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -18167,7 +18167,7 @@
   "label": 45201,
   "msg": "2c0ca8",
   "jp": "「今の話をどう聞いていたら、[n]そういう結論に達するの？　[n]全く、こんな人達が私の部下だなんて、[n]腹立たしくて首をしめてやりたくなるわ」[p]",
-  "en": "\"How must one listen to what I just said to arrive at such a conclusion? Honestly, to think that people like you are my subordinates. It makes me so angry I could wring your necks.\"[p]",
+  "en": "\"How on earth did you get from what I just said to a conclusion like that? Honestly, to think that people like you are my subordinates. It makes me so angry I could wring your necks.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -18310,7 +18310,7 @@
   "label": 45201,
   "msg": "2c13ac",
   "jp": "「丑の刻参りだって本当に効果があるのなら、[n]今頃、警視庁は変死体の確認で[n]てんやわんやになっているわ」[p]",
-  "en": "\"If the curse of the ox hour really worked, the Metropolitan Police would be in utter chaos right now, trying to identify all the unnatural deaths.\"[p]",
+  "en": "\"If the curse of the ox hour really worked, the Metropolitan Police would be in utter chaos by now, with all the unexplained corpses to examine.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -18409,7 +18409,7 @@
   "label": 45201,
   "msg": "2c17ec",
   "jp": "「それはまた、[n]自己顕示欲の強い犯人でありますな」[p]",
-  "en": "\"Then this is a culprit with a powerful craving for attention indeed.\"[p]",
+  "en": "\"Then this culprit must have a powerful craving for attention indeed, ma'am.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -18420,7 +18420,7 @@
   "label": 45201,
   "msg": "2c1884",
   "jp": "「オカルトマニアなんて、[n]大なり小なり自己顕示欲の塊みたいなものよ」[p]",
-  "en": "\"Occult maniacs are all bundles of craving for attention, to a greater or lesser degree.\"[p]",
+  "en": "\"Occult maniacs are all desperate for attention, to a greater or lesser degree.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -20433,7 +20433,7 @@
   "label": 45601,
   "msg": "2c82d4",
   "jp": "一夜の楽しい思い出ではなく、[n]臓器を抜かれた傷口を抱えたまま㊤㊥㊦。[n]まるで自分が物語の中の登場人物に[n]なった気分だ。[p]",
-  "en": "Left not with memories of one delightful night, but with the wound where an organ had been taken--. I felt as if I had become a character in a story myself.[p]",
+  "en": "Left not with memories of one delightful night, but with the wound where an organ had been taken... I felt as if I had become a character in a story myself.[p]",
   "status": "done",
   "notes": ""
  },
@@ -20532,7 +20532,7 @@
   "label": 45601,
   "msg": "2c88ac",
   "jp": "「あのぉ……もうよろしいでしょうか？」[w]谷さんがあたりを気にしながらおずおずと言った。[p]",
-  "en": "\"Um... Will that be all, sir?\"[w]Tani-san asked timidly, glancing around him.[p]",
+  "en": "\"Um... Will that be all?\"[w]Tani-san asked timidly, glancing around him.[p]",
   "status": "done",
   "notes": ""
  },
@@ -21940,7 +21940,7 @@
   "label": 46101,
   "msg": "2cd7e4",
   "jp": "「よくテレビで言うじゃないか、一度人を殺したやつは、[n]その感覚が忘れられなくて繰り返すって」[p]",
-  "en": "\"They're always saying it on television, aren't they? Once a person's killed, they can't forget the feeling, so they do it again.\"[p]",
+  "en": "\"They're always saying it on television, aren't they? Once a person's killed someone, they can't forget the feeling, so they do it again.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -22413,7 +22413,7 @@
   "label": 46401,
   "msg": "2cf4f4",
   "jp": "翌日㊤㊥㊦。[n]窓の外は、この日もまた荒れ模様だ。[p]",
-  "en": "The next day--. Outside the window, the weather was as wild as ever.[p]",
+  "en": "The next day. Outside the window, the weather was as wild as ever.[p]",
   "status": "done",
   "notes": ""
  },
@@ -22974,7 +22974,7 @@
   "label": 46601,
   "msg": "2d12cc",
   "jp": "普通の人間なら近づくこともなさそうだが、[n]何しろ相手は『あの』兄さんだ。[n]万が一を考え、[n]ぼくと小暮さんは封鎖された別館へとやってきた。[p]",
-  "en": "No ordinary person would have any reason to go near it, but this was 'that' brother of mine we were talking about. Just in case, Kogure-san and I came to the sealed-off annex.[p]",
+  "en": "No ordinary person would have any reason to go near it, but this was my brother we were talking about. Just in case, Kogure-san and I came to the sealed-off annex.[p]",
   "status": "done",
   "notes": ""
  },
@@ -24899,7 +24899,7 @@
   "label": 47421,
   "msg": "2d85c0",
   "jp": "血染めのバスルーム、[w]氷漬けの被害者、[w]腹部に残る縫合の痕、[w]鏡に赤黒く描かれた火蜥蜴の紋様……[p]",
-  "en": "A bloodstained bathroom,[w]a victim packed in ice,[w]the marks of sutures on his abdomen,[w]a fire salamander drawn on the mirror in dark red...[p]",
+  "en": "A bloodstained bathroom,[w]a victim packed in ice,[w]the marks of sutures on his torso,[w]a fire salamander drawn on the mirror in dark red...[p]",
   "status": "done",
   "notes": ""
  },
@@ -25218,7 +25218,7 @@
   "label": 47435,
   "msg": "2d99b8",
   "jp": "社会の裏に潜む闇の部分は計り知れない。[w]現に被害者はいずれも死亡してないということは、[n]腹部だけでなく内部の処理も[n]きちんとされているということだ。[p]",
-  "en": "There is no telling how deep the darkness runs on the underside of society.[w]And the fact that none of the victims had died meant that the work inside them had been done properly, not just the abdomen.[p]",
+  "en": "There was no telling how deep the darkness ran on the underside of society.[w]And the fact that none of the victims had died meant that the work inside them had been done properly, not just the stitching on the outside.[p]",
   "status": "done",
   "notes": ""
  },
@@ -25416,7 +25416,7 @@
   "label": 47001,
   "msg": "2da77c",
   "jp": "「特に気付きませんでした……と申しますか、[n]見ていないと言うのが正確なところです」[p]",
-  "en": "\"I did not notice anyone in particular... Or rather, it would be more accurate to say that I did not see, ma'am.\"[p]",
+  "en": "\"I did not notice anyone in particular... Or rather, to be precise, ma'am, I did not get a look inside.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -25427,7 +25427,7 @@
   "label": 47001,
   "msg": "2da83c",
   "jp": "「見ていない？」[p]",
-  "en": "\"You did not see?\"[p]",
+  "en": "\"You did not get a look inside?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -26395,7 +26395,7 @@
   "label": 47201,
   "msg": "2ddd2c",
   "jp": "七原さんが東京の大学病院にいたことは[n]既に知っているのだが、[n]そんなことなどおくびにも出さない。[p]",
-  "en": "We already knew that Nanahara-san had been at a university hospital in Tokyo, but she didn't let on in the slightest.[p]",
+  "en": "We already knew that Nanahara-san had been at a university hospital in Tokyo, but the Lieutenant didn't let on in the slightest.[p]",
   "status": "done",
   "notes": ""
  },
@@ -26527,7 +26527,7 @@
   "label": 47203,
   "msg": "2de694",
   "jp": "「それが……もういないんですよ。[w]兄がいたんですが、[n]その兄も行方が分からなくなってしまって、[n]私は身寄りがない身なんです」[p]",
-  "en": "\"They're... no longer with us.[w]I had an older brother, but he went missing too, so I have no family left.\"[p]",
+  "en": "\"They're... no longer with us.[w]I had an older brother, but he went missing, so I have no family left.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -26769,7 +26769,7 @@
   "label": 47301,
   "msg": "2df5b0",
   "jp": "「やはり私にはもう、[n]人の命を救うなどという大それたことは[n]許されなかったんです」[p]",
-  "en": "\"But I was no longer to be allowed anything so presumptuous as saving people's lives, after all.\"[p]",
+  "en": "\"But saving people's lives was too presumptuous a thing for me, after all. I was no longer allowed to do it.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -26813,7 +26813,7 @@
   "label": 47301,
   "msg": "2df810",
   "jp": "「許されなかったとは、どういう意味かしら？」[p]",
-  "en": "\"What do you mean, you weren't to be allowed?\"[p]",
+  "en": "\"What do you mean, you were no longer allowed?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -27660,7 +27660,7 @@
   "label": 47401,
   "msg": "2e2600",
   "jp": "『では、ここで質問よ。[w][name:1]くんはメスという単語から[n]何を連想するかしら？』[p]",
-  "en": "'Now, here's a question for you.[w]What do you associate with the word 'scalpel,' [name:1]-kun?'[p]",
+  "en": "'Now, here's a question for you.[w]What do you associate with the word \"scalpel,\" [name:1]-kun?'[p]",
   "status": "done",
   "notes": ""
  },
@@ -27671,7 +27671,7 @@
   "label": 47401,
   "msg": "2e2678",
   "jp": "「メスですか？㌻[pause:00000000][n]そうですね……医者とか手術とか……」[p]",
-  "en": "\"With scalpel? [pause:00000000]Let me see... Doctors, or surgery...\"[p]",
+  "en": "\"With 'scalpel'? [pause:00000000]Let me see... Doctors, or surgery...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -28177,7 +28177,7 @@
   "label": 47501,
   "msg": "2e40d0",
   "jp": "「この島は、はるか昔から島の者だけで暮らしてきた。[n]本土から余所者が渡ってきたら、ろくなことはない。[n]この島の神様の祟りに遭う[n]㊤㊥㊦とまで言う年寄りもおるぐらいだ」[p]",
-  "en": "\"Since the distant past, this island has lived by its own people alone. When outsiders cross over from the mainland, no good comes of it. Some of the old folk go so far as to say you'll bring down the curse of the island's god.\"[p]",
+  "en": "\"Since long, long ago, the people of this island have kept to themselves. When outsiders cross over from the mainland, no good comes of it. Some of the old folk go so far as to say you'll bring down the curse of the island's god.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -29310,7 +29310,7 @@
   "label": 47801,
   "msg": "2e80fc",
   "jp": "「怖いって……何が？」[w]「真実を知ることが㊤㊥㊦さ」[p]",
-  "en": "\"Scares me...? What does?\"[w]\"Learning the truth, that is.\"[p]",
+  "en": "\"Scares me...? What does?\"[w]\"Learning... the truth.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -30025,7 +30025,7 @@
   "label": 47901,
   "msg": "2ea27c",
   "jp": "谷さんは、息を詰めて待ち構えている。[n]ぼくが「そうですね」と頷く瞬間を。[n]免罪符を渡してくれるその時を。[p]",
-  "en": "Tani-san waited with bated breath. For the moment I would nod and say, \"I suppose you're right.\" For the moment I would hand him that indulgence.[p]",
+  "en": "Tani-san waited with bated breath. For the moment I would nod and say, \"I suppose you're right.\" For the moment I would grant him absolution.[p]",
   "status": "done",
   "notes": ""
  },
@@ -30575,7 +30575,7 @@
   "label": 48101,
   "msg": "2ebf04",
   "jp": "いつものゆうかさんの目ではなかった。[w]焦点は合っていないのだが、その光は尋常ではない。[n]口を大きく開き、細く[rb:よだれ]涎[/rb]を垂らした凄まじい形相だ。[p]",
-  "en": "Those weren't Yuuka-san's eyes.[w]They were unfocused, yet the light in them was anything but normal. Her mouth gaped open, a thin line of drool trailing from it. It was a ghastly face.[p]",
+  "en": "Those weren't the eyes of the Yuuka-san I knew.[w]They were unfocused, yet the light in them was anything but normal. Her mouth gaped open, a thin line of drool trailing from it. It was a ghastly face.[p]",
   "status": "done",
   "notes": ""
  },
@@ -32434,7 +32434,7 @@
   "label": 49132,
   "msg": "2f312c",
   "jp": "そう考えれば、[n]あのタイミングで現れるのも納得は出来る。[p]",
-  "en": "Seen that way, it made sense that he should have appeared when he did.[p]",
+  "en": "Seen that way, it made sense that the lookout should have appeared when he did.[p]",
   "status": "done",
   "notes": ""
  },
@@ -32819,7 +32819,7 @@
   "label": 48801,
   "msg": "2f4ac8",
   "jp": "小暮さんは落合さんの介抱があるので、[n]近くにいたぼくが不審者を追う。[n]廊下の先に、逃げていく後ろ姿。[p]",
-  "en": "Kogure-san had Ochiai-san to tend to, so I, being nearer, went after the intruder. Down the corridor, I saw a back retreating.[p]",
+  "en": "Kogure-san had Ochiai-san to tend to, and I was closer, so I went after the intruder. Down the corridor, I caught sight of the fleeing figure.[p]",
   "status": "done",
   "notes": ""
  },
@@ -33237,7 +33237,7 @@
   "label": 48902,
   "msg": "2f6120",
   "jp": "しばし遅れて、ぼくも到達。[w]両開きの扉を押し開けた。[p]",
-  "en": "Slightly behind, I got there, too.[w]I pushed open the double doors.[p]",
+  "en": "I got there a moment later.[w]I pushed open the double doors.[p]",
   "status": "done",
   "notes": ""
  },
@@ -33490,7 +33490,7 @@
   "label": 48902,
   "msg": "2f6d4c",
   "jp": "驚愕が顔に張り付いたままだ。[w]それに「あいつ」という口ぶりは、[n]知った人のことを話しているようにも聞こえるのだが。[p]",
-  "en": "The astonishment was still frozen on his face.[w]And that \"he\" sounded as if my brother were talking about someone he knew.[p]",
+  "en": "The astonishment was still frozen on his face.[w]And the way he had said \"there he was\" made it sound as if he were talking about someone he knew.[p]",
   "status": "done",
   "notes": ""
  },
@@ -33864,7 +33864,7 @@
   "label": 49201,
   "msg": "2f8784",
   "jp": "賀茂泉警部補は、[n]相手にするだけ時間の無駄だと思ったのか、[n]早々と自室に引き上げてしまった。[p]",
-  "en": "Lieutenant Kamoizumi had retired early to her room, perhaps judging it a waste of time to humor the man.[p]",
+  "en": "Lieutenant Kamoizumi had promptly withdrawn to her room, perhaps judging it a waste of time to humor the man.[p]",
   "status": "done",
   "notes": ""
  },
@@ -34062,7 +34062,7 @@
   "label": 49301,
   "msg": "2f9528",
   "jp": "人見さんの名が出て、ぼくはハッとした。[n]人見さんがこの島にいるのかもしれない。[w]そのことが不意に思い出される。[p]",
-  "en": "At the mention of Hitomi-san's name, I gave a start. Hitomi-san might be on this island.[w]Suddenly, I remembered that.[p]",
+  "en": "At the mention of Hitomi-san's name, I gave a start.[w]Suddenly it came back to me. Hitomi-san might be here on this island.[p]",
   "status": "done",
   "notes": ""
  },
@@ -34161,7 +34161,7 @@
   "label": 49301,
   "msg": "2f9a14",
   "jp": "安曇さんは両親に早くに先だたれ、[n]唯一の肉親である妹さんも難病を抱え、[n]ずっと闘病生活を送っていたそうだ。[p]",
-  "en": "Azumi-san had lost his parents early, and his sister, the only family he had, suffered from an incurable illness and had been in and out of treatment all her life.[p]",
+  "en": "Azumi-san had lost his parents early, and his sister, the only family he had, suffered from an incurable illness and had been in and out of treatment for years.[p]",
   "status": "done",
   "notes": ""
  },
@@ -34238,7 +34238,7 @@
   "label": 49301,
   "msg": "2f9dd0",
   "jp": "しかし、安曇さんは病院から妹さんを連れ出し、[n]どこかへ消え、そのままぱったり消息を絶ったという。[p]",
-  "en": "But he had taken his sister out of the hospital and disappeared somewhere, and from that day on, nothing more was ever heard of Azumi-san.[p]",
+  "en": "But Azumi-san had taken his sister out of the hospital and disappeared somewhere, and he had not been heard from since.[p]",
   "status": "done",
   "notes": ""
  },
@@ -34403,7 +34403,7 @@
   "label": 49301,
   "msg": "2fa4c0",
   "jp": "「大事なご友人を失って、[n]さぞ式部先生もお辛かったでありましょう」[w]小暮さんがそう言うと、兄さんも頷いた。[p]",
-  "en": "\"To lose a dear friend... It must have been terribly hard on Dr. Shikibu as well.\"[w]At Kogure-san's words, my brother nodded.[p]",
+  "en": "\"To lose a dear friend... It must have been terribly hard on Dr. Shikibu as well, sir.\"[w]At Kogure-san's words, my brother nodded.[p]",
   "status": "done",
   "notes": ""
  },
@@ -34865,7 +34865,7 @@
   "label": 49421,
   "msg": "2fc1e4",
   "jp": "女性に声をかけられ、ホテルの部屋に[n]連れ込むものの、目を覚ますと氷漬けのバスタブに[n]自分一人が寝ており、臓器を摘出されていた[w]㊤㊥㊦に酷似していると思っていた。[p]",
-  "en": "a man is approached by a woman and takes her to his hotel room, only to wake up alone in a bathtub full of ice, with an organ removed[w]--that was the one I had in mind.[p]",
+  "en": "a man is approached by a woman and takes her to his hotel room, only to wake up alone in a bathtub full of ice[w]--with one of his organs missing.[p]",
   "status": "done",
   "notes": ""
  },

@@ -94,7 +94,7 @@
   "label": 34201,
   "msg": "200578",
   "jp": "「あの……もしかして、[n]佐伯さんが二人のことを…………」[w]「今の段階では何も言えないわ」[p]",
-  "en": "\"Um... You don't think Saeki-san... to those two...?\"[w]\"At this stage, we can't say anything.\"[p]",
+  "en": "\"Um... You don't think Saeki-san might have... those two...?\"[w]\"At this stage, we can't say anything.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -2822,7 +2822,7 @@
   "label": 34802,
   "msg": "20b904",
   "jp": "「㊤㊥㊦だが、さやかの場合はちょっと違う。[w]本当にはいないはずの人物が、実在しているように[n]見えちまうんだ。[pause:00000000]芝居をやっている間、[n]『辻さやか』はどこにもいない」[p]",
-  "en": "\"--But with Sayaka it was a little different.[w]Somebody who couldn't really be there would look to you like they existed.[pause:00000000] As long as the play was on, there was no 'Sayaka Tsuji' anywhere.\"[p]",
+  "en": "\"--But with Sayaka it was a little different.[w]You'd swear somebody who couldn't really exist was right there in front of you.[pause:00000000] As long as the play was on, there was no 'Sayaka Tsuji' anywhere.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -3141,7 +3141,7 @@
   "label": 34803,
   "msg": "20cd2c",
   "jp": "言い換えれば、例え金で役を買ったとしても、[n]万人が認める結果を出せばそれでいいのかも[n]しれない。[p]",
-  "en": "To put it another way, even if she had bought the part, perhaps it would have been fine so long as she gave a result everyone had to acknowledge.[p]",
+  "en": "To put it another way, even if she had bought the part, perhaps it would have been fine so long as she produced results that everyone had to acknowledge.[p]",
   "status": "done",
   "notes": ""
  },
@@ -3295,7 +3295,7 @@
   "label": 34901,
   "msg": "20d5ec",
   "jp": "怒りも妬みも憎しみも、等身大の[n]生きた感情が溢れている。[p]",
-  "en": "Anger, envy, hatred: it overflows with living, life-sized emotions.[p]",
+  "en": "Anger, envy, hatred: it overflows with living, all too human emotions.[p]",
   "status": "done",
   "notes": ""
  },
@@ -3768,7 +3768,7 @@
   "label": 35102,
   "msg": "20f590",
   "jp": "「もし、御祓いをした後に何か起きたら、[n]今度こそいまだに信じていない者も含めて[n]全員がそう思うようになるんじゃないですか？」[w]「あっ……それは………」[p]",
-  "en": "\"If something were to happen after the exorcism, wouldn't everyone end up believing in it for good, even the ones who still don't?\"[w]\"Ah... That's...\"[p]",
+  "en": "\"If something were to happen after the exorcism, wouldn't everyone be convinced of the curse for good, even the ones who still don't believe in it?\"[w]\"Ah... That's...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -4428,7 +4428,7 @@
   "label": 35103,
   "msg": "21190c",
   "jp": "そこまで聞いて興味を持ったのか、賀茂泉警部補は[n]手に持ったコーヒーカップを机に置くと、[n]犬童警部の元へ歩み寄ってくる。[p]",
-  "en": "Perhaps that had caught her interest, for Lieutenant Kamoizumi set the coffee cup she was holding down on her desk and walked over to Inspector Indou.[p]",
+  "en": "Perhaps that had caught her interest, for Lieutenant Kamoizumi set her coffee cup on the desk and walked over to Inspector Indou.[p]",
   "status": "done",
   "notes": ""
  },
@@ -4659,7 +4659,7 @@
   "label": 39605,
   "msg": "212800",
   "jp": "いつもならば事件の背景や様子から、ある程度[n]犯人の目的や動機が見え隠れするものなんだが……。[n]今回は劇団という、閉鎖された上に密度の濃い[n]空間が相手だからだろうか。[p]",
-  "en": "Usually, the background and circumstances of a case offer at least a glimpse of what the culprit is after, and why... Is it because, this time, I'm dealing with a theater company, a space that is both closed off and tightly packed?[p]",
+  "en": "Usually, the background and circumstances of a case offer at least a glimpse of what the culprit is after, and why... Is it because, this time, I'm dealing with a theater company, a world that is both closed off and tightly knit?[p]",
   "status": "done",
   "notes": ""
  },
@@ -4692,7 +4692,7 @@
   "label": 39715,
   "msg": "212b08",
   "jp": "これらはどう考えても結びついている……[n]というより、殺人予告にしか思えない。[p]",
-  "en": "However I look at it, they are all connected... In fact, I can only take it as an announcement of murder.[p]",
+  "en": "However I look at it, they're all connected... In fact, I can only read them as a warning of murder to come.[p]",
   "status": "done",
   "notes": ""
  },
@@ -5418,7 +5418,7 @@
   "label": 35301,
   "msg": "215988",
   "jp": "「本当には存在しない人物、[n]あるいはもう亡くなった人々。[w]そういったものの人生を、舞台の上で[n]蘇らせることだと、私は考えている」[p]",
-  "en": "\"People who do not truly exist, or people who have already passed away.[w]To bring the lives of such people back upon the stage. That is what I believe it to be.\"[p]",
+  "en": "\"People who never truly existed, or people who have already died.[w]The work, as I see it, is to bring their lives back upon the stage.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -5737,7 +5737,7 @@
   "label": 35301,
   "msg": "216ad4",
   "jp": "しかし今回の事件では、いまだにその作者[w]㊤㊥㊦真犯人の顔が見えてこない。[p]",
-  "en": "But in this case, I still couldn't see its author...[w]the face of the real culprit.[p]",
+  "en": "But in this case, I still couldn't make out the face of its author...[w]of the real culprit.[p]",
   "status": "done",
   "notes": ""
  },
@@ -5748,7 +5748,7 @@
   "label": 39601,
   "msg": "216e50",
   "jp": "向こうが作品の中からその顔を覗かせて[n]くれないのならば……[n]ぼくらは与えられた手掛かりから、[n]それを推理するしかないだろう。[p]",
-  "en": "If they won't let their face peek out from the work... then we have no choice but to deduce it from the clues we've been given.[p]",
+  "en": "If the author won't let their face peek out from the work... then we have no choice but to deduce who it is from the clues we've been given.[p]",
   "status": "done",
   "notes": ""
  },
@@ -6287,7 +6287,7 @@
   "label": 35402,
   "msg": "21976c",
   "jp": "「負けるのが怖いの？[n]怖がることなんてないのに。[n]負けるのは当然なんだから」[p]",
-  "en": "\"Are you afraid of losing? There is nothing to be afraid of. You are going to lose as a matter of course.\"[p]",
+  "en": "\"Afraid of losing? There is no need to be afraid. Your defeat is a foregone conclusion.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -6507,7 +6507,7 @@
   "label": 39702,
   "msg": "21a9ec",
   "jp": "だとしたら、何故彼女は三度も心霊写真となって、[n]皆の前に現れたのだろうか？[n][c:0066][choice:630f0000]何らかのメッセージ[/choice][choice:640f0000]殺人予告[/choice][c:0067]",
-  "en": "In that case, why has she appeared before everyone in a spirit photo no fewer than three times?[n][c:0066][choice:630f0000]Some kind of message[/choice][choice:640f0000]An announcement of murder[/choice][c:0067]",
+  "en": "In that case, why has she appeared before everyone in spirit photos no fewer than three times?[n][c:0066][choice:630f0000]Some kind of message[/choice][choice:640f0000]A warning of murder to come[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -6859,7 +6859,7 @@
   "label": 39707,
   "msg": "21cae8",
   "jp": "それは㊤㊥㊥[n][c:0066][choice:670f0000]一連の犯行を辻さやかの祟りとすることだ[c:00d9:0800][/choice][choice:680f0000]自分を辻さやかの代理人とすることだ[c:00d9:0800][/choice][c:0067]",
-  "en": "Namely...[n][c:0066][choice:670f0000]That Sayaka Tsuji's curse caused it all[c:00d9:0800][/choice][choice:680f0000]That they act for Sayaka Tsuji[c:00d9:0800][/choice][c:0067]",
+  "en": "Namely...[n][c:0066][choice:670f0000]That Sayaka Tsuji's curse caused it all[c:00d9:0800][/choice][choice:680f0000]That the culprit acts for Sayaka Tsuji[c:00d9:0800][/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -7266,7 +7266,7 @@
   "label": 35601,
   "msg": "21e714",
   "jp": "もしその為には、ぼくの死を忘れる必要が[n]あるというのなら、忘れてもらっても構わない。[w]そう思う。[p]",
-  "en": "If they needed to forget my death for that, then I wouldn't mind being forgotten.[w]That's what I thought.[p]",
+  "en": "If they had to forget my death to be happy again, I wouldn't mind being forgotten.[w]That was how I felt.[p]",
   "status": "done",
   "notes": ""
  },
@@ -7574,7 +7574,7 @@
   "label": 39708,
   "msg": "21ffc8",
   "jp": "それは㊤㊥㊥[n][c:0066][choice:670f0000]一連の犯行を辻さやかの祟りとすることだ[c:00d9:0800][/choice][choice:680f0000]自分を辻さやかの代理人とすることだ[c:00d9:0800][/choice][c:0067]",
-  "en": "Namely...[n][c:0066][choice:670f0000]That Sayaka Tsuji's curse caused it all[c:00d9:0800][/choice][choice:680f0000]That they act for Sayaka Tsuji[c:00d9:0800][/choice][c:0067]",
+  "en": "Namely...[n][c:0066][choice:670f0000]That Sayaka Tsuji's curse caused it all[c:00d9:0800][/choice][choice:680f0000]That the culprit acts for Sayaka Tsuji[c:00d9:0800][/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -8245,7 +8245,7 @@
   "label": 35901,
   "msg": "222d18",
   "jp": "周囲の声にも負けず、なにより自分の中の声に[n]負けないように踏みとどまるだけの、[n]大きく強い力だ。[p]",
-  "en": "A great and powerful strength, enough to stand her ground without giving in to the voices around her or, above all, to the voice inside herself.[p]",
+  "en": "A great and powerful strength, enough to stand her ground against the voices around her and, above all, against the voice inside herself.[p]",
   "status": "done",
   "notes": ""
  },
@@ -8344,7 +8344,7 @@
   "label": 35901,
   "msg": "2232c8",
   "jp": "ぼくは一つ深呼吸してから、[n]事件の推理に意識を集中した。[p]",
-  "en": "I took one deep breath, then focused my mind on deducing the case.[p]",
+  "en": "I took one deep breath, then focused my mind on solving the case.[p]",
   "status": "done",
   "notes": ""
  },
@@ -8674,7 +8674,7 @@
   "label": 36002,
   "msg": "224c50",
   "jp": "自分が命を断たれたから、相手も同じように[n]息の根を止める㊤㊥㊦。[w]それでは憎しみが連鎖するだけだ。[p]",
-  "en": "My life was cut short, so I'll stop your breath in the same way...[w]That only creates a chain of hatred.[p]",
+  "en": "Taking someone's life because they took yours...[w]That only creates a chain of hatred.[p]",
   "status": "done",
   "notes": ""
  },
@@ -8729,7 +8729,7 @@
   "label": 36101,
   "msg": "225050",
   "jp": "一方パトカーで一緒の病院へ運ばれた[n]初芝さんもまた、安定剤の点滴を受け、[n]昨日のうちに自宅へ戻ったそうだ。[p]",
-  "en": "Hatsushiba-san, meanwhile, had been taken to the same hospital by patrol car. She had been put on a drip of tranquilizers and had apparently gone home before the day was out.[p]",
+  "en": "Hatsushiba-san, meanwhile, had been taken to the same hospital by patrol car. She had been put on a tranquilizer drip and had apparently gone home yesterday.[p]",
   "status": "done",
   "notes": ""
  },
@@ -8993,7 +8993,7 @@
   "label": 36101,
   "msg": "225c60",
   "jp": "「メールを見ると、辻さやかさんがどんどん劇場[n]に近づいてきているようでありますが……」[p]",
-  "en": "\"Going by these mails, it would seem that Sayaka Tsuji-san is coming closer and closer to the theater...\"[p]",
+  "en": "\"Going by these mails, it would seem that Sayaka Tsuji-san is coming closer and closer to the theater, ma'am...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -9290,7 +9290,7 @@
   "label": 36101,
   "msg": "226be0",
   "jp": "「あれ、佐伯さんの裾には染みがないであります」[w]「小暮くん、いつまでその話を引っ張るの」[p]",
-  "en": "\"Oh? There are no stains on Saeki-san's cuffs.\"[w]\"Kogure-kun, how long do you intend to drag that out?\"[p]",
+  "en": "\"Oh? There are no stains on Saeki-san's cuffs, ma'am.\"[w]\"Kogure-kun, how long do you intend to go on about that?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -10401,7 +10401,7 @@
   "label": 36202,
   "msg": "22a9b8",
   "jp": "「完全に捜査の対象から外れる為ですよ」[p]",
-  "en": "\"To remove yourself from the investigation completely.\"[p]",
+  "en": "\"To take yourself off the list of suspects completely.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -10566,7 +10566,7 @@
   "label": 36202,
   "msg": "22b184",
   "jp": "これで、事件は解決する。[w]事実、あれから千年記にも何一つ事件が[n]起こっていないじゃないか㊤㊥㊥[p]",
-  "en": "With this, the case would be solved.[w]And in fact, hadn't the Sennenki been free of incidents ever since...?[p]",
+  "en": "With this, the case would be solved.[w]And in fact, hadn't Sennenki been free of incidents ever since...?[p]",
   "status": "done",
   "notes": ""
  },
@@ -11127,7 +11127,7 @@
   "label": 36203,
   "msg": "22ceb8",
   "jp": "「しつこいわね！　[w]同じことを何度も言わせないでちょうだい！！」[p]",
-  "en": "\"You are persistent![w]Do not make me say the same thing over and over!!\"[p]",
+  "en": "\"Enough is enough![w]Do not make me say the same thing over and over!!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -11303,7 +11303,7 @@
   "label": 36211,
   "msg": "22d9d8",
   "jp": "救急車で運ばれた岩永さんの意識が戻った[n]という知らせが届いたのは事故の翌日だった。[w]３年前の事故。[p]",
-  "en": "It was the day after the accident that word reached us: Iwanaga-san, who had been taken away by ambulance, had regained consciousness.[w]The accident three years ago.[p]",
+  "en": "Word reached us the day after the accident: Iwanaga-san, who had been taken away by ambulance, had regained consciousness.[w]It called to mind the accident three years ago.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11490,7 +11490,7 @@
   "label": 36301,
   "msg": "22e3bc",
   "jp": "「そうであります。[w]自分も先輩が何を言いたいのやら、[n]さっぱりであります」[p]",
-  "en": "\"Yes, sir.[w]I do not have the slightest idea what you are trying to say either, Senpai.\"[p]",
+  "en": "\"Quite right, ma'am.[w]I do not have the slightest idea what you are trying to say either, Senpai.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -11567,7 +11567,7 @@
   "label": 36301,
   "msg": "22e7b4",
   "jp": "「ここに何度も出入りしているはずの初芝さんに[n]出来なくて、劇場を熟知しているからこそ[n]気を付けることが出来た佐伯さん……」[p]",
-  "en": "\"Hatsushiba-san must come in and out of here all the time, and she couldn't avoid it. Saeki-san knows the theater inside out, and that's exactly why he could take care...\"[p]",
+  "en": "\"Hatsushiba-san must come in and out of here all the time, yet she couldn't keep her cuffs dry. Saeki-san could, precisely because he knows the theater inside out and could take care...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -11765,7 +11765,7 @@
   "label": 36301,
   "msg": "22f220",
   "jp": "「先輩。[pause:00000000]見えない目を見えるようにすることなど、[n]出来るのでありますか？」[w]「それはね㊤㊥㊦」[p]",
-  "en": "\"Senpai.[pause:00000000] Is it possible to make eyes that cannot see, see again, sir?\"[w]\"Well, you see...\"[p]",
+  "en": "\"Senpai.[pause:00000000] Is it possible to give sight back to eyes that have lost it, sir?\"[w]\"Well, you see...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -12326,7 +12326,7 @@
   "label": 36313,
   "msg": "230fd4",
   "jp": "岩永さんは、へへと笑った。[w][wait:30]こんな事件になっているのに、どこ吹く風、[n][wait:15]といった様子だ。[p]",
-  "en": "Iwanaga-san gave a little chuckle.[w][wait:30]Even with things come to this, he looked for all the world[wait:15] as if it were no skin off his nose.[p]",
+  "en": "Iwanaga-san gave a little chuckle.[w][wait:30]Even with everything that had happened, he looked for all the world[wait:15] as if it were no skin off his nose.[p]",
   "status": "done",
   "notes": ""
  },
@@ -12513,7 +12513,7 @@
   "label": 39807,
   "msg": "231d24",
   "jp": "だが、ちょっと待て………[w]そもそも彼は盲目だったはずだ。[p]",
-  "en": "But wait a moment...[w]He was supposed to be blind in the first place.[p]",
+  "en": "But wait a moment...[w]He was blind to begin with, as far as I knew.[p]",
   "status": "done",
   "notes": ""
  },
@@ -13195,7 +13195,7 @@
   "label": 36411,
   "msg": "23558c",
   "jp": "「もちろんです。[pause:00000000]必ず犯人を検挙して、[n]辻さんの墓前に報告出来るようにしますから」[w]「頼んだよ……」[p]",
-  "en": "\"Of course.[pause:00000000] We will arrest the culprit, so that we can tell Tsuji-san so at her grave.\"[w]\"I'm countin' on ya...\"[p]",
+  "en": "\"Of course.[pause:00000000] We'll arrest whoever did this, without fail, so that we can stand at Tsuji-san's grave and tell her so.\"[w]\"I'm countin' on ya...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -13371,7 +13371,7 @@
   "label": 39805,
   "msg": "2365b0",
   "jp": "彼は盲目だったはずだ。[p]",
-  "en": "He was supposed to be blind.[p]",
+  "en": "He was blind, as far as I knew.[p]",
   "status": "done",
   "notes": ""
  },
@@ -13448,7 +13448,7 @@
   "label": 39810,
   "msg": "236c20",
   "jp": "そもそも安藤さんは盲目のはずだ。[w]遺留品を受け取れたからといって、[n]どうやってメールを打ったり出来ると[n]いうのだ？[p]",
-  "en": "Ando-san was supposed to be blind in the first place.[w]Even if he had been able to receive her belongings, how could he have typed a mail?[p]",
+  "en": "As far as I knew, Ando-san was blind to begin with.[w]Even if he had been able to receive her belongings, how could he have typed a mail?[p]",
   "status": "done",
   "notes": ""
  },
@@ -14097,7 +14097,7 @@
   "label": 37302,
   "msg": "23a004",
   "jp": "あの事件の時に事情聴取した記録によると、[n]瀬戸礼人死亡の際に関係者全員が舞台へと[n]集まった。[p]",
-  "en": "According to our records of the questioning at the time, everyone involved had gathered at the stage when Reito Seto died.[p]",
+  "en": "According to our records of the questioning at the time, everyone involved had gathered at the stage when Reito Seto was found dead.[p]",
   "status": "done",
   "notes": ""
  },
@@ -14966,7 +14966,7 @@
   "label": 36515,
   "msg": "23d92c",
   "jp": "親友を失った女と、[pause:00000000][c:089c:8080804014000600][wait:20]恋人を失った男。[w]残された２人の胸の内にはどんな想いが[n]あったのか。[w]それを分かち合うことは出来たのか。[p]",
-  "en": "A woman who had lost her best friend,[pause:00000000][c:089c:8080804014000600][wait:20] and a man who had lost his lover.[w]What feelings had the two left behind carried in their hearts?[w]Had they been able to share them?[p]",
+  "en": "A woman who had lost her best friend,[pause:00000000][c:089c:8080804014000600][wait:20] and a man who had lost his lover.[w]What had they carried in their hearts, those two who were left behind?[w]Had they been able to share it?[p]",
   "status": "done",
   "notes": ""
  },
@@ -15703,7 +15703,7 @@
   "label": 37303,
   "msg": "240ff8",
   "jp": "あの事件の時に事情聴取した記録によると、[n]瀬戸礼人死亡の際に関係者全員が舞台へと[n]集まった。[p]",
-  "en": "According to our records of the questioning at the time, everyone involved had gathered at the stage when Reito Seto died.[p]",
+  "en": "According to our records of the questioning at the time, everyone involved had gathered at the stage when Reito Seto was found dead.[p]",
   "status": "done",
   "notes": ""
  },
@@ -15868,7 +15868,7 @@
   "label": 36611,
   "msg": "241c90",
   "jp": "「あの子の役を奪うどころか、代表への気持ちも[n]忘れられないから、あたし㊤㊥㊦！！」[w]「落ちついて下さい！」　[p]",
-  "en": "\"It's not just that I took her role. I can't forget my feelings for the Chief either, and that's why I...!!\"[w]\"Please, calm down!\"[p]",
+  "en": "\"I didn't just take her role, I can't even let go of my feelings for the Chief, so I--!!\"[w]\"Please, calm down!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -16154,7 +16154,7 @@
   "label": 36611,
   "msg": "242c44",
   "jp": "初芝さんの怯え方はとても演技には見えないし、[n]佐伯さんも岩永さんも付き合いは長いが、[n]こんな無意味な復讐劇に肩入れするとも思えない。[p]",
-  "en": "Hatsushiba-san's terror didn't look like an act at all. And though Saeki-san and Iwanaga-san had both known her for years, I couldn't imagine either of them lending a hand in such a pointless drama of revenge.[p]",
+  "en": "Hatsushiba-san's terror didn't look like an act at all. And though Saeki-san and Iwanaga-san had both known Ando-san for years, I couldn't imagine either of them lending a hand in such a pointless drama of revenge.[p]",
   "status": "done",
   "notes": ""
  },
@@ -16572,7 +16572,7 @@
   "label": 36652,
   "msg": "24441c",
   "jp": "「りっ、了解であります」[w]携帯を小暮さんから受け取ると、怯える初芝さんを[n]横目に着信したばかりのメールを開く。[p]",
-  "en": "\"Y-Yes, sir! Understood, sir!\"[w]I took the phone from Kogure-san and, with the frightened Hatsushiba-san at the edge of my vision, opened the mail that had just arrived.[p]",
+  "en": "\"Un-- Understood, sir!\"[w]I took the phone from Kogure-san and, with a sidelong glance at the frightened Hatsushiba-san, opened the mail that had just arrived.[p]",
   "status": "done",
   "notes": ""
  },
@@ -16605,7 +16605,7 @@
   "label": 36652,
   "msg": "244680",
   "jp": "初芝さんの怯え方はとても演技には見えないし、[n]佐伯さんも岩永さんも付き合いは長いが、こんな[n]無意味な復讐劇に肩入れするとも思えない。[p]",
-  "en": "Hatsushiba-san's terror didn't look like an act at all. And though Saeki-san and Iwanaga-san had both known her for years, I couldn't imagine either of them lending a hand in such a pointless drama of revenge.[p]",
+  "en": "Hatsushiba-san's terror didn't look like an act at all. And though Saeki-san and Iwanaga-san had both known Tsuji-san for years, I couldn't imagine either of them lending a hand in such a pointless drama of revenge.[p]",
   "status": "done",
   "notes": ""
  },
@@ -16957,7 +16957,7 @@
   "label": 37801,
   "msg": "245adc",
   "jp": "「もしあなたがここで席を立ち、安藤さんのところに[n]戻っても、一度芽生えた疑いの目はそう簡単に[n]消えはしない。そしてその小さな違和感は、[n]安藤さんにも伝わるかもしれない」[p]",
-  "en": "\"Suppose you do leave here and go back to Ando-san. Once doubt has taken root in your eyes, it will not vanish so easily. And that small sense of something amiss may well reach Ando-san, too.\"[p]",
+  "en": "\"Suppose you do leave here and go back to Ando-san. Once doubt has taken root, it will not vanish so easily. And that small sense of something amiss may well reach Ando-san, too.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -18112,7 +18112,7 @@
   "label": 36712,
   "msg": "249abc",
   "jp": "その瞬間、まるで吸い付くように初芝さんの手元に[n]一枚の写真がひらりと落ちてきた。[n][c:089a][c:089b:af0006ffc93200000600][c:089c:0000000000000600][c:089c:8080804000000600][c:089c:000000003c000500][wait:60][c:038d:35018000][c:089b:af000000c932b4000600][wait:180][c:089c:808080803c000600][wait:60][e]",
-  "en": "At that moment, as if drawn to her, a single photo[n]came fluttering down into Hatsushiba-san's hands.[n][c:089a][c:089b:af0006ffc93200000600][c:089c:0000000000000600][c:089c:8080804000000600][c:089c:000000003c000500][wait:60][c:038d:35018000][c:089b:af000000c932b4000600][wait:180][c:089c:808080803c000600][wait:60][e]",
+  "en": "At that moment, as if drawn to her, a single photo[n]came fluttering down right by Hatsushiba-san's hands.[n][c:089a][c:089b:af0006ffc93200000600][c:089c:0000000000000600][c:089c:8080804000000600][c:089c:000000003c000500][wait:60][c:038d:35018000][c:089b:af000000c932b4000600][wait:180][c:089c:808080803c000600][wait:60][e]",
   "status": "done",
   "notes": ""
  },
@@ -19652,7 +19652,7 @@
   "label": 38004,
   "msg": "24edbc",
   "jp": "「偽り？㌻[pause:00000000]彼女？㌻[pause:00000000]何のことですか、安藤さん！？」[p]",
-  "en": "\"Falsehood? [pause:00000000]She? [pause:00000000]What are you talking about, Ando-san!?\"[p]",
+  "en": "\"A lie? [pause:00000000]She? [pause:00000000]What are you talking about, Ando-san!?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -19674,7 +19674,7 @@
   "label": 38004,
   "msg": "24eeb0",
   "jp": "「知っているだろう、初芝。[w]一度始まった芝居は、もう誰の手でも止める[n]ことが出来ないんだ」[p]",
-  "en": "\"You know this, Hatsushiba.[w]Once a play has begun, no one's hand can stop it.\"[p]",
+  "en": "\"You know this, Hatsushiba.[w]Once a play has begun, no one can stop it.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -19696,7 +19696,7 @@
   "label": 38004,
   "msg": "24efe4",
   "jp": "血の滲むような叫び声を上げ、[n]安藤さんはぼくらの手をかいくぐって駆け出した。[p]",
-  "en": "With a cry that seemed torn from him in blood, Ando-san slipped through our hands and broke into a run.[p]",
+  "en": "With a cry of raw anguish, Ando-san slipped through our hands and broke into a run.[p]",
   "status": "done",
   "notes": ""
  },
@@ -19993,7 +19993,7 @@
   "label": 38004,
   "msg": "24fe8c",
   "jp": "「もちろんであります！　[pause:00000000]じっ、自分も[n]今のままで逮捕するなんて………うぅぅ」[p]",
-  "en": "\"Of course not, sir! [pause:00000000]I-I could not bear to arrest him as things are, either... Uuugh...\"[p]",
+  "en": "\"Of course not, sir! [pause:00000000]I-I could not bear to arrest him as things are, either... Sniff...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -21181,7 +21181,7 @@
   "label": 38001,
   "msg": "253ae4",
   "jp": "さらに二度、三度、最後は力任せに[n]ひっぱろうとするが、結果は同じ。[w]ぼくは静かに言った。[p]",
-  "en": "He tried a second time, a third, and at last yanked at it with all his strength, but the result was the same.[w]Quietly, I spoke.[p]",
+  "en": "He tried two or three more times, and at last yanked at it with all his strength, but the result was the same.[w]Quietly, I spoke.[p]",
   "status": "done",
   "notes": ""
  },
@@ -21621,7 +21621,7 @@
   "label": 38001,
   "msg": "255228",
   "jp": "彼はその手の中に一体、どれだけのやりきれない[n]思いを詰め込んできたのだろう。[p]",
-  "en": "Just how much unbearable feeling had he been crushing inside those hands of his?[p]",
+  "en": "Just how much anguish had he been crushing inside those fists of his?[p]",
   "status": "done",
   "notes": ""
  },
@@ -22160,7 +22160,7 @@
   "label": 38002,
   "msg": "257084",
   "jp": "それは誰に向けた言葉だったのだろう。[w]泡にまみれた口からそれだけを発すると、[n]安藤さんの手はするりと抜け落ち、力なく[n]床の上に落ちる。[p]",
-  "en": "Who had those words been meant for?[w]When they had left his foam-covered lips, and nothing more, Ando-san's hand slipped free and dropped limply to the floor.[p]",
+  "en": "Who had those words been meant for?[w]They were all that left his foam-covered lips. Ando-san's hand slipped free and dropped limply to the floor.[p]",
   "status": "done",
   "notes": ""
  },
@@ -22182,7 +22182,7 @@
   "label": 38002,
   "msg": "2571fc",
   "jp": "必死の形相で遺体を抱きしめる初芝さんを[n]止められぬまま、惨劇という名の舞台に[n]幕が降りる。[p]",
-  "en": "Hatsushiba-san clung to the body, her face desperate, and none of us could stop her as the curtain came down on a play by the name of tragedy.[p]",
+  "en": "Hatsushiba-san clung to the body, her face desperate, and none of us could stop her as the curtain fell on this tragedy.[p]",
   "status": "done",
   "notes": ""
  },
@@ -23773,7 +23773,7 @@
   "label": 38101,
   "msg": "25c3a0",
   "jp": "それがどんなに純粋な涙であっても、彼岸へ[n]渡った死者の魂が呼び戻されるわけではない。[w]でもぼくらは、初芝さんの涙を止めようとは[n]しなかった。[p]",
-  "en": "However pure the tears, they can't call back the soul of someone who has crossed to the far shore.[w]Even so, we made no attempt to stop Hatsushiba-san's.[p]",
+  "en": "However pure the tears, they can't call back the soul of someone who has crossed to the far shore.[w]Even so, we made no attempt to stop Hatsushiba-san from crying.[p]",
   "status": "done",
   "notes": ""
  },
@@ -24829,7 +24829,7 @@
   "label": 38201,
   "msg": "25fec4",
   "jp": "「なんや、みんな揃って[n][c:0193:8080800000000100]お通夜みたいな顔してからに」[p]",
-  "en": "\"What's all this? The whole bunch of ya [c:0193:8080800000000100]sittin' there with faces like a wake.\"[p]",
+  "en": "\"What's all this? The whole bunch of ya [c:0193:8080800000000100]lookin' like you're at a wake.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -24994,7 +24994,7 @@
   "label": 38201,
   "msg": "2606f4",
   "jp": "悲しい記憶ばかりを抱えて、人は生きてはいけない。[p]",
-  "en": "People can't go on living with nothing but sad memories in their arms.[p]",
+  "en": "People can't go on living if sad memories are all they have to hold on to.[p]",
   "status": "done",
   "notes": ""
  },
@@ -25005,7 +25005,7 @@
   "label": 38201,
   "msg": "26073c",
   "jp": "写真の片隅で涙を拭っている初芝さんだって、[n]きっといつかは新しい日々を歩き始めることだろう。[p]",
-  "en": "Even Hatsushiba-san, wiping away her tears in a corner of the photo, would surely set out on new days of her own sometime.[p]",
+  "en": "Even Hatsushiba-san, wiping away her tears in a corner of the photo, would surely set out on a new life of her own someday.[p]",
   "status": "done",
   "notes": ""
  },
@@ -25412,7 +25412,7 @@
   "label": 37121,
   "msg": "262cdc",
   "jp": "この壁の向こうは、本当に現実の世界なのか？[w]しかしこんなこと……[p]",
-  "en": "Was that really the real world, on the other side of this wall?[w]But a thing like this...[p]",
+  "en": "Was the world on the other side of this wall truly the real one?[w]But a thing like this...[p]",
   "status": "done",
   "notes": ""
  },
@@ -25423,7 +25423,7 @@
   "label": 37121,
   "msg": "262d3c",
   "jp": "こんなことが現実にはあるはずがないと、[n]ぼくの中の理性は受け入れを拒む。[p]",
-  "en": "A thing like this couldn't happen in reality. The reason in me refused to accept it.[p]",
+  "en": "A thing like this couldn't happen in reality. The rational part of me refused to accept it.[p]",
   "status": "done",
   "notes": ""
  },
@@ -25786,7 +25786,7 @@
   "label": 37211,
   "msg": "26521c",
   "jp": "辻さんは無言で立っている。[w][wait:30]もう黒い影などではない。[p]",
-  "en": "Tsuji-san was standing there without a word.[w][wait:30]She was no longer any black shadow.[p]",
+  "en": "Tsuji-san was standing there without a word.[w][wait:30]She was no longer just a black shadow.[p]",
   "status": "done",
   "notes": ""
  },
@@ -26743,7 +26743,7 @@
   "label": 37122,
   "msg": "268648",
   "jp": "「こんなに、さやかが呼んでいるのに、[n]どこに行くんだ？[pause:00000000]㌻さぁ…………[n]こっちにおいで、初芝」[p]",
-  "en": "\"Sayaka is calling you so, and where do you think you are going? [pause:00000000]Now... come over here, Hatsushiba.\"[p]",
+  "en": "\"Where do you think you are going, when Sayaka is calling for you like this? [pause:00000000]Now... come over here, Hatsushiba.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -26853,7 +26853,7 @@
   "label": 37122,
   "msg": "268c88",
   "jp": "「幽霊がポルターガイストでも[n][c:0193:8080800000000000]起こしてるって言うの！？」[w]信じられないというように、[n]賀茂泉警部補が呆然と呟く。[p]",
-  "en": "\"Am I supposed to believe a ghost is [c:0193:8080800000000000]causing some sort of poltergeist!?\"[w]Lieutenant Kamoizumi murmured, dazed, as if she couldn't believe it.[p]",
+  "en": "\"Am I supposed to believe a ghost is [c:0193:8080800000000000]causing some sort of poltergeist activity!?\"[w]Lieutenant Kamoizumi murmured, dazed, as if she couldn't believe it.[p]",
   "status": "done",
   "notes": ""
  },
@@ -27062,7 +27062,7 @@
   "label": 37122,
   "msg": "269750",
   "jp": "死んだ彼女は、生きているぼくらや安藤さん達[n]に追いつくことは永遠に出来ない。[pause:00000000]その恐怖の[n]根源となっているのが、愛した人の㊤㊥㊥㊥[n]安藤さんの心変わりなのだろう。[p]",
-  "en": "She was dead. For all eternity, she could never catch up with those of us who were alive, with Ando-san and the others.[pause:00000000] And at the root of that fear, no doubt, was the thought of the man she loved, of Ando-san's heart changing.[p]",
+  "en": "She was dead. She could never catch up with the living, with us or with Ando-san and the others.[pause:00000000] And at the root of that fear, no doubt, was the thought that the man she loved, Ando-san, might have a change of heart.[p]",
   "status": "done",
   "notes": ""
  },
@@ -28415,7 +28415,7 @@
   "label": 39000,
   "msg": "26eb80",
   "jp": "「霊ではない、神だよ」[w]高揚を抑え切れないのか、[n]偽りの神の声は上ずっている。[p]",
-  "en": "\"Not a ghost. A god.\"[w]Maybe he can't keep his excitement down, because the false god's voice has gone shrill.[p]",
+  "en": "\"Not a ghost. A god.\"[w]The false god's voice has gone all shrill. Guess he can't keep his excitement down.[p]",
   "status": "done",
   "notes": ""
  },
@@ -28448,7 +28448,7 @@
   "label": 39000,
   "msg": "26ecb0",
   "jp": "多分、[n]この手のアホどもの永遠のテーマなのだろう。[p]",
-  "en": "For idiots of this type, it's probably the eternal theme.[p]",
+  "en": "Guess it's the eternal obsession of idiots like these.[p]",
   "status": "done",
   "notes": ""
  },
@@ -29944,7 +29944,7 @@
   "label": 40501,
   "msg": "274adc",
   "jp": "「警部！㌻[pause:00000000]また思いつきで何を言い出すんですか！」[p]",
-  "en": "\"Inspector! [pause:00000000]What are you saying, on yet another of your whims!?\"[p]",
+  "en": "\"Inspector! [pause:00000000]Must you always blurt out whatever whim enters your head!?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -30593,7 +30593,7 @@
   "label": 40701,
   "msg": "277158",
   "jp": "「悪かったな、間宮くん」[w]「いえ、これぐらいお安いご用です！」[p]",
-  "en": "\"Thanks for the trouble, Mamiya-kun.\"[w]\"Oh, it's totally no trouble at all!\"[p]",
+  "en": "\"Sorry to put you to the trouble, Mamiya-kun.\"[w]\"Oh, it's totally no trouble at all!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -31198,7 +31198,7 @@
   "label": 40801,
   "msg": "2791a4",
   "jp": "山の上のスピーカーから、[n]島中に聞こえんばかりのボリュームで流れているのだが[n]㊤㊥㊦それは到底、曲と呼べるような代物ではない。[w]調子が外れて、断末魔の絶叫のようにも聞こえる。[p]",
-  "en": "It was blaring from a loudspeaker up on the mountain, loud enough to be heard all over the island-- but it was nothing that deserved to be called a tune.[w]It was off-key, and might even have been taken for a scream of death agony.[p]",
+  "en": "It was blaring from a loudspeaker up on the mountain, loud enough to be heard all over the island--but it hardly deserved to be called a tune.[w]It was so off-key that it might almost have been someone's dying scream.[p]",
   "status": "done",
   "notes": ""
  },
@@ -31363,7 +31363,7 @@
   "label": 40901,
   "msg": "279e04",
   "jp": "「馬鹿なことを言うな、小娘。[n]別に嫌な気配がするとか、[n]自分はこれっぽっちも……」[p]",
-  "en": "\"Do not talk nonsense, girlie. It is not as if I feel some nasty presence, not in the least...\"[p]",
+  "en": "\"Don't talk nonsense, girlie. It's not like I feel some nasty presence, not in the least...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -31550,7 +31550,7 @@
   "label": 40901,
   "msg": "27a7cc",
   "jp": "「学会の注目はどうでもいいけどな。[n]㊤㊥㊦しかし火のない所に煙は立たないものだ」[p]",
-  "en": "\"I couldn't care less about the academic world. --Still, there's no smoke without fire.\"[p]",
+  "en": "\"I couldn't care less about getting talked about in academic circles. --Still, there's no smoke without fire.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -32056,7 +32056,7 @@
   "label": 41001,
   "msg": "27c3dc",
   "jp": "「ご存じでいらっしゃいますか？」[w]「ええ。㊤㊥㊦と言っても、[n]本の著者近影で見ただけですがね」[p]",
-  "en": "\"Are you acquainted with him, sir?\"[w]\"Yes. --Well, I've only seen his photo on the jacket of his books.\"[p]",
+  "en": "\"Do you know of him, sir?\"[w]\"Yes. --Well, I've only seen his photo on the jacket of his books.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -32221,7 +32221,7 @@
   "label": 41101,
   "msg": "27cee8",
   "jp": "「えーっ、なんで？㌻[name:1]くんのケチー」[w]「ケチとかそういう問題じゃないよ。[w]立ち入り禁止って言われてるんだから、[n]そのルールは守らないと」[p]",
-  "en": "\"Whaaat, why not? [name:1]-kun, you're so stingy!\"[w]\"This has nothing to do with being stingy.[w]They told us it's off-limits, so we have to stick to the rules.\"[p]",
+  "en": "\"Whaaat, why not? [name:1]-kun, you're such a spoilsport!\"[w]\"This has nothing to do with being a spoilsport.[w]They told us it's off-limits, so we have to stick to the rules.\"[p]",
   "status": "done",
   "notes": ""
  },

@@ -44,6 +44,8 @@ def aliases(members):
                 a = 2 + 2*(ord("/")-32)
                 b = 2 + 2*(ord("\\")-32)
                 table[b:b+2] = table[a:a+2][::-1]
+            if ext == "ftd":
+                table[2:4] = bytes([10, 10])  # the ASCII space
             if face == "B":
                 # The two large kanji pages share A's atlas, indices and bearings.
                 first = 2 + 2*(95+7*192+0x9f-64)
@@ -51,8 +53,6 @@ def aliases(members):
             for i, (_, trail) in enumerate(LETTERS.values()):
                 dst = 2 + 2*(95 + 4*192 + trail-64)
                 table[dst:dst+2] = table[2+i*2:4+i*2]
-                if i == 0 and ext == "ftd":
-                    table[dst:dst+2] = bytes([10, 10])
             member.data = bytes(table)
 
 
@@ -99,8 +99,16 @@ def system(elf, sfo, rows):
         fixed(elf, row, data)
 
 
-def scenario(src, rows):
-    """Move labels across edited spans, never across the interior of a row."""
+def marked(row, src):
+    """A story row of the marker build."""
+    if row["box"] in ("choice", "msg"):
+        return story.encode_message(row["en"], inverted)
+    a, b = row["start"], int(row["end"], 16)
+    return story.encode_special(u16(src, a+2), src[a+4:b], row["en"], inverted)
+
+
+def scenario(src, rows, encode=marked):
+    """Move labels across edited spans, never across the interior of a row. encode(row, src): its new bytes."""
     slots = {u32(src, p): p for p in range(12, u32(src), 8)}
     targets = iter(sorted(slots))
     target = next(targets, None)
@@ -114,10 +122,7 @@ def scenario(src, rows):
             require(pos <= target < a, f"overwritten label {target:x}")
             pack_into("<I", out, slots[target], len(out)-a+target)
             target = next(targets, None)
-        if row["box"] in ("choice", "msg"):
-            out += story.encode_message(row["en"], inverted)
-        else:
-            out += story.encode_special(u16(src, a+2), src[a+4:b], row["en"], inverted)
+        out += encode(row, src)
         pos = b
     out += src[pos:]
     while target is not None:
@@ -131,7 +136,7 @@ def scenario(src, rows):
     return bytes(out)
 
 
-def keywords(raw, rows):
+def keywords(raw, rows, encode=latin):
     out = bytearray(raw[:4+28*u32(raw)])
     last = 0
     for i in range(4, len(out), 28):
@@ -139,14 +144,14 @@ def keywords(raw, rows):
             a = u32(raw, i+ptr)
             size = u16(raw, i+length)
             last = a + (size//2 + 1)*2
-            b = latin(rows[a]["en"]) if a in rows else raw[a:a+size]
+            b = encode(rows[a]["en"]) if a in rows else raw[a:a+size]
             pack_into("<I", out, i+ptr, len(out))
             pack_into("<H", out, i+length, len(b))
             out += b + bytes(2-len(b)%2)
     return bytes(out + raw[last:])
 
 
-def records(src, rows, db):
+def records(src, rows, db, inverted=inverted):
     """Rebuild DB and logic line blocks, including both levels of logic pointers."""
     raw = bytearray(src)
     starts = resident.directory(raw, 200 if db else 8)
@@ -214,12 +219,15 @@ def image(banks, output):
     st.data = scenario(st.data, banks["story"])
     entries[archives.NIS_INDEX] = pack_resident(members)
     elf, data = archives.pack_data(elf, entries)
+    write(output, elf, {build.BOOT: elf, "/PSP_GAME/PARAM.SFO": sfo, build.DATA: data})
+
+
+def write(output, elf, replaced):
+    """The disc with `replaced` files and the signed form of `elf` as EBOOT.BIN."""
     output.parent.mkdir(exist_ok=True, parents=True)
     with TemporaryDirectory(dir=output.parent) as temp:
         scratch = Path(temp)
-        signed = sign(elf, scratch)
         temp_iso = scratch / output.name
-        iso9660.patch(ROM, temp_iso, {build.BOOT: elf, build.EBOOT: signed,
-                                     "/PSP_GAME/PARAM.SFO": sfo, build.DATA: data})
+        iso9660.patch(ROM, temp_iso, {**replaced, build.EBOOT: sign(elf, scratch)})
         temp_iso.replace(output)
     print(f"Built {output}")

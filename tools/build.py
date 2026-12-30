@@ -1,4 +1,4 @@
-"""Build the PSP image. Until insertion is implemented the default is the identity build."""
+"""Build the English PSP image (tools/english.py). --verify-identity rebuilds the original unedited instead."""
 import argparse
 import hashlib
 from pathlib import Path
@@ -77,4 +77,5 @@ if __name__ == "__main__":
         with TemporaryDirectory() as tmp:
             build_identity(Path(tmp) / BUILD.name)
     else:
-        build_identity(BUILD)
+        import english  # it imports this module
+        english.image(BUILD)

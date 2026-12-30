@@ -12,7 +12,8 @@ from paths import ROOT
 
 BEARINGS = json.loads((ROOT / "tbl/bearings.json").read_text(encoding="utf-8"))
 LINES = 4  # rows of the message window
-NAME_CELLS = 5  # the keyboard's cells for a surname or given name
+NAME_CELLS = 8  # letters of a surname or given name in the English build (tools/english.py)
+TOPIC = 45  # bytes of a logic topic's fixed slot in logic.dat
 CODE = re.compile(r"(\[[^\]]*\])")
 BREAKS = ("[n]", "[w]", "[p]", "[np]", "[e]")
 KEYWORD_END = re.compile(r"\[var:[^\]]*\](\[[^\]]*\])*$")
@@ -308,6 +309,8 @@ def fit(row, text, words):
         if size > row["max"]:
             raise Fit(f"{size} bytes, the field holds {row['max']}")
         return text
+    if box == "logic_topic" and len(text.encode("cp932")) > TOPIC:
+        raise Fit(f"{len(text)} letters, a logic topic holds {TOPIC}")
     start = {**row, "start": int(row["id"].split(":")[1], 16)}
     for _, _, shown in windows.layouts({**start, "en": text}, {}):
         for group in windows.fields(start):

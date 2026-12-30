@@ -19,4 +19,7 @@ One line each: the skill reference file it belongs in, then the fact.
 - translation.md (§Review): a second story pass raises new matters of taste for ever unless it gets the earlier report and a file of findings turned down, with the reasons.
 - translation.md (§Batches): reviewers judge a keyword alone, but the game draws it inside a sentence. Give them the sentence or they ask for forms that break its grammar.
 - translation.md (§Voiced FMV): subtitles for writing filmed in a shot inherit the shot's length, often under a second. Gate them on 1 s and 15 characters a second, and hold them over the next shots.
+- pipeline.md (§Checks) — Relocating strings into freed space: place the ones whose `lui` is shared first (only one 64 KB range reaches them), or a later wording change leaves no room for one.
+- translation.md (§Review): ticking `polish.md` never converges, since each edit's re-read adds new Minor lines. Apply errors only on the second round and decline the last round without edits.
+- translation.md (§Review): `batches.py fix` copies a fix to lines with identical Japanese; check each twin, another story branch may need the old English.
 - translation.md (§Review): `qa_gate.py verdict --polish` collects Minor findings for story chapters only. A reviewer pass over other text needs its own step into docs/polish.md, and a gate that fails while one is missing.

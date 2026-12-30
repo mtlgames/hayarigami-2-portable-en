@@ -1381,7 +1381,7 @@
   "label": 23228,
   "msg": "1046c0",
   "jp": "これまでの手紙も、夢に関する不可解な[n]発言や事件を起こすことにより、[n]……だが、その時舞さんは一体どこにいたのだろう？[p]",
-  "en": "The letters up to now, too, with their baffling remarks about dreams, and the incidents they staged... But where on earth was Mai-san at the time?[p]",
+  "en": "The same went for the letters up to now, with their baffling remarks about dreams, and for the incidents the culprit staged... But where on earth was Mai-san at the time?[p]",
   "status": "done",
   "notes": ""
  },
@@ -2272,7 +2272,7 @@
   "label": 23201,
   "msg": "1084f0",
   "jp": "どうぞと言う舞さんの返事に、[n]ぼくはクローゼットを開ける。[n]ふわりと女性らしい柔らかな香りが漂った。[p]",
-  "en": "Please do, she said, and I opened it. A soft, feminine fragrance drifted out.[p]",
+  "en": "Mai-san told me to go ahead, and I opened it. A soft, feminine fragrance drifted out.[p]",
   "status": "done",
   "notes": ""
  },
@@ -3735,7 +3735,7 @@
   "label": 23401,
   "msg": "10e65c",
   "jp": "フロントガラスに両手と額を押しつけた[n]女の子の両目は[pause:00000000]㊤㊥㊦夜の闇よりなお暗く、[n]ブラックホールのように絶望的な暗さで、[n]じっとぼくのことを見つめていた。[p]",
-  "en": "Both hands and her forehead were pressed against the windshield, and the girl's two eyes, [pause:00000000]darker than the dark of the night, as hopelessly black as black holes, were staring straight at me.[p]",
+  "en": "The girl had both hands and her forehead pressed against the windshield, and her two eyes[pause:00000000]--darker than the night itself, as hopeless as black holes--were staring straight at me.[p]",
   "status": "done",
   "notes": ""
  },
@@ -4241,7 +4241,7 @@
   "label": 23501,
   "msg": "1104b4",
   "jp": "興奮して飛び掛ろうとする曽我さんを、[n]寸前のところで小暮さんが取り押さえる。[n]まるで獰猛な猟犬だ。[p]",
-  "en": "Soga-san was about to fly at him in his fury when, at the last moment, Kogure-san pinned him back. He was like a ferocious hunting dog.[p]",
+  "en": "Just as Soga-san was about to fly at the man in his fury, Kogure-san pinned him back. It was like restraining a ferocious hunting dog.[p]",
   "status": "done",
   "notes": ""
  },
@@ -4670,7 +4670,7 @@
   "label": 23501,
   "msg": "111ba4",
   "jp": "流暢な言葉や矛盾のない説明より、[n]ぼくにはその笑顔こそが彼の潔白を[n]証明しているように思えた。[p]",
-  "en": "More than his fluent English or his consistent story, it was that smile that seemed to me to prove his innocence.[p]",
+  "en": "More than his smooth replies or his consistent story, it was that smile that seemed to me to prove his innocence.[p]",
   "status": "done",
   "notes": ""
  },
@@ -5319,7 +5319,7 @@
   "label": 23701,
   "msg": "114244",
   "jp": "ぼくらは舞さんの警備をし、[n]ストーカーを突き止めてあげることはできても、[n]草壁さんのように心底リラックスさせて[n]あげることは出来ない。[p]",
-  "en": "We could guard Mai-san, and we could track down her stalker for her, but we could never put her at ease from the bottom of her heart the way Kusakabe-san did.[p]",
+  "en": "We could guard Mai-san, and we could track down her stalker for her, but we could never put her completely at ease the way Kusakabe-san did.[p]",
   "status": "done",
   "notes": ""
  },
@@ -6023,7 +6023,7 @@
   "label": 23801,
   "msg": "1165b0",
   "jp": "「草壁さんは、舞さんの能力のことを[n]知っていたんですね」[w]「はい、子供の頃から、ぼくや若菜ちゃん[n]相手に、よく夢占いをしてくれていました」[p]",
-  "en": "\"You knew about Mai-san's ability, then, Kusakabe-san?\"[w]\"Yes. Ever since we were kids, she often used to tell our fortunes from our dreams, mine and Wakana-chan's.\"[p]",
+  "en": "\"You knew about Mai-san's ability, then, Kusakabe-san?\"[w]\"Yes. When we were kids, she often used to tell our fortunes from our dreams, mine and Wakana-chan's.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -6760,7 +6760,7 @@
   "label": 23802,
   "msg": "118804",
   "jp": "「はい、子供の頃から、ぼくや若菜ちゃん相手に、[n]よく夢占いをしてくれていました」[p]",
-  "en": "\"Yes. Ever since we were kids, she often used to tell our fortunes from our dreams, mine and Wakana-chan's.\"[p]",
+  "en": "\"Yes. When we were kids, she often used to tell our fortunes from our dreams, mine and Wakana-chan's.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -6804,7 +6804,7 @@
   "label": 23802,
   "msg": "1189e4",
   "jp": "「ということは、以前仰っていた占いを[n]続ける理由って……」[p]",
-  "en": "\"Then about that question I asked you before... Why do you still tell fortunes?\"[p]",
+  "en": "\"Then what I asked you before, about the reason you still tell fortunes...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -7145,7 +7145,7 @@
   "label": 23803,
   "msg": "119c98",
   "jp": "「あの時はよく日が暮れるまで三人で遊んだよね。[n]あそこには楽しい思い出がたくさんあるよ」[w]「楽しいばかりじゃないよ………[n][var:8712]はね、殺されたの……あの公園で……」[p]",
-  "en": "\"The three of us used to play there until the sun went down. I've got so many fun memories of that place.\"[w]\"They're not all fun... [var:8712] was killed, you see... in that park...\"[p]",
+  "en": "\"The three of us used to play there until the sun went down. I've got so many happy memories of that place.\"[w]\"They're not all happy... [var:8712] was killed... in that park...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -8058,7 +8058,7 @@
   "label": 24001,
   "msg": "11d5f0",
   "jp": "「そうでありますか。[w]では自分はこのまま張り込みを続けますから、[n]先輩達は先に戻って休まれて下さい！」[p]",
-  "en": "\"Is that so, ma'am![w]Then I shall continue the stakeout here. Please go on back ahead of me and get some rest, Senpai, ma'am!\"[p]",
+  "en": "\"Is that so, ma'am![w]Then I shall continue the stakeout here. Senpai, Lieutenant, please go on back ahead of me and get some rest!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -9081,7 +9081,7 @@
   "label": 24101,
   "msg": "121190",
   "jp": "「自分は当時の資料をかき集めてきます！」[p]",
-  "en": "\"I shall go and round up the files from back then!\"[p]",
+  "en": "\"I shall go and round up the files from back then, ma'am!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -9136,7 +9136,7 @@
   "label": 24101,
   "msg": "1213e0",
   "jp": "熱く燃えている小暮さんとは対照的に、[n]賀茂泉警部補はＪＯＦ事件には腰が重い。[p]",
-  "en": "In contrast to the fire burning in Kogure-san, Lieutenant Kamoizumi was in no hurry to get up for the JOF case.[p]",
+  "en": "In contrast to the fire burning in Kogure-san, Lieutenant Kamoizumi was slow to stir herself for the JOF case.[p]",
   "status": "done",
   "notes": ""
  },
@@ -10335,7 +10335,7 @@
   "label": 24301,
   "msg": "1266b4",
   "jp": "「これの現場写真から分かることは、[n]犯人は典型的なシリアルキラーだってことね。[w]目的も意図もなく、ただ殺人に快感を[n]感じてるってところかしら」[p]",
-  "en": "\"What we can tell from these crime scene photos is that the culprit is a textbook serial killer.[w]Someone with no aim and no purpose, who simply takes pleasure in murder. That would be about the size of it.\"[p]",
+  "en": "\"These crime scene photos tell us that the culprit is a textbook serial killer.[w]Someone with no aim and no purpose, who simply takes pleasure in murder, I would say.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -10995,7 +10995,7 @@
   "label": 24380,
   "msg": "1290d0",
   "jp": "そんな時彼は、[n]偶然にも夢占いをしていた舞さんと再会する。[n]傷つき、人生に疲れた人間がそんな場面に[n]出くわせば、藁にもすがる思いで占いを頼むだろう。[p]",
-  "en": "And just then, by sheer chance, he runs into Mai-san again, reading dreams. If someone wounded and weary of life came across a scene like that, he'd clutch at the straw and ask to have his fortune told.[p]",
+  "en": "And just then, by sheer chance, he ran into Mai-san again, reading dreams. A man so wounded and weary of life, coming across a scene like that, would have clutched at any straw and asked to have his fortune told.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11006,7 +11006,7 @@
   "label": 24380,
   "msg": "129194",
   "jp": "もし、舞さんが絶望に打ちひしがれた野上さんに[n]対し、人生の指針を示したとしたら……[n]確証はないが、野上さんが彼女を神聖視し、[n]ストーカーに変貌するには説得力のある状況だ。[p]",
-  "en": "If, to a Nogami-san crushed by despair, Mai-san had shown which way to go in life... I have no proof, but as circumstances go, they're convincing enough to make Nogami-san regard her as sacred and turn into a stalker.[p]",
+  "en": "If Mai-san had shown Nogami-san, crushed by despair as he was, which way to go in life... I had no proof, but it was a convincing enough explanation for how he came to regard her as sacred and turned into a stalker.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11182,7 +11182,7 @@
   "label": 24401,
   "msg": "129dcc",
   "jp": "『当時、捜査本部は犯人の目星をつけて[n]いたのですが、唯一野上だけが、[n]それに反対していたんです』[w]「反対していた？」[p]",
-  "en": "'At the time, the task force had a pretty good idea who the culprit was, but Nogami was the only one who was against it.'[w]\"Against it?\"[p]",
+  "en": "'At the time, the task force had a pretty good idea who the culprit was, but Nogami was the only one who disagreed.'[w]\"He disagreed?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -11215,7 +11215,7 @@
   "label": 24401,
   "msg": "129fd8",
   "jp": "なるほど……[w]野上さんは独自の捜査で犯人を[n]絞っていたということか……。[w]しかし、どんな根拠で？[p]",
-  "en": "I see...[w]So Nogami-san had been narrowing down the culprit through an investigation of his own...[w]But on what grounds?[p]",
+  "en": "I see...[w]So Nogami-san had been narrowing down the suspects through an investigation of his own...[w]But on what grounds?[p]",
   "status": "done",
   "notes": ""
  },
@@ -12898,7 +12898,7 @@
   "label": 24703,
   "msg": "12fee8",
   "jp": "……いや、まさか。[w]ＪＯＦに怯えていた？　[w]しかも奴を超自然的な存在として……。[n]なんにせよ、まだまだ分からない事が多過ぎる。[p]",
-  "en": "...No, it couldn't be.[w]Had he been afraid of JOF?[w]And as some kind of supernatural being, at that...? Whatever the answer, there was still far too much we didn't know.[p]",
+  "en": "...No, it couldn't be.[w]Had Nogami-san been afraid of JOF?[w]And of JOF as some kind of supernatural being, at that...? Whatever the answer, there was still far too much we didn't know.[p]",
   "status": "done",
   "notes": ""
  },
@@ -13250,7 +13250,7 @@
   "label": 24801,
   "msg": "131d60",
   "jp": "やはり……[wait:15][c:038d:35018000]と言うべきか。[n]それは、ＪＯＦ事件に関する捜査資料だった。[w]野上さんが警察を辞めてからも、独自に調査を[n]続けていたことが窺える。[p]",
-  "en": "I knew it... [wait:15][c:038d:35018000]or perhaps I should say I'd feared as much. It was full of investigation notes on the JOF case.[w]Evidently Nogami-san had gone on investigating by himself even after he left the police.[p]",
+  "en": "Just as I'd expected... [wait:15][c:038d:35018000]I suppose I should say. It was full of investigation notes on the JOF case.[w]Evidently Nogami-san had gone on investigating by himself even after he left the police.[p]",
   "status": "done",
   "notes": ""
  },
@@ -13272,7 +13272,7 @@
   "label": 24801,
   "msg": "131ef0",
   "jp": "「そう言えば、当時、そのような奇怪な事件が[n]多発していたであります」[w]小暮さんが思い出すように言った。[p]",
-  "en": "\"Now that you mention it, there were a great many bizarre incidents of that kind back then, sir,\"[w]said Kogure-san, as if it were coming back to him.[p]",
+  "en": "\"Come to think of it, there were a great many bizarre incidents of that kind back then, sir,\"[w]said Kogure-san, as if it were coming back to him.[p]",
   "status": "done",
   "notes": ""
  },
@@ -14504,7 +14504,7 @@
   "label": 24932,
   "msg": "137be0",
   "jp": "これらの行動が攻勢であるのに対し、[n]盗聴器とはまた随分呑気な構えのように[n]感じる。[p]",
-  "en": "Those were all acts of aggression. By comparison, a listening device seemed an awfully leisurely approach.[p]",
+  "en": "Those were all acts of aggression. By comparison, a listening device seemed an awfully passive approach.[p]",
   "status": "done",
   "notes": ""
  },
@@ -16110,7 +16110,7 @@
   "label": 25101,
   "msg": "13db7c",
   "jp": "「違う！　　[w]あれは本当の若菜なんです！[w]若菜が私に言うの！　[w]信じて下さい！」[p]",
-  "en": "\"No![w]That was the real Wakana![w]Wakana is telling me![w]Please, believe me!\"[p]",
+  "en": "\"No![w]That was the real Wakana![w]It's Wakana who's telling me these things![w]Please, believe me!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -16385,7 +16385,7 @@
   "label": 25101,
   "msg": "13e8e4",
   "jp": "「ま、舞さん！」[p]",
-  "en": "\"M-Mai-san, ma'am!\"[p]",
+  "en": "\"M-Mai-san!\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -17793,7 +17793,7 @@
   "label": 25501,
   "msg": "14395c",
   "jp": "「舞さん、ち、血が！」[w]小暮さんが口をぱくぱくさせて叫んだ。[p]",
-  "en": "\"Mai-san, ma'am, b-blood!\"[w]Kogure-san shouted, his mouth opening and closing.[p]",
+  "en": "\"Mai-san, th-there is blood!\"[w]Kogure-san shouted, his mouth opening and closing.[p]",
   "status": "done",
   "notes": ""
  },
@@ -19487,7 +19487,7 @@
   "label": 25822,
   "msg": "149780",
   "jp": "もっともその張本人は、自分で話し始めた[n]怪談ですっかり怖じ気付いてしまったらしく、[n]結局一晩中、やけにそわそわとし続ける[n]羽目になったのだが㊤㊥㊦。[p]",
-  "en": "The man himself, however, had thoroughly spooked himself with his own ghost story, and ended up fidgeting the whole night through.[p]",
+  "en": "The man himself, however, had evidently been scared silly by the very ghost story he'd chosen to tell, and ended up fidgeting the whole night through.[p]",
   "status": "done",
   "notes": ""
  },
@@ -19707,7 +19707,7 @@
   "label": 25911,
   "msg": "14a614",
   "jp": "「ボーイフレンドがなかなか帰ってこないことに、[n]ガールフレンドが不安を覚えた頃、天井から何か、[n]引きずるような物音が…………」[p]",
-  "en": "\"The boyfriend did not come back and did not come back, and just as the girlfriend was growing uneasy, from the roof there came a kind of dragging sound...\"[p]",
+  "en": "\"The boyfriend was gone for a very long time, sir, and just as the girlfriend was growing uneasy, there came from the roof a kind of dragging sound...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -21775,7 +21775,7 @@
   "label": 26601,
   "msg": "152500",
   "jp": "ぼく達はリビングダイニングに通された。[n]散乱していた室内も、だいぶ元に戻っている。[p]",
-  "en": "We were shown into the living and dining room. The scattered mess had been put back mostly as it was.[p]",
+  "en": "We were shown into the living and dining room. Most of the things that had been strewn about were back in their places.[p]",
   "status": "done",
   "notes": ""
  },
@@ -23029,7 +23029,7 @@
   "label": 27229,
   "msg": "156544",
   "jp": "小鳥を殺したのは㊤㊥㊥[n][c:0066][wait:15][choice:ca0e0000]舞さんの意思だろう[c:00d9:0800][/choice][choice:cb0e0000]舞さんの意思ではない[/choice][c:0067]",
-  "en": "What killed the little bird was--[c:0066][wait:15][choice:ca0e0000]Mai-san's own will[c:00d9:0800][/choice][choice:cb0e0000]not Mai-san's will[/choice][c:0067]",
+  "en": "When Mai-san killed the little bird, she--[n][c:0066][wait:15][choice:ca0e0000]acted of her own free will[c:00d9:0800][/choice][choice:cb0e0000]didn't act of her own free will[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -23040,7 +23040,7 @@
   "label": 27234,
   "msg": "156770",
   "jp": "ぼくらが見たのは紛れもなく舞さんの姿だ。[n][wait:30]だとすれば、小鳥を殺したのも舞さんの意志に[n]よるものと考えるしかないだろう。[p]",
-  "en": "What we saw was unmistakably Mai-san.[wait:30] If so, I had no choice but to conclude that killing the little bird had also been Mai-san's own will.[p]",
+  "en": "What we saw was unmistakably Mai-san.[wait:30] If so, I had no choice but to conclude that she had also killed the little bird of her own free will.[p]",
   "status": "done",
   "notes": ""
  },
@@ -23249,7 +23249,7 @@
   "label": 26901,
   "msg": "157324",
   "jp": "今の草壁さんの言葉を警部補が聞けば、[n]「それは吊り橋効果[kw:59=吊り橋効果]というものよ」と[n]言いくるめられてしまったかもしれない。[p]",
-  "en": "If the Lieutenant had heard what Kusakabe-san just said, she might well have talked rings around him with[n]\"That is what one calls the suspension bridge effect[kw:59=the suspension bridge effect].\"[n]or something of the kind.[p]",
+  "en": "If the Lieutenant had heard what Kusakabe-san just said, she might well have silenced him with something like,[n]\"That is what one calls the suspension bridge effect[kw:59=the suspension bridge effect].\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -23271,7 +23271,7 @@
   "label": 26901,
   "msg": "157438",
   "jp": "草壁さんの話によれば、ストーカー騒ぎで[n]参っている舞さんと電話をしたりするうちに、[n]どんどん気持ちが膨らんでいったのだという。[p]",
-  "en": "According to Kusakabe-san, talking on the phone with a Mai-san worn out by the stalker business had made his feelings swell and swell.[p]",
+  "en": "According to Kusakabe-san, the more he talked on the phone with Mai-san, who was worn out by the stalker business, the stronger his feelings for her had grown.[p]",
   "status": "done",
   "notes": ""
  },
@@ -23480,7 +23480,7 @@
   "label": 27230,
   "msg": "1581fc",
   "jp": "あれは、やはり㊤㊥㊥[n][c:0066][choice:ca0e0000]舞さんの意思によるものだ[c:00d9:0800][/choice][choice:cb0e0000]舞さんの意思によるものではない[/choice][c:0067]",
-  "en": "Surely that was--[n][c:0066][choice:ca0e0000]Mai-san's own will[c:00d9:0800][/choice][choice:cb0e0000]not Mai-san's own will[/choice][c:0067]",
+  "en": "Surely Mai-san--[n][c:0066][choice:ca0e0000]acted of her own free will[c:00d9:0800][/choice][choice:cb0e0000]didn't act of her own free will[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -23568,7 +23568,7 @@
   "label": 27001,
   "msg": "158c04",
   "jp": "昨日会ったばかりだと言うのに、[n]すっかり痩せ衰えたように見える。[p]",
-  "en": "We'd met only the day before, and yet she looked utterly wasted away.[p]",
+  "en": "I'd seen her only the day before, and yet she looked utterly wasted away.[p]",
   "status": "done",
   "notes": ""
  },
@@ -23678,7 +23678,7 @@
   "label": 27001,
   "msg": "159170",
   "jp": "このまま舞さんの心労が続くのであれば、[n]夢に現れるという若菜さんが、舞さんの体を[n]乗っ取ることも出来るのではないか……。[p]",
-  "en": "If this strain on her went on, might the Wakana-san who appeared in her dreams not be able to take over Mai-san's body...?[p]",
+  "en": "If this strain on Mai-san went on, might the Wakana-san who appeared in her dreams be able to take over her body...?[p]",
   "status": "done",
   "notes": ""
  },
@@ -23975,7 +23975,7 @@
   "label": 27001,
   "msg": "15a0b0",
   "jp": "「本当にいい人なんですね、草壁さんは」[w]「はい」[p]",
-  "en": "\"He's a really good person, Kusakabe-san.\"[w]\"Yes.\"[p]",
+  "en": "\"Kusakabe-san really is a good person, isn't he?\"[w]\"Yes.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -24338,7 +24338,7 @@
   "label": 27226,
   "msg": "15b320",
   "jp": "あれは、やはり㊤㊥㊥[n][c:0066][choice:c70e0000]舞さんの意思によるものだ[/choice][choice:c80e0000]舞さんの意思とは無関係だ[c:00d9:0800][/choice][c:0067]",
-  "en": "Surely that was--[n][c:0066][choice:c70e0000]Mai-san's own will[/choice][choice:c80e0000]nothing to do with Mai-san's will[c:00d9:0800][/choice][c:0067]",
+  "en": "Surely Mai-san--[n][c:0066][choice:c70e0000]acted of her own free will[/choice][choice:c80e0000]had no control over what she did[c:00d9:0800][/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -24371,7 +24371,7 @@
   "label": 27231,
   "msg": "15b660",
   "jp": "小鳥を殺す舞さん……。[n]あれは、やはり㊤㊥㊥[n][c:0066][choice:c70e0000]舞さんの意思によるものだ[/choice][choice:c80e0000]舞さんの意思とは関係ない[c:00d9:0800][/choice][c:0067]",
-  "en": "Mai-san, killing a little bird... Surely that was--[n][c:0066][choice:c70e0000]Mai-san's own will[/choice][choice:c80e0000]unrelated to Mai-san's will[c:00d9:0800][/choice][c:0067]",
+  "en": "Mai-san, killing a little bird... Surely she--[n][c:0066][choice:c70e0000]acted of her own free will[/choice][choice:c80e0000]had no control over what she did[c:00d9:0800][/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -24712,7 +24712,7 @@
   "label": 27227,
   "msg": "15cd88",
   "jp": "あれは、やはり㊤㊥㊥[n][c:0066][choice:c70e0000]舞さんの意思によるものだ[/choice][choice:c80e0000]舞さんの意思とは無関係だ[c:00d9:0800][/choice][c:0067]",
-  "en": "Surely that was--[n][c:0066][choice:c70e0000]Mai-san's own will[/choice][choice:c80e0000]nothing to do with Mai-san's will[c:00d9:0800][/choice][c:0067]",
+  "en": "Surely Mai-san--[n][c:0066][choice:c70e0000]acted of her own free will[/choice][choice:c80e0000]had no control over what she did[c:00d9:0800][/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -24767,7 +24767,7 @@
   "label": 27232,
   "msg": "15d1a4",
   "jp": "だとすれば、あれは㊤㊥㊥[n][c:0066][choice:c70e0000]舞さんの意思によるものだ[/choice][choice:cb0e0000]舞さんの意思ではない[/choice][c:0067]",
-  "en": "If so, then that was--[n][c:0066][choice:c70e0000]Mai-san's own will[/choice][choice:cb0e0000]not Mai-san's will[/choice][c:0067]",
+  "en": "If so, then Mai-san--[n][c:0066][choice:c70e0000]acted of her own free will[/choice][choice:cb0e0000]didn't act of her own free will[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -24921,7 +24921,7 @@
   "label": 27201,
   "msg": "15dea8",
   "jp": "見かねて声をかけた小暮さんの言葉に[n]「大丈夫です」とは言ったものの、[n]連日の張り込みで、ぼくの体の疲れは[n]ピークに達していた。[p]",
-  "en": "Kogure-san couldn't stand to watch any longer. I did tell him,[n]\"I'm fine,\" but after days on end of stakeouts, my body's exhaustion had reached its peak.[p]",
+  "en": "Kogure-san couldn't stand to watch any longer. I did tell him,[n]\"I'm fine,\" but after days on end of stakeouts, I was running on fumes.[p]",
   "status": "done",
   "notes": ""
  },
@@ -25009,7 +25009,7 @@
   "label": 27201,
   "msg": "15e32c",
   "jp": "どの小動物も、虚ろな目をして、[n][c:038d:91018000]だらりと死んでいる。[w][wait:30][c:038d:91018000]パキン！㌻と乾いた音がしたのは、[n]少女が新たに何かの首を折ったからだろうか。[p]",
-  "en": "Every one of the little animals was limp and dead, [c:038d:91018000]its eyes vacant.[w][wait:30][c:038d:91018000]Crack! It was a dry sound. Had the girl just snapped the neck of something else?[p]",
+  "en": "Every one of the little animals stared with vacant eyes, [c:038d:91018000]limp and dead.[w][wait:30][c:038d:91018000]Crack! It was a dry sound. Had the girl just snapped the neck of something else?[p]",
   "status": "done",
   "notes": ""
  },
@@ -25163,7 +25163,7 @@
   "label": 27201,
   "msg": "15ea68",
   "jp": "生き物の命は一つきりだと理解していない、[n]現実感が希薄な子供達の残酷さ。[w]けれど目の前の少女はそれを知った上で、[n]かけがえのない命を散らして遊んでいるのだ㊤㊦。[p]",
-  "en": "It was the cruelty of children with little sense of reality, who don't understand that a living thing has only the one life.[w]But the girl before me knew that perfectly well, and was scattering those irreplaceable lives for fun--[p]",
+  "en": "It was the cruelty of children with little sense of reality, who don't understand that a living thing has only one life.[w]But the girl before me knew that perfectly well, and was snuffing out those irreplaceable lives for fun--[p]",
   "status": "done",
   "notes": ""
  },
@@ -25757,7 +25757,7 @@
   "label": 27228,
   "msg": "160e70",
   "jp": "つまり彼女の言葉を鵜呑みにするには、材料が[n]足りないということだ。[n]予知夢に関しては、まだ結論を出すには早いの[n]かもしれない。[p]",
-  "en": "In short, there wasn't enough to go on to swallow her words whole. As for the precognitive dreams, it might still be too early to draw a conclusion.[p]",
+  "en": "In short, we didn't have enough to go on to take everything she said at face value. As for the precognitive dreams, it might still be too early to draw a conclusion.[p]",
   "status": "done",
   "notes": ""
  },
@@ -25801,7 +25801,7 @@
   "label": 27228,
   "msg": "161050",
   "jp": "あれは、やはり㊤㊥㊥[n][c:0066][choice:c70e0000]舞さんの意思によるものだ[/choice][choice:c90e0000]舞さんの意思とは無関係だ[/choice][c:0067]",
-  "en": "Surely that was--[n][c:0066][choice:c70e0000]Mai-san's own will[/choice][choice:c90e0000]nothing to do with Mai-san's will[/choice][c:0067]",
+  "en": "Surely Mai-san--[n][c:0066][choice:c70e0000]acted of her own free will[/choice][choice:c90e0000]had no control over what she did[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -25856,7 +25856,7 @@
   "label": 27233,
   "msg": "161414",
   "jp": "あれはやはり㊤㊥㊥[n][c:0066][wait:15][choice:c70e0000]舞さんの意思によるものだ[/choice][choice:cb0e0000]舞さんの意思とは関係ない[/choice][c:0067]",
-  "en": "Surely that was--[n][c:0066][wait:15][choice:c70e0000]Mai-san's own will[/choice][choice:cb0e0000]unrelated to Mai-san's will[/choice][c:0067]",
+  "en": "Surely Mai-san--[n][c:0066][wait:15][choice:c70e0000]acted of her own free will[/choice][choice:cb0e0000]had no control over what she did[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -27561,7 +27561,7 @@
   "label": 27401,
   "msg": "167458",
   "jp": "ぼくの心の中には、不完全燃焼のままの疑問が[n]山積していた。[p]",
-  "en": "Inside me, half-burned questions were piling up into a mountain.[p]",
+  "en": "Questions were piling up inside me, every one of them left to smolder unanswered.[p]",
   "status": "done",
   "notes": ""
  },
@@ -28804,7 +28804,7 @@
   "label": 27902,
   "msg": "16b858",
   "jp": "「その根拠は何でありますか？」[n][c:0066][choice:f00d0000]「殺害方法がバラバラでした」[/choice][choice:f10d0000]「犯行声明がバラバラでした」[/choice][choice:f20d0000]「凶器がバラバラでした」[/choice][c:0067]",
-  "en": "\"On what grounds do you say so, sir?\"[n][c:0066][choice:f00d0000]\"The killing methods all differed\"[/choice][choice:f10d0000]\"The killer's statements all differed\"[/choice][choice:f20d0000]\"The murder weapons all differed\"[/choice][c:0067]",
+  "en": "\"On what grounds do you say so, sir?\"[n][c:0066][choice:f00d0000]\"The killing methods all differed\"[/choice][choice:f10d0000]\"The claims of responsibility all differed\"[/choice][choice:f20d0000]\"The murder weapons all differed\"[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -28925,7 +28925,7 @@
   "label": 27752,
   "msg": "16bf84",
   "jp": "「それは㊤㊥㊦」[n][c:0066][choice:f50d0000]「殺害方法がバラバラだったことです」[/choice][choice:f60d0000]「犯行声明がバラバラだったことです」[/choice][choice:f70d0000]「凶器がバラバラだったことです」[/choice][c:0067]",
-  "en": "\"Namely--\"[n][c:0066][choice:f50d0000]\"The killing methods all differed\"[/choice][choice:f60d0000]\"The killer's statements all differed\"[/choice][choice:f70d0000]\"The murder weapons all differed\"[/choice][c:0067]",
+  "en": "\"Namely--\"[n][c:0066][choice:f50d0000]\"The killing methods all differed\"[/choice][choice:f60d0000]\"The claims of responsibility all differed\"[/choice][choice:f70d0000]\"The murder weapons all differed\"[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -29178,7 +29178,7 @@
   "label": 27852,
   "msg": "16cefc",
   "jp": "「それはですね㊤㊥㊦」[n][c:0066][choice:fd0d0000]「殺害方法が違いました」[/choice][choice:fe0d0000]「犯行声明が違いました」[/choice][choice:ff0d0000]「凶器が違いました」[/choice][c:0067]",
-  "en": "\"You see--\"[n][c:0066][choice:fd0d0000]\"The killing method was different\"[/choice][choice:fe0d0000]\"The killer's statement was different\"[/choice][choice:ff0d0000]\"The murder weapon was different\"[/choice][c:0067]",
+  "en": "\"You see--\"[n][c:0066][choice:fd0d0000]\"The killing method was different\"[/choice][choice:fe0d0000]\"The claim of responsibility was different\"[/choice][choice:ff0d0000]\"The murder weapon was different\"[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -29365,7 +29365,7 @@
   "label": 27953,
   "msg": "16df40",
   "jp": "そういわれると自信がなくなってしまうが、[n]今更自分の推理は曲げられない。[p]",
-  "en": "Put like that, it shook my confidence, but it was too late to bend my deduction now.[p]",
+  "en": "Put like that, it shook my confidence, but it was too late to go back on my deduction now.[p]",
   "status": "done",
   "notes": ""
  },
@@ -29728,7 +29728,7 @@
   "label": 28401,
   "msg": "16f864",
   "jp": "「……その理由は分かりません。[n]しかし、犯人にとっては重大な事情が[n]あったんでしょうね」[p]",
-  "en": "\"...The reason, I don't know. But for the culprit, there must have been some weighty circumstance.\"[p]",
+  "en": "\"...I don't know why. But the culprit must have had some very serious reason.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -29827,7 +29827,7 @@
   "label": 28501,
   "msg": "16fe44",
   "jp": "「重大な事情でありますか……」[w]だが、逆に言えば、それこそ事件解決の[n]鍵かもしれない。悲観するばかりではない。[p]",
-  "en": "\"A weighty circumstance, sir...\"[w]But looked at another way, that might be the very key to solving the case. It wasn't all cause for gloom.[p]",
+  "en": "\"A very serious reason, sir...\"[w]But looked at another way, that might be the very key to solving the case. It wasn't all cause for gloom.[p]",
   "status": "done",
   "notes": ""
  },
@@ -29838,7 +29838,7 @@
   "label": 28501,
   "msg": "16fed8",
   "jp": "「次に野上和志殺害事件でありますが……」[w]「あれも他殺ですね」[p]",
-  "en": "\"Next, sir, the murder of Kazushi Nogami...\"[w]\"That was murder, too.\"[p]",
+  "en": "\"Next, sir, the Kazushi Nogami case...\"[w]\"That was murder, too.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -29893,7 +29893,7 @@
   "label": 28351,
   "msg": "1701b0",
   "jp": "「では、野上和志殺害事件についてで[n]ありますが……[w]先輩はあの事件を、どうお考えでありますか？」[p]",
-  "en": "\"Then, concerning the murder of Kazushi Nogami, sir...[w]What is your view of that case?\"[p]",
+  "en": "\"Then, concerning the Kazushi Nogami case, sir...[w]What is your view of it?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -31356,7 +31356,7 @@
   "label": 29053,
   "msg": "175a04",
   "jp": "野上さん殺害とぼく達への襲撃に関して、[n]分かっている犯人の特徴。[p]",
-  "en": "From Nogami-san's murder and the attack on us, the characteristic of the culprit that we knew.[p]",
+  "en": "From Nogami-san's murder and the attack on us, we knew one characteristic of the culprit.[p]",
   "status": "done",
   "notes": ""
  },
@@ -32907,7 +32907,7 @@
   "label": 29503,
   "msg": "17afb4",
   "jp": "もう一度、整理し直してみることにする。[n]野上さん殺害とぼく達への襲撃に関して、[n]分かっている犯人の特徴。[p]",
-  "en": "I decided to go over it all again from the top. From Nogami-san's murder and the attack on us, the characteristic of the culprit that we knew.[p]",
+  "en": "I decided to go over it all again from the top. From Nogami-san's murder and the attack on us, we knew one characteristic of the culprit.[p]",
   "status": "done",
   "notes": ""
  },
@@ -33171,7 +33171,7 @@
   "label": 20111,
   "msg": "17c474",
   "jp": "襲撃を受けた際は目が慣れていないこともあって、[n]相手の顔はもちろん、性別や背格好さえも[n]分からなかった。[p]",
-  "en": "When we were attacked, our eyes hadn't yet adjusted to the dark. We couldn't make out the assailant's face, of course, but not even their sex or build.[p]",
+  "en": "When we were attacked, our eyes hadn't yet adjusted to the dark. We couldn't even make out the assailant's sex or build, let alone their face.[p]",
   "status": "done",
   "notes": ""
  },
@@ -33435,7 +33435,7 @@
   "label": 20171,
   "msg": "17d774",
   "jp": "だが、そんな折りに、舞さんは若菜さんが[n]殺害される現場に遭遇してしまう。[w]木立の陰から、幼馴染みが殺されるその瞬間を[n]見てしまったのだ。[p]",
-  "en": "But there, of all times, Mai-san came upon the scene of Wakana-san being murdered.[w]From the shadow of the trees, she saw the very moment her childhood friend was killed.[p]",
+  "en": "But on the way, Mai-san happened upon Wakana-san's murder.[w]From the shadow of the trees, she saw the very moment her childhood friend was killed.[p]",
   "status": "done",
   "notes": ""
  },
@@ -33974,7 +33974,7 @@
   "label": 20207,
   "msg": "17f988",
   "jp": "「そうだったでありますか？」[p]",
-  "en": "\"Was that really how it was?\"[p]",
+  "en": "\"Was that really the case, sir?\"[p]",
   "status": "done",
   "notes": ""
  },

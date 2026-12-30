@@ -1,0 +1,229 @@
+"""Engine patches to BOOT.BIN (docs/re/text-engine.md). Addresses are virtual; the file offset is address - BASE.
+
+The menu readers step two bytes a character. Rather than rewrite them, the copy they read is widened: an ASCII byte
+becomes `b, 0`, the code the glyph lookup already takes. Each patched instruction is checked against the original."""
+import capstone
+from keystone import KS_ARCH_MIPS, KS_MODE_LITTLE_ENDIAN, KS_MODE_MIPS32, Ks
+
+from system_text import BASE
+from textfmt import require
+
+# Two functions nothing references: no jal or j, lui pair or data pointer leads into them.
+CODE_CAVE, CODE_SIZE = 0x08855894, 464
+SCRATCH, SCRATCH_SIZE = 0x08854CA4, 364
+QUEUE = 63  # one-byte letters of one string: the menu queue keeps 64 bytes (0883EAD0)
+
+KS = Ks(KS_ARCH_MIPS, KS_MODE_MIPS32 | KS_MODE_LITTLE_ENDIAN)
+CS = capstone.Cs(capstone.CS_ARCH_MIPS, capstone.CS_MODE_MIPS32 | capstone.CS_MODE_LITTLE_ENDIAN)
+
+
+REGISTERS = {"$v1": 3, "$t0": 8, "$t1": 9, "$t2": 10, "$t3": 11, "$t4": 12, "$t5": 13}
+
+
+def assemble(lines, at):
+    """lines: one instruction each, or "label:". Branch targets are labels."""
+    labels, code = {}, []
+    for line in lines:
+        if line.endswith(":"):
+            labels[line[:-1]] = at + 4*len(code)
+        else:
+            code.append(line)
+    out = bytearray()
+    for i, line in enumerate(code):
+        words = line.replace(",", " ").split()
+        if words[0] in ("b", "beqz", "bnez"):  # keystone mistakes branch offsets: encode them here
+            offset = (labels[words[-1]] - (at + 4*i) - 4) >> 2
+            register = 0 if words[0] == "b" else REGISTERS[words[1]]
+            major = 5 if words[0] == "bnez" else 4
+            out += (major << 26 | register << 21 | offset & 0xFFFF).to_bytes(4, "little")
+            continue
+        data, _ = KS.asm(line, at + 4*i)
+        if words[0] in ("jr", "jal", "j"):
+            data = data[:4]  # keystone appends a delay slot; the source has its own
+        require(len(data) == 4, f"{line!r} is {len(data)} bytes")
+        out += bytes(data)
+    return bytes(out)
+
+
+def show(word, at):
+    i = next(CS.disasm(word, at))
+    return f"{i.mnemonic} {i.op_str}".strip()
+
+
+PATCHED = []  # addresses of the instructions replaced, for tools/scope.py
+
+
+def patch(elf, at, old, new):
+    """Replace one instruction, `old` as capstone prints it."""
+    PATCHED.append(at)
+    offset = at - BASE
+    found = show(bytes(elf[offset:offset+4]), at)
+    require(found == old, f"{at:08x} is {found!r}, not {old!r}")
+    elf[offset:offset+4] = assemble([new], at)
+
+
+# widen(to, from, bytes): in place of the draw routine's memcpy into its zeroed 1 KB stack buffer.
+WIDEN = [
+    "addu $t0, $a1, $a2",
+    "top:",
+    "sltu $t1, $a1, $t0",
+    "beqz $t1, done",
+    "nop",
+    "lbu $t2, 0($a1)",
+    "addiu $a1, $a1, 1",
+    "sb $t2, 0($a0)",
+    "sltiu $t3, $t2, 0x80",
+    "bnez $t3, single",
+    "addiu $a0, $a0, 1",
+    "lbu $t2, 0($a1)",
+    "addiu $a1, $a1, 1",
+    "sb $t2, 0($a0)",
+    "b top",
+    "addiu $a0, $a0, 1",
+    "single:",
+    "sb $zero, 0($a0)",
+    "b top",
+    "addiu $a0, $a0, 1",
+    "done:",
+    "jr $ra",
+    "sb $zero, 0($a0)",
+]
+
+
+def measured():
+    """In place of `move $s2, $a0` in the measure routine: $s2 reads a widened copy. Keeps $a1, $a2, $v1."""
+    return address("$t4", SCRATCH) + [
+        "move $s2, $t4",
+        f"addiu $t5, $t4, {2*QUEUE}",
+        "top:",
+        "lbu $t2, 0($a0)",
+        "beqz $t2, done",
+        "sltu $t1, $t4, $t5",
+        "beqz $t1, done",
+        "addiu $a0, $a0, 1",
+        "sb $t2, 0($t4)",
+        "sltiu $t3, $t2, 0x80",
+        "bnez $t3, single",
+        "addiu $t4, $t4, 1",
+        "lbu $t2, 0($a0)",
+        "addiu $a0, $a0, 1",
+        "sb $t2, 0($t4)",
+        "b top",
+        "addiu $t4, $t4, 1",
+        "single:",
+        "sb $zero, 0($t4)",
+        "b top",
+        "addiu $t4, $t4, 1",
+        "done:",
+        "jr $ra",
+        "sb $zero, 0($t4)",
+    ]
+
+
+def address(register, value):
+    high, low = value + 0x8000 >> 16, value & 0xFFFF
+    return [f"lui {register}, {high:#x}", f"addiu {register}, {register}, {low - 0x10000 if low >= 0x8000 else low}"]
+
+
+def article():
+    """In place of `sw $a3, 0x38($sp)` in the database's line draw (0884CB58), which copies the line byte by byte
+    into two halfwords and steps two: the pointer it keeps is a widened copy. Keeps $t0..$t2."""
+    return address("$t4", SCRATCH + 2*QUEUE + 2) + [
+        "sw $t4, 0x38($sp)",
+        f"addiu $t5, $t4, {2*QUEUE}",
+        "top:",
+        "lbu $t3, 0($a3)",
+        "beqz $t3, done",
+        "sltu $v1, $t4, $t5",
+        "beqz $v1, done",
+        "addiu $a3, $a3, 1",
+        "sb $t3, 0($t4)",
+        "sltiu $v1, $t3, 0x80",
+        "bnez $v1, single",
+        "addiu $t4, $t4, 1",
+        "lbu $t3, 0($a3)",
+        "addiu $a3, $a3, 1",
+        "sb $t3, 0($t4)",
+        "b top",
+        "addiu $t4, $t4, 1",
+        "single:",
+        "sb $zero, 0($t4)",
+        "b top",
+        "addiu $t4, $t4, 1",
+        "done:",
+        "jr $ra",
+        "sb $zero, 0($t4)",
+    ]
+
+
+def smaller():
+    """The setter of the message's size step (0882AC80): one step of 7.5% under what the game asks for, so 67%
+    for the usual 75% (tools/fit.py MESSAGE)."""
+    return ["addiu $a0, $a0, -1", "lui $v1, 0x895", "jr $ra", "sb $a0, 0x3db9($v1)"]
+
+
+# Size steps and columns of single menu strings whose English is too wide at the game's size
+# (docs/boxes.tsv; tools/fit.py boxes() lists the size each box gets). Step 0 is 75%, each -1 takes 7.5% off.
+STEPS = [
+    (0x0884C8D4, "addiu $t1, $zero, -2", -3),   # database shelf: chapter
+    (0x08848E84, "move $t1, $zero", -1),        # pause menu items
+    (0x0884604C, "addiu $t1, $zero, -1", -2),   # name entry: the chosen tab
+    (0x0884606C, "addiu $t1, $zero, -1", -2),   # and the other three
+    (0x08877680, "addiu $t1, $zero, -2", -4),   # Sound Archive: title column
+    (0x088776A4, "addiu $t1, $zero, -2", -4),   # Sound Archive: unlock column
+    (0x08877340, "move $t1, $s1", -2),          # Sound Archive: now playing
+    (0x08836408, "move $t1, $zero", -1),        # save dialog lines
+    (0x08847E3C, "move $t1, $zero", -2),        # the free-space warning's two lines, in a fixed panel
+    (0x08847E68, "move $t1, $zero", -2),
+]
+WIDTHS = [  # the measurements that centre or size the strings above: (address, old, new)
+    (0x08877640, "addiu $a1, $zero, -2", "addiu $a1, $zero, -4"),
+    (0x0887730C, "move $a1, $s1", "addiu $a1, $zero, -2"),
+    (0x088362C8, "move $a1, $zero", "addiu $a1, $zero, -1"),
+    # Sound Archive (D15): the title column grows from 77 px to 102, the unlock column moves from x131 to x158
+    (0x08877644, "slti $at, $v0, 0x4d", "slti $at, $v0, 0x66"),
+    (0x08877650, "addiu $v1, $zero, 0x4d", "addiu $v1, $zero, 0x66"),
+    (0x08877694, "addiu $a0, $zero, 0x83", "addiu $a0, $zero, 0x9e"),
+    # Name entry: eight letters fit where five were (first x, first underline x and both steps)
+    (0x08845B1C, "addiu $s3, $zero, 0x1f", "addiu $s3, $zero, 0x1d"),
+    (0x08845B24, "addiu $s1, $zero, 0x20", "addiu $s1, $zero, 0x1e"),
+    (0x08845BD8, "addiu $s3, $s3, 0x1c", "addiu $s3, $s3, 0x11"),
+    (0x08845BE8, "addiu $s1, $s1, 0x1c", "addiu $s1, $s1, 0x11"),
+    # ... with the pause menu's name change asking for eight letters too (the story's asks through 03E9)
+    (0x08848990, "addiu $a0, $zero, 5", "addiu $a0, $zero, 8"),
+    (0x08848A38, "addiu $a0, $zero, 5", "addiu $a0, $zero, 8"),
+    # the four tabs and "Default" drawn by the call that does not space letters in fixed cells
+    (0x08846048, "jal 0x8831c84", "jal 0x8831c7c"),
+    (0x08846068, "jal 0x8831c84", "jal 0x8831c7c"),
+    (0x0884632C, "jal 0x8831c84", "jal 0x8831c7c"),
+    # the screen's reset opens the ABC page (2), not the hiragana; $v0 holds 0x8a40000 from the lines above
+    (0x08844D80, "lui $v0, 0x8a4", "addiu $v1, $zero, 2"),
+    (0x08844D84, "sb $zero, 0x1cbe($v0)", "sb $v1, 0x1cbe($v0)"),  # the tab
+    (0x08844D94, "sb $zero, 0x1a9a($v0)", "sb $v1, 0x1a9a($v0)"),  # and the grid's page
+]
+
+
+def engine(elf):
+    """Patch the bytearray of BOOT.BIN in place."""
+    for at, old, step in STEPS:
+        patch(elf, at, old, f"addiu $t1, $zero, {step}")
+    for at, old, new in WIDTHS:
+        patch(elf, at, old, new)
+    at, placed = CODE_CAVE, []
+    for source in (WIDEN, measured(), article(), smaller()):
+        code = assemble(source, at)
+        elf[at-BASE:at-BASE+len(code)] = code
+        placed.append(at)
+        at += len(code)
+    require(at <= CODE_CAVE + CODE_SIZE and 4*QUEUE + 4 <= SCRATCH_SIZE, "cave overflow")
+    _, measure, lines, size = placed
+    patch(elf, 0x0884CB90, "sw $a3, 0x38($sp)", f"jal {lines:#x}")
+    patch(elf, 0x0882AC80, "lui $v1, 0x895", f"j {size:#x}")
+    patch(elf, 0x0882AC84, "jr $ra", "nop")
+    patch(elf, 0x0883DEC4, "jal 0x8868fd0", f"jal {CODE_CAVE:#x}")
+    patch(elf, 0x0883ECB8, "move $s2, $a0", f"jal {measure:#x}")
+    patch(elf, 0x0883ED64, "slti $v0, $s5, 0x40", f"slti $v0, $s5, {2*QUEUE:#x}")
+    # The ASCII space: 12 px at any size and no trims. Without the special case it scales like every letter.
+    patch(elf, 0x0883E138, "addiu $v0, $zero, 0x20", "addiu $v0, $zero, -1")
+    patch(elf, 0x0883E2FC, "addiu $v0, $zero, 0x20", "addiu $v0, $zero, -1")
+    patch(elf, 0x0883E3E4, "addiu $v0, $zero, 0x20", "addiu $v0, $zero, -1")

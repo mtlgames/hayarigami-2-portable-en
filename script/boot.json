@@ -278,7 +278,7 @@
   "box": "new_music",
   "max": 31,
   "jp": "新しい音楽資料が追加されました",
-  "en": "        A new track was added.",
+  "en": "     A new track was added.",
   "status": "done",
   "notes": "",
   "refs": [
@@ -1949,7 +1949,7 @@
   "box": "menu_prompt",
   "max": 27,
   "jp": "シナリオ選択画面へ戻ります",
-  "en": "Return to the scenario select?",
+  "en": "Return to scenario selection?",
   "status": "done",
   "notes": "",
   "refs": [
@@ -2820,7 +2820,7 @@
   "box": "savedata",
   "max": 163,
   "jp": "システムデータに保存される情報は、[lf]オプション設定、データベース取得率、[lf]既読率、その他共通フラグになります。[lf]",
-  "en": "The system data holds the options,[lf]the database entries found, how much[lf]has been read, and other shared flags.[lf]",
+  "en": "System data holds the option settings,[lf]database completion rate, how much[lf]has been read, and other shared flags.[lf]",
   "status": "done",
   "notes": "",
   "refs": [
@@ -3299,7 +3299,7 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "システムデータの作成にあと%sＫＢ以上の",
-  "en": "Creating the system data needs %s KB",
+  "en": "System data requires at least %s KB",
   "status": "done",
   "notes": "",
   "refs": [
@@ -3312,7 +3312,7 @@
   "box": "save_dialog",
   "max": 19,
   "jp": "空き容量が必要です",
-  "en": "or more of additional free space.",
+  "en": "of additional free space.",
   "status": "done",
   "notes": "",
   "refs": [
@@ -3326,7 +3326,7 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "プレイデータの作成にあと%sＫＢ以上の",
-  "en": "Creating the play data needs %s KB",
+  "en": "Play data requires at least %s KB",
   "status": "done",
   "notes": "",
   "refs": [
@@ -3574,7 +3574,7 @@
   "box": "save_dialog",
   "max": 39,
   "jp": "データ削除処理が強制終了されました。",
-  "en": "Deleting the data was cut short.",
+  "en": "Data deletion was interrupted.",
   "status": "done",
   "notes": "",
   "refs": [

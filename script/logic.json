@@ -76,7 +76,7 @@
   "end": "000b20",
   "box": "logic_profile",
   "jp": "賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。科捜研のプロファイリングチームに[n]所属し、春日圭一の自殺事件を追っている。[n]性格に難あり。どうにもやりにくい相手だ。",
-  "en": "Kagome Kamoizumi[n]Lieutenant, Forensic Science Lab Profiling Team. On the Keiichi Kasuga suicide case. A difficult, tricky character.",
+  "en": "Kagome Kamoizumi[n]Lieutenant, Forensic Science Lab Profiling Team. On the Keiichi Kasuga suicide case. Difficult, and hard for me to handle.",
   "status": "done",
   "notes": ""
  },
@@ -453,7 +453,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "圭一は雪乃との無理心中を図った",
-  "en": "Keiichi tried murder-suicide with Yukino",
+  "en": "Keiichi attempted murder-suicide with Yukino",
   "status": "done",
   "notes": ""
  },
@@ -633,7 +633,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "雪乃の部屋の過去のことを黙っていた",
-  "en": "She kept quiet on the past of Yukino's room",
+  "en": "She hid the history of Yukino's room",
   "status": "done",
   "notes": ""
  },
@@ -1364,7 +1364,7 @@
   "end": "003fac",
   "box": "logic_profile",
   "jp": "賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。科捜研のプロファイリングチームに[n]所属し、春日圭一の自殺事件を追っている。[n]性格に難あり。どうにもやりにくい相手だ。",
-  "en": "Kagome Kamoizumi[n]Lieutenant, Forensic Science Lab Profiling Team. On the Keiichi Kasuga suicide case. A difficult, tricky character.",
+  "en": "Kagome Kamoizumi[n]Lieutenant, Forensic Science Lab Profiling Team. On the Keiichi Kasuga suicide case. Difficult, and hard for me to handle.",
   "status": "done",
   "notes": ""
  },
@@ -1741,7 +1741,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "圭一は雪乃との無理心中を図った",
-  "en": "Keiichi tried murder-suicide with Yukino",
+  "en": "Keiichi attempted murder-suicide with Yukino",
   "status": "done",
   "notes": ""
  },
@@ -1921,7 +1921,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "雪乃の部屋の過去のことを黙っていた",
-  "en": "She kept quiet on the past of Yukino's room",
+  "en": "She hid the history of Yukino's room",
   "status": "done",
   "notes": ""
  },
@@ -2679,7 +2679,7 @@
   "end": "0077f4",
   "box": "logic_profile",
   "jp": "草壁太一（くさかべ・たいち）[n]宮本舞の幼馴染み。初恋の相手である舞に心を[n]寄せている。幼い頃に引っ越したきりになって[n]いたが、３ヶ月前に帰国した。元・左利き。",
-  "en": "Taichi Kusakabe[n]Mai Miyamoto's childhood friend. She was his first love and still is. Moved away young; returned three months ago. Once left-handed.",
+  "en": "Taichi Kusakabe[n]Mai Miyamoto's childhood friend. Still loves Mai, his first love. Moved away young; returned three months ago. Once left-handed.",
   "status": "done",
   "notes": ""
  },
@@ -2805,7 +2805,7 @@
   "end": "007eec",
   "box": "logic_profile",
   "jp": "道明寺秋彦（どうみょうじ・あきひこ）[n]あ－１１号『㊨』事件で、情報提供してくれた捜査[n]一課の刑事。だが、実際にはそのような刑事は[n]存在せず、正体は謎に包まれている。",
-  "en": "Akihiko Domyoji[n]Gave us tips in A-11, the 'Oni' case, as a First Investigation Division detective. They have no such man. Who he really is, is a mystery.",
+  "en": "Akihiko Domyoji[n]Gave us tips in A-11, the 'Oni' case, as a First Investigation Division detective. They have no such man. His true identity is a mystery.",
   "status": "done",
   "notes": ""
  },
@@ -3262,7 +3262,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "曽我さんのスキャンダルが欲しかった",
-  "en": "He wanted a scandal on Soga-san",
+  "en": "He wanted dirt on Soga-san",
   "status": "done",
   "notes": ""
  },
@@ -3592,7 +3592,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "野上はＪＯＦ事件の時効を待っている",
-  "en": "Nogami awaits the JOF case's legal deadline",
+  "en": "Nogami is waiting for the JOF case to expire",
   "status": "done",
   "notes": ""
  },
@@ -3702,7 +3702,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "黒いレインコートはＪＯＦ事件を監視していた",
-  "en": "The black raincoat was watching the JOF case",
+  "en": "The Raincoat was watching the JOF case",
   "status": "done",
   "notes": ""
  },
@@ -3982,7 +3982,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "警部補は小動物を見るかのように・・・・・・",
-  "en": "The Lieutenant, as if eyeing a small animal...",
+  "en": "She eyes him as she would a small animal...",
   "status": "done",
   "notes": ""
  },
@@ -4251,7 +4251,7 @@
   "end": "00ae74",
   "box": "logic_profile",
   "jp": "安藤誠（あんどう・まこと）[n]劇団千年紀の代表。[n]盲目でありながら舞台という芸術を作り上げる天才。[n]",
-  "en": "Makoto Ando[n]Chief of the Sennenki Theater Company. A genius who creates the art of the stage despite being blind.",
+  "en": "Makoto Ando[n]Chief of the Sennenki Theater Company. Blind, and yet a genius at creating art on the stage.",
   "status": "done",
   "notes": ""
  },
@@ -4350,7 +4350,7 @@
   "end": "00b390",
   "box": "logic_profile",
   "jp": "瀬戸礼人（せと・れいと）[n]可動式の床と舞台の間に挟まれて[n]なかば胴体が切断され、死に至る。[n]遺体からは大量のアルコールが検出された。",
-  "en": "Reito Seto[n]Died caught between the moving floor and the stage, torso half severed. Much alcohol was found in his body.",
+  "en": "Reito Seto[n]Died caught between the moving floor and the stage, his torso half severed. A large amount of alcohol was found in his body.",
   "status": "done",
   "notes": ""
  },
@@ -5432,7 +5432,7 @@
   "end": "00e554",
   "box": "logic_profile",
   "jp": "福井佳奈美（ふくい・かなみ）[n]常世島ホテルの看護師。[n]なぜか、人見さんとともに、ゆうかさんを連れ去る。[n]",
-  "en": "Kanami Fukui[n]Nurse at the Tokoyo Island Hotel.[n]For some reason, took Yuuka-san away together with Hitomi-san.",
+  "en": "Kanami Fukui[n]Nurse at the Tokoyo Island Hotel.[n]For some reason, she and Hitomi-san took Yuuka-san away.",
   "status": "done",
   "notes": ""
  },
@@ -5441,7 +5441,7 @@
   "end": "00e5e4",
   "box": "logic_profile",
   "jp": "福井佳奈美（ふくい・かなみ）[n]常世島ホテルの看護師。[n]なぜか、人見さんとともに、ゆうかさんを連れ去る。[n]元は鴨根大学付属病院の看護師だった。",
-  "en": "Kanami Fukui[n]Tokoyo Island Hotel nurse, once at Kamone University Hospital. For some reason, took Yuuka-san away with Hitomi-san.",
+  "en": "Kanami Fukui[n]Tokoyo Island Hotel nurse, once at Kamone University Hospital. For some reason, she and Hitomi-san took Yuuka-san away.",
   "status": "done",
   "notes": ""
  },
@@ -6016,7 +6016,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "二人は臓器売買を目的としていた",
-  "en": "The two aimed to sell organs",
+  "en": "The two aimed to trade in organs",
   "status": "done",
   "notes": ""
  },
@@ -6995,7 +6995,7 @@
   "end": "012048",
   "box": "logic_profile",
   "jp": "お父様。あの日の火事で死亡。[n]悲しみはなく、怖いお父様はいないという[n]事実だけを冷静に認識していた。[n]",
-  "en": "Father. Died in the fire that day.[n]I felt no sorrow. I merely noted, coolly, that the frightening Father was gone.",
+  "en": "Father. Died in the fire that day.[n]I felt no sorrow. I merely noted, coolly, that the Father I feared was gone.",
   "status": "done",
   "notes": ""
  },
@@ -7785,7 +7785,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "施設に関する事件の捜査",
-  "en": "An investigation involving a facility",
+  "en": "An investigation involving an orphanage",
   "status": "done",
   "notes": ""
  },
@@ -8645,7 +8645,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "霧崎先生は須未乃大学の教授だ",
-  "en": "Professor Kirisaki teaches at Sumino University",
+  "en": "Professor Kirisaki is at Sumino University",
   "status": "done",
   "notes": ""
  },
@@ -8695,7 +8695,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "狗山女学校は私のトラウマだ",
-  "en": "Inuyama Girls' School is my trauma",
+  "en": "Inuyama Girls' School traumatized me",
   "status": "done",
   "notes": ""
  },
@@ -9105,7 +9105,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "桃代は朝希に穂坂とのトラブルを持ち込んだ",
-  "en": "Momoyo brought her Hosaka trouble to Asaki",
+  "en": "Momoyo took her trouble with Hosaka to Asaki",
   "status": "done",
   "notes": ""
  },
@@ -9535,7 +9535,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "Ｂ事件は私のトラウマになりつつある",
-  "en": "The B Incident is becoming my trauma",
+  "en": "The B Incident is starting to traumatize me",
   "status": "done",
   "notes": ""
  },
@@ -9645,7 +9645,7 @@
   "box": "logic_topic",
   "max": 45,
   "jp": "朝希はトラウマをかかえている",
-  "en": "Asaki carries a trauma",
+  "en": "Asaki is living with trauma",
   "status": "done",
   "notes": ""
  },

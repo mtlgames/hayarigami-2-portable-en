@@ -3170,7 +3170,7 @@
   "label": 2,
   "msg": "00e0c8",
   "jp": "「相手に気付かれなければプライバシーを[n]侵害したことにはならないだろう？[pause:00000000]㌻いつものことだよ」[p]",
-  "en": "\"If he never notices, we can hardly be said to have violated his privacy, can we?[pause:00000000] It's the same as always.\"[p]",
+  "en": "\"As long as the other party never notices, it can hardly be called a violation of privacy, can it?[pause:00000000] It's the same as always.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -3301,7 +3301,7 @@
   "box": "name_prompt",
   "label": 2,
   "jp": "苗字（主人公・あなたの苗字を入力して下さい）",
-  "en": "Surname (Enter the main character's surname)",
+  "en": "Surname (Enter the hero's surname)",
   "status": "done",
   "notes": ""
  },
@@ -3311,7 +3311,7 @@
   "box": "name_prompt",
   "label": 2,
   "jp": "名前（主人公・あなたの名前を入力して下さい）",
-  "en": "Given name (Enter the main character's name)",
+  "en": "Given name (Enter the hero's name)",
   "status": "done",
   "notes": ""
  },
@@ -3641,7 +3641,7 @@
   "label": 4,
   "msg": "00f70c",
   "jp": "「……りょーかい。[n]そういうことなら披露しましょうかね。[n]監視する側の実力ってもんを㊤㊥㊦」[p]",
-  "en": "\"...Roger that. In that case, guess I'll show you. What the side that does the watching can really do--\"[p]",
+  "en": "\"...Roger that. In that case, guess I'll give you a little demo. Show you what the side doing the watching can really do--\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -4554,7 +4554,7 @@
   "label": 10401,
   "msg": "013220",
   "jp": "散乱した荷物を見たときに気付くべきだった。[w]あれは押収品をしまっておく為の袋だったし、[n]入っていたのは、いずれも彼女にはふさわしくない[n]無骨な男物ばかりだったのだ。[p]",
-  "en": "I should have realized it when I saw the things strewn across the floor.[w]Those were the bags we use for storing seized items, and everything in them had been a plain, rugged man's article that didn't suit her in the least.[p]",
+  "en": "I should have realized it when I saw the things strewn across the floor.[w]Those were the bags we use for storing seized items, and everything in them had been plain, rugged men's gear that didn't suit her in the least.[p]",
   "status": "done",
   "notes": ""
  },
@@ -4719,7 +4719,7 @@
   "label": 10501,
   "msg": "01405c",
   "jp": "願うことも、望むことも止めて、[n]ただ静観し続けるだけの存在。[w]人というよりは鉱石や樹木のようなその[rb:たたず]佇[/rb]まいに、[n]ぼくは距離を感じてしまったのだろう。[p]",
-  "en": "Someone who had stopped wishing, stopped hoping, and only went on quietly looking on.[w]She had the bearing less of a person than of a stone or a tree. That must have been what made me feel the distance.[p]",
+  "en": "Someone who had stopped wishing, stopped hoping, and simply looked on in silence.[w]She seemed less like a person than like a stone or a tree, and that must have been what made her feel so distant to me.[p]",
   "status": "done",
   "notes": ""
  },
@@ -5566,7 +5566,7 @@
   "label": 10801,
   "msg": "017408",
   "jp": "思わせぶりなところで言葉を区切り、雪乃さんは[n]妙に楽しそうな様子でぼくの顔を覗き込んだ。[p]",
-  "en": "Breaking off at that suggestive point, Yukino-san peered into my face. She seemed to be enjoying herself oddly much.[p]",
+  "en": "Breaking off at that tantalizing point, Yukino-san peered into my face. She seemed to be having a strangely good time.[p]",
   "status": "done",
   "notes": ""
  },
@@ -5720,7 +5720,7 @@
   "label": 10802,
   "msg": "017c1c",
   "jp": "バックミラーに映る小暮さんの目は、[n]何故か[rb:らんらん]爛々[/rb]と輝いている。[w]小暮さんはこの手の話題が大好物のようだ。[p]",
-  "en": "In the rearview mirror, Kogure-san's eyes were for some reason positively blazing.[w]This kind of topic was apparently his favorite dish.[p]",
+  "en": "In the rearview mirror, Kogure-san's eyes were for some reason positively blazing.[w]Apparently, he couldn't get enough of this kind of topic.[p]",
   "status": "done",
   "notes": ""
  },
@@ -5830,7 +5830,7 @@
   "label": 10802,
   "msg": "0181cc",
   "jp": "「[name:0]くん、当時からこんな調子だから[n]全然気付いてなかったけど、同級生はおろか[n]下級生や近所の女子校でも有名だったんですよ」[p]",
-  "en": "\"[name:0]-kun was already like this back then, so he never noticed a thing. But he was well known, and not just to our classmates. The younger girls knew him, and so did the girls' school nearby.\"[p]",
+  "en": "\"[name:0]-kun was already like this back then, so he never noticed a thing. But he was well known, and not just among our classmates. The younger students all knew about him, and so did the students at the girls' school nearby.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -5907,7 +5907,7 @@
   "label": 10802,
   "msg": "0184ec",
   "jp": "「そのファンクラブの会員同士で、[n]抜け駆け禁止って決めたから」[p]",
-  "en": "\"And the members of that fan club agreed that no one was allowed to steal a march on the others.\"[p]",
+  "en": "\"And the members of that fan club all agreed that nobody was allowed to make a move on him behind the others' backs.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -6446,7 +6446,7 @@
   "label": 10901,
   "msg": "01a508",
   "jp": "「あの人、破産してからずっと元気がなくて、[n]そんな話も口にしなかったから、[n]私、『ああ、やっと元気になってきたんだな』なんて[n]勘違いして……」[p]",
-  "en": "\"He'd been so low ever since we went bankrupt, and he never talked about things like that. So I thought, 'Oh, he's finally starting to cheer up.' I had it all wrong...\"[p]",
+  "en": "\"He'd been so low ever since we went bankrupt, and he never talked about things like that. So I went and thought, 'Oh, he's finally starting to cheer up'...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -6556,7 +6556,7 @@
   "label": 10901,
   "msg": "01aa90",
   "jp": "言葉が途切れた。[w]彼女は泣いてはいなかった。[n]何もかも吐き出して、呆然と、ただ呆然と目を[n]見開いてぼくを見て……いや、映している。[p]",
-  "en": "The words broke off.[w]She was not crying. With everything poured out of her, blankly, just blankly, she looked at me with wide-open eyes... No. Her eyes merely reflected me.[p]",
+  "en": "Her words broke off.[w]She was not crying. With everything poured out of her, she only stared at me, dazed and wide-eyed... No. Her eyes merely reflected me.[p]",
   "status": "done",
   "notes": ""
  },
@@ -7095,7 +7095,7 @@
   "label": 19002,
   "msg": "01cce8",
   "jp": "そう、女性を象ったあの絵は㊤㊥㊥[n][c:0066][choice:e10a0000]まるで、尼を描いているようだった。[/choice][choice:e20a0000]まるで、老婆を描いているようだった。[/choice][c:0067]",
-  "en": "Yes, that picture in the shape of a woman--[n][c:0066][choice:e10a0000]It looked just like a nun.[/choice][choice:e20a0000]It looked just like an old woman.[/choice][c:0067]",
+  "en": "Yes, the woman in that picture--[n][c:0066][choice:e10a0000]She looked just like a nun.[/choice][choice:e20a0000]She looked just like an old woman.[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -8085,7 +8085,7 @@
   "label": 19017,
   "msg": "021ab0",
   "jp": "夫に先立たれ、孤独になった雪乃さんが[n]寂しさを埋める為に絵を描く……[n]仕事に没頭するなら分かるが、[n]その行動はいささか突飛過ぎる。[p]",
-  "en": "Yukino-san, left alone by her husband's death, paints a picture to fill the loneliness... I could understand burying herself in work, but that would be a rather too eccentric thing to do.[p]",
+  "en": "Yukino-san, left alone by her husband's death, painting a picture to fill the loneliness... I could understand her burying herself in work, but this seemed a little too eccentric.[p]",
   "status": "done",
   "notes": ""
  },
@@ -8283,7 +8283,7 @@
   "label": 18201,
   "msg": "0225e0",
   "jp": "どぎまぎするぼくに構わず、[n]彼女は額をぼくの肩にそっと押しつけた。[p]",
-  "en": "Paying no heed to my fluster, she gently pressed her forehead to my shoulder.[p]",
+  "en": "Heedless of how flustered I was, she gently pressed her forehead to my shoulder.[p]",
   "status": "done",
   "notes": ""
  },
@@ -9009,7 +9009,7 @@
   "label": 11501,
   "msg": "0258c0",
   "jp": "……小暮さん、[n]どんな派出所勤務時代を過ごしたのだろう？[p]",
-  "en": "...Just what kind of police box days had Kogure-san lived through?[p]",
+  "en": "...Just what had Kogure-san's police box days been like?[p]",
   "status": "done",
   "notes": ""
  },
@@ -9152,7 +9152,7 @@
   "label": 11601,
   "msg": "026100",
   "jp": "「そうなのでありますが、でも確かに……」[w]「視線を感じたんですね」[p]",
-  "en": "\"That is so, sir, but I am certain that I...\"[w]\"That you felt a gaze.\"[p]",
+  "en": "\"That is so, sir, but I am certain that I...\"[w]\"You felt someone's gaze, didn't you?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -9196,7 +9196,7 @@
   "label": 11601,
   "msg": "026320",
   "jp": "ときとして確かに感じることはあるのに、[n]その正体は[rb:よう]杳[/rb]として知れないものだ。[w]第六感に限りなく近い感覚なのかもしれない。[p]",
-  "en": "There are times when we feel one beyond any doubt, but what it really is remains a complete mystery.[w]Perhaps it's a sense very close to the sixth.[p]",
+  "en": "There are times when we feel one beyond any doubt, but what it really is remains a complete mystery.[w]Perhaps feeling it is something very close to a sixth sense.[p]",
   "status": "done",
   "notes": ""
  },
@@ -9592,7 +9592,7 @@
   "label": 11603,
   "msg": "027634",
   "jp": "「いやはやなんとも、お恥ずかしい話であります」[w]「今のはここだけの秘密にしておきましょう」[p]",
-  "en": "\"Dear me, what an embarrassing tale, sir.\"[w]\"Let's keep it a secret between the two of us.\"[p]",
+  "en": "\"Well, sir, this is all most embarrassing.\"[w]\"Let's keep it a secret between the two of us.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -10923,7 +10923,7 @@
   "label": 12001,
   "msg": "02c3e0",
   "jp": "だがよく考えてみれば、[n]ぼくは彼女の家の電話番号はおろか、[n]携帯電話の番号もメールアドレスも知らない。[p]",
-  "en": "But when I thought about it, I didn't know her home phone number, let alone the number or mail address of her cell phone.[p]",
+  "en": "But come to think of it, I didn't know her home phone number, let alone her cell number or mail address.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11517,7 +11517,7 @@
   "label": 12102,
   "msg": "02e8e0",
   "jp": "これだけ古いアパートなのだ。[w]ネズミの１匹や２匹、いたところでおかしくはない。[w]それに警察には『民事不介入』という[n]不文律もある。[p]",
-  "en": "The building was as old as this, after all.[w]It would be no surprise if there was a mouse or two in it.[w]Besides, the police have an unwritten rule: no intervention in civil affairs.[p]",
+  "en": "It was a very old building, after all.[w]It would be no surprise if there were a mouse or two in it.[w]Besides, the police have an unwritten rule: no intervention in civil affairs.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11781,7 +11781,7 @@
   "label": 12102,
   "msg": "02f41c",
   "jp": "そんなことを考えながら階段を再び降り始めた[n]ぼくの背中に、今度はさっきまでと[n]比較にならない大声が跳ね返った。[p]",
-  "en": "I was starting down the stairs again with such thoughts in my head when a shout bounced off my back, incomparably louder than anything before it.[p]",
+  "en": "I was starting down the stairs again with such thoughts in my head when a shout hit me from behind, far louder than anything before it.[p]",
   "status": "done",
   "notes": ""
  },
@@ -11990,7 +11990,7 @@
   "label": 19107,
   "msg": "0303a0",
   "jp": "であれば部屋で見つかったという遺体は、[n]誰かの替え玉だったのか？[p]",
-  "en": "Then was the body they found in the room a double, somebody else's?[p]",
+  "en": "Then had the body they found in the room been someone else's, passed off as his?[p]",
   "status": "done",
   "notes": ""
  },
@@ -12133,7 +12133,7 @@
   "label": 12203,
   "msg": "030fd4",
   "jp": "それに小暮さんの言葉も、いまだぼくの中で[n]未消化のまま、宙ぶらりんになっている。[p]",
-  "en": "Kogure-san's words, too, were still hanging in midair inside me, undigested.[p]",
+  "en": "And I still hadn't managed to digest what Kogure-san had said, either. His words hung unresolved in my mind.[p]",
   "status": "done",
   "notes": ""
  },
@@ -14520,7 +14520,7 @@
   "label": 12601,
   "msg": "038944",
   "jp": "彼女は大きな目でぼくをじっと見つめ、[n]またあの外人みたいな仕種㊤㊥[n]大袈裟に肩をすくめて言った。[p]",
-  "en": "She gazed at me steadily with her big eyes, then made that foreigner-like gesture again, an exaggerated shrug.[p]",
+  "en": "She gazed at me steadily with her big eyes, then made that American-style gesture again: an exaggerated shrug.[p]",
   "status": "done",
   "notes": ""
  },
@@ -15686,7 +15686,7 @@
   "label": 13001,
   "msg": "03c638",
   "jp": "一体何をしに来たんだろうか、あの人は。[w]こんなことが他部署で精勤する警察官達に[n]知れれば給料泥棒と騒がれること間違いなしだ。[p]",
-  "en": "What on earth had she come in for?[w]If the hardworking officers of other departments ever got wind of this, they would be up in arms about salary thieves.[p]",
+  "en": "What on earth had she come in for?[w]If the hardworking officers of other departments ever got wind of this, they would be up in arms about freeloaders on the payroll.[p]",
   "status": "done",
   "notes": ""
  },
@@ -15807,7 +15807,7 @@
   "label": 13001,
   "msg": "03cbec",
   "jp": "編纂室唯一の女性は、ただいま出稼ぎ中のはずだ。[w]気分が優れないなんて、ただの口実に過ぎない。[w]今日は馬か、それとも銀玉相手の大勝負だろうか？[p]",
-  "en": "The Compilation Office's one and only woman was presumably off earning a little extra on the side at that very moment.[w]Feeling unwell was nothing but an excuse.[w]Was it the horses today? Or a high-stakes battle with the little silver balls?[p]",
+  "en": "The Compilation Office's one and only woman was presumably off earning a little extra on the side at that very moment.[w]Feeling unwell was nothing but an excuse.[w]Was it the horses today? Or a high-stakes battle with the little silver balls at the pachinko parlor?[p]",
   "status": "done",
   "notes": ""
  },
@@ -16621,7 +16621,7 @@
   "label": 13101,
   "msg": "03f08c",
   "jp": "その鍵で開かれる扉は、果たしてよいものなのか、[n]忌むべきものなのかは分からないけれど。[p]",
-  "en": "Though I had no way of knowing whether the door that key would open was a welcome one, or one to be shunned.[p]",
+  "en": "That rumor might be a key. Whether the door it opened would be a welcome one, or one better left shut, I had no way of knowing.[p]",
   "status": "done",
   "notes": ""
  },
@@ -17545,7 +17545,7 @@
   "label": 13201,
   "msg": "041f34",
   "jp": "こんなご飯を毎日食べられて、ご主人は幸せ者だね。[w]ついそう言ってしまいそうになり、慌てて口をつぐんだ。[p]",
-  "en": "Your husband must have been a happy man, eating meals like this every day.[w]The words were almost out of my mouth when I hastily shut it.[p]",
+  "en": "Your husband's a lucky man, getting to eat meals like this every day.[w]The words were almost out of my mouth when I hastily shut it.[p]",
   "status": "done",
   "notes": ""
  },
@@ -17721,7 +17721,7 @@
   "label": 13302,
   "msg": "042a7c",
   "jp": "「ただ？」[p]",
-  "en": "\"Just that...?\"[p]",
+  "en": "\"You just...?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -18227,7 +18227,7 @@
   "label": 13331,
   "msg": "04431c",
   "jp": "雪乃さんがその話を聞かされていなかったのなら、[n]この部屋で不審な死を遂げた住人は[n]いなかったということだ。[p]",
-  "en": "If Yukino-san hadn't been told of anything like that, then no tenant had ever died a suspicious death in this room.[p]",
+  "en": "If Yukino-san hadn't been told of anything like that, then no previous tenant had died a suspicious death in this room.[p]",
   "status": "done",
   "notes": ""
  },
@@ -18854,7 +18854,7 @@
   "label": 13501,
   "msg": "04615c",
   "jp": "だらしなくソファに起き上がるなり、[n]テレビをつけて警部はボヤく。[p]",
-  "en": "The Inspector sat up slovenly on the sofa, switched on the TV, and started to grumble.[p]",
+  "en": "The Inspector slouched upright on the sofa, switched on the TV, and started to grumble.[p]",
   "status": "done",
   "notes": ""
  },
@@ -19206,7 +19206,7 @@
   "label": 13501,
   "msg": "0471cc",
   "jp": "「ウチがオゴったるさかい、[n]コンビニで弁当でも買うてきてくれんか？」[p]",
-  "en": "\"It's my treat, so how 'bout ya run down to the convenience store and grab us some boxed lunches?\"[p]",
+  "en": "\"It's my treat, so how 'bout ya run down to the convenience store and grab us some boxed meals?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -21747,7 +21747,7 @@
   "label": 14001,
   "msg": "04f708",
   "jp": "大きな手で器用にプルトップを開ける小暮さんを[n]横目に見ながら、思い至った疑問を口にする。[p]",
-  "en": "As I watched out of the corner of my eye while Kogure-san's big hands deftly popped the tab, I voiced a question that had occurred to me.[p]",
+  "en": "Out of the corner of my eye, I watched Kogure-san's big hands deftly pop the tab, and I voiced a question that had occurred to me.[p]",
   "status": "done",
   "notes": ""
  },
@@ -23342,7 +23342,7 @@
   "label": 14201,
   "msg": "05424c",
   "jp": "小暮さんがメモを取り出して言った。[p]",
-  "en": "Kogure-san said, taking out his notepad.[p]",
+  "en": "Kogure-san took out his notepad as he spoke.[p]",
   "status": "done",
   "notes": ""
  },
@@ -24002,7 +24002,7 @@
   "label": 14201,
   "msg": "055c20",
   "jp": "「いいえ。そうではなくて……。[w]警部補は雪乃さんのご主人㊤㊥㊥[n]春日さんが死亡した時刻をご存じですか？」[p]",
-  "en": "\"No. It isn't that...[w]Lieutenant, do you know what time Yukino-san's husband--what time Kasuga-san died?\"[p]",
+  "en": "\"No. It isn't that...[w]Lieutenant, do you know what time Yukino-san's husband--Kasuga-san--died?\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -24596,7 +24596,7 @@
   "label": 14301,
   "msg": "057aac",
   "jp": "いつもは犬童警部のことを給料泥棒扱いしているが、[n]ぼくだって他の真っ当な警察官から見れば[n]立派な給料泥棒だ。[p]",
-  "en": "I'm always calling Inspector Indou a salary thief, but in the eyes of any respectable police officer, I'm a first-rate salary thief myself.[p]",
+  "en": "I'm always calling Inspector Indou a freeloader, but in the eyes of any respectable police officer, I'm a first-rate freeloader myself.[p]",
   "status": "done",
   "notes": ""
  },
@@ -24860,7 +24860,7 @@
   "label": 14301,
   "msg": "058734",
   "jp": "ぶうぶうと不満の声を上げる警部を押し退け、[n][c:038d:ca008000]小暮さんをソファに座らせる。[p]",
-  "en": "Pushing the grumbling, griping inspector out of the way, [c:038d:ca008000]I sat Kogure-san down on the sofa.[p]",
+  "en": "Pushing the grumbling, griping Inspector out of the way, [c:038d:ca008000]I sat Kogure-san down on the sofa.[p]",
   "status": "done",
   "notes": ""
  },
@@ -25190,7 +25190,7 @@
   "label": 14401,
   "msg": "059850",
   "jp": "そのせいだろうか。[w]このフロアで一人になると、やけに独り言が多くなる。[w]そうでもしないと、[n]沈黙で息が詰まりそうな気がするのだ。[p]",
-  "en": "Maybe that's why.[w]When I'm by myself on this floor, I talk to myself an awful lot.[w]If I didn't, I felt as though the silence would suffocate me.[p]",
+  "en": "Maybe that's why.[w]When I'm by myself on this floor, I talk to myself an awful lot.[w]Otherwise, I feel as though the silence would suffocate me.[p]",
   "status": "done",
   "notes": ""
  },
@@ -25608,7 +25608,7 @@
   "label": 14601,
   "msg": "05ab84",
   "jp": "そこで突然、電話は切れた。[n]受話器を握り締めたまま、[n]ぼくは呆然とその場に立ち尽くした。[p]",
-  "en": "At that point, the line abruptly went dead. I stood there dumbfounded, still clutching the receiver.[p]",
+  "en": "At that point, the line abruptly went dead. I froze, dumbfounded, still clutching the receiver.[p]",
   "status": "done",
   "notes": ""
  },
@@ -26037,7 +26037,7 @@
   "label": 14801,
   "msg": "05c280",
   "jp": "いつの間にか、小暮さんはデスクに肘をつき、[n]グローブのように大きな手でスイカのように[n]大きな頭を抱え込んでいる。[p]",
-  "en": "At some point Kogure-san had planted his elbows on his desk, and he was clutching a head as big as a watermelon in hands as big as baseball gloves.[p]",
+  "en": "At some point Kogure-san had planted his elbows on his desk, and he was clutching his watermelon-sized head in hands as big as baseball gloves.[p]",
   "status": "done",
   "notes": ""
  },
@@ -26422,7 +26422,7 @@
   "label": 14801,
   "msg": "05d3b4",
   "jp": "幻聴㊤㊥㊦。[w]本当にそうだろうか？[p]",
-  "en": "Hearing things--.[w]Was he really?[p]",
+  "en": "Hearing things--[w]Was he really?[p]",
   "status": "done",
   "notes": ""
  },
@@ -26774,7 +26774,7 @@
   "label": 14901,
   "msg": "05e520",
   "jp": "『私なら大丈夫。[w]だってほら、[name:0]くんって[n]心強い味方がいるんだから。㊤㊥㊦そうでしょ？』[p]",
-  "en": "'I'll be all right.[w]After all, I have you on my side, [name:0]-kun, and that makes me feel so much stronger. --Isn't that so?'[p]",
+  "en": "'I'll be all right.[w]After all, I have someone as reassuring as you on my side, [name:0]-kun. --Don't I?'[p]",
   "status": "done",
   "notes": ""
  },
@@ -29909,7 +29909,7 @@
   "label": 19210,
   "msg": "069de8",
   "jp": "仮に……、あくまでも仮にだ。[p]",
-  "en": "Suppose... and this was only supposing.[p]",
+  "en": "Hypothetically... and this was strictly hypothetical.[p]",
   "status": "done",
   "notes": ""
  },
@@ -30503,7 +30503,7 @@
   "label": 15701,
   "msg": "06cbf8",
   "jp": "もしかして、小暮さんは……[n][c:0066][choice:b90a0000]風邪でも引いたのか？[/choice][choice:ba0a0000]食あたりでも起こしたのか？[/choice][choice:bb0a0000]恋[rb:わずら]煩[/rb]いか！？[/choice][c:0067]",
-  "en": "Could it be that Kogure-san had...[n][c:0066][choice:b90a0000]Caught a cold?[/choice][choice:ba0a0000]Eaten something bad?[/choice][choice:bb0a0000]Fallen in love!?[/choice][c:0067]",
+  "en": "Could it be that Kogure-san was...[n][c:0066][choice:b90a0000]Coming down with a cold?[/choice][choice:ba0a0000]Sick from something he ate?[/choice][choice:bb0a0000]Lovesick!?[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },
@@ -30745,7 +30745,7 @@
   "label": 15802,
   "msg": "06da90",
   "jp": "犬童警部が余計なことを言うから、[n]ぼくまで要らぬ誤解を受けてしまった。[p]",
-  "en": "Thanks to Inspector Indou's needless remark, now I was being unfairly misunderstood along with her.[p]",
+  "en": "Thanks to Inspector Indou's uncalled-for remark, now Kogure-san had gotten the wrong idea about me, too.[p]",
   "status": "done",
   "notes": ""
  },
@@ -30932,7 +30932,7 @@
   "label": 15803,
   "msg": "06e4e4",
   "jp": "「ですから、自分、[n]恋[rb:わずら]煩[/rb]いなどしていないであります」[p]",
-  "en": "\"As I have been saying, I am not suffering from lovesickness, ma'am.\"[p]",
+  "en": "\"What I mean is, I am not suffering from lovesickness, ma'am.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -31284,7 +31284,7 @@
   "label": 18152,
   "msg": "06f7cc",
   "jp": "ちょっとでも気を抜けばパニックを起こしそうになるが、[n]努めて冷静さを維持しつつ、まずは指先に神経を[n]集める。[c:038d:7b018000][pause:00000000]少しずつ……少しずつ……。氷が[n]溶けていくように、指先の感覚も戻るはず㊤㊥㊦。[p]",
-  "en": "If I let my guard down for even a moment, I would panic. Doing my utmost to stay calm, I began by gathering my nerves into my fingertips.[c:038d:7b018000][pause:00000000] Little by little... little by little... Like ice melting, the feeling in my fingertips would surely come back--[p]",
+  "en": "If I let my guard down for even a moment, I would panic. Doing my utmost to stay calm, I began by focusing every nerve on my fingertips.[c:038d:7b018000][pause:00000000] Little by little... little by little... Like ice melting, the feeling in my fingertips would surely come back--[p]",
   "status": "done",
   "notes": ""
  },
@@ -32879,7 +32879,7 @@
   "label": 15952,
   "msg": "074bf8",
   "jp": "「食あたりでも起こしましたか？」[w]「さすがに、それはないであります……」[p]",
-  "en": "\"Did you eat something that disagreed with you?\"[w]\"Not even I would do that, sir...\"[p]",
+  "en": "\"Did you eat something that disagreed with you?\"[w]\"That, at least, I can rule out, sir...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -33088,7 +33088,7 @@
   "label": 15953,
   "msg": "0756d0",
   "jp": "「そーかそーか、[n]ようやく小暮にも遅い春が来たんやな。[w]そらもう、編纂室が総力上げて手伝ってやるさかい、[n]まずは相手の顔を……」[p]",
-  "en": "\"Well, well, so spring's come for Kogure at last, better late than never.[w]Now then, the whole Compilation Office is gonna throw everythin' it's got into helpin' ya out, so first off, let's have a look at the other party's face...\"[p]",
+  "en": "\"Well, well, so spring's come for Kogure at last! Better late than never.[w]Now then, the whole Compilation Office is gonna pull out all the stops to help ya, so first off, let's see what this sweetheart o' yours looks like...\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -33682,7 +33682,7 @@
   "label": 16051,
   "msg": "07797c",
   "jp": "「夢日記でありますか。[w]なんだか自分には不釣り合いな、乙女の香りが[n]するでありますなぁ」[p]",
-  "en": "\"A dream diary, ma'am?[w]It has a whiff of maidenhood about it that does not quite suit me.\"[p]",
+  "en": "\"A dream diary, ma'am?[w]It has a rather girlish air about it that does not quite suit a man like myself.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -34111,7 +34111,7 @@
   "label": 18362,
   "msg": "07966c",
   "jp": "いささか自虐的なぼくの思考を断ち切ったのは、[n]いつもよりは精彩に欠けるものの、思慮深さは[n]いつもと変わらない小暮さんの声だった。[p]",
-  "en": "What cut short these somewhat masochistic thoughts was the voice of Kogure-san, less lively than usual, but every bit as considerate as ever.[p]",
+  "en": "What cut short these somewhat self-punishing thoughts was the voice of Kogure-san, less lively than usual, but every bit as considerate as ever.[p]",
   "status": "done",
   "notes": ""
  },
@@ -34166,7 +34166,7 @@
   "label": 16401,
   "msg": "079a1c",
   "jp": "何も暇つぶしをしているわけじゃない。[w]ここでなら『彼女』に会えるのではないかと思って[n]来たのだが……[n]今のところ、目論見は外れているようだ。[p]",
-  "en": "I wasn't just killing time.[w]I had come because I thought I might run into a certain 'her' here... but so far, my scheme didn't seem to be working.[p]",
+  "en": "I wasn't just killing time.[w]I had come because I thought I might run into 'her' here... but so far, my scheme didn't seem to be working.[p]",
   "status": "done",
   "notes": ""
  },
@@ -34397,7 +34397,7 @@
   "label": 16401,
   "msg": "07a508",
   "jp": "「そうよ。[n]㊤㊥㊦彼が画廊を経営してたことは知ってるわよね。[w]何年か前に[var:3412]が闇ルートで出回っているという[n]情報を、私は入手して、内偵に入ったの」[p]",
-  "en": "\"That is correct. --You are aware that he ran an art gallery, I trust?[w]Several years ago, word reached me that [var:3412] was rife in black-market channels, and I began a secret investigation.\"[p]",
+  "en": "\"That is correct. --You are aware that he ran an art gallery, I trust?[w]Several years ago, I received word of [var:3412] on the black market, and I began a secret investigation.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -34804,7 +34804,7 @@
   "label": 16401,
   "msg": "07b6f8",
   "jp": "「随分自信があるようね。[w]こんなものが捜査に役立つとは思えないけど。[n]㊤㊥㊦まぁいいわ、頼まれてあげる。[w]せいぜい期待して待ってなさい」[p]",
-  "en": "\"You seem very sure of yourself.[w]I cannot imagine that a thing like this will be of any use to the investigation. --Oh, very well, I shall do you the favor.[w]Wait for the results, and hope for all you are worth.\"[p]",
+  "en": "\"You seem very sure of yourself.[w]I cannot imagine that a thing like this will be of any use to the investigation. --Oh, very well, I shall do you the favor.[w]By all means, wait with bated breath.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -34826,7 +34826,7 @@
   "label": 16401,
   "msg": "07b844",
   "jp": "その後ろ姿を見送るぼくが、[n]内心舌をペロリと出したのは言うまでもない。[p]",
-  "en": "Needless to say, as I watched her go, I was sticking out my tongue on the inside.[p]",
+  "en": "Needless to say, as I watched her go, I was mentally sticking out my tongue at her.[p]",
   "status": "done",
   "notes": ""
  },
@@ -35277,7 +35277,7 @@
   "label": 16152,
   "msg": "07d268",
   "jp": "「シュウ君はもうすぐ元気になるねぇ。きっと助かるよ。[w]なにせ私がちゃーんと約束をしたんだから。[w]早くシュウ君が元気になりますようにってね」[p]",
-  "en": "\"Shu-kun will be well again soon, won't he? He'll be saved, I'm sure of it.[w]After all, I made a promise, good and proper.[w]Please let Shu-kun get well soon, I said.\"[p]",
+  "en": "\"Shu-kun will be well again soon, won't he? He'll be saved, I'm sure of it.[w]After all, I made a promise, good and proper.[w]'Please let Shu-kun get well soon,' I said.\"[p]",
   "status": "done",
   "notes": ""
  },
@@ -35398,7 +35398,7 @@
   "label": 16152,
   "msg": "07d810",
   "jp": "古関さんの痣を見た時から、[n]考え込んでしまったぼくの代わりに、[n]小暮さんが娘さんにあれこれ尋ねている声が[n]聞こえてくる。[p]",
-  "en": "I had been lost in thought ever since I saw Kozeki-san's bruise. In my place, I could hear Kogure-san asking the daughter about one thing and another.[p]",
+  "en": "I had been lost in thought ever since I saw Kozeki-san's bruise. I could hear Kogure-san filling in for me, asking the daughter about one thing and another.[p]",
   "status": "done",
   "notes": ""
  },
