@@ -1,0 +1,7 @@
+# cold boot, empty memstick -> memory stick check -> disclaimer -> opening movie (circle skips it) -> title animation
+# (circle cuts it short) -> title menu, cursor on the first item (smoke.py looks at frame 2180)
+1400 -
+6 circle
+500 -
+6 circle
+300 -

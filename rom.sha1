@@ -1,2 +1,2 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+b7f3343b5e6daf3d02bbffcbd9b6a7f84c9e3d30  rom/Hayarigami 2 Portable.iso
