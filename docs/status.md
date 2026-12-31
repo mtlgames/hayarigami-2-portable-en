@@ -2,31 +2,34 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started. Phase 7 passed 2026-12-31.
+- **Phase:** 9. Release: not started. Phase 8 passed 2026-12-31.
 - **Done** (each phase's command is in `docs/status.json`; notes in `docs/re/`):
   - 0 setup, 1 recon, 2 debug tool (`tools/debug/warp.py`, 65 scenes; plain-save editor; string viewer `view.py`),
     3 identity build, 4 extraction (30,967 rows), 5 engine spike and 50 measured boxes, 6 translation and graphics
-    (30,050 lines; 428 of 432 pictures redrawn, 4 kept; captioned opening movie).
-  - 7 insert, fit, check (`python -X utf8 tools/fitted.py`): `tools/build.py` now builds the English image
-    (`tools/english.py`, `tools/bootpatch.py`, `docs/re/text-engine.md`); `tools/scope.py` verifies every call-site
-    BOOT write (`BootWriter`, planned disjoint string-pool writes) and every redraw in the image; `tools/jp_scan.py`
-    runs `jp_left.py` with reachability checks across `BOOT.BIN`, `PARAM.SFO` and all five text banks
-    (`docs/jp-known.txt` documents the two non-text LUT hits); all of `docs/polish.md` is judged.
-    Both r1 and r2 review findings are fixed: sizes drawn on screen (including backlog `0882A088` and save preview
-    `08839228` at 67%), save preview 91-byte ASCII/SJIS packing (`pack_preview`/`widen_preview`), save completion Cross
-    icon alignment (`08836474`; loading a save returns directly to story with no completion dialog), centred titles,
-    eight-kana names, and the write/JP gates. `tools/screens.py` checks all of these in PPSSPP. Name order is given
-    name first.
-- **Next:** phase 8 (skill `references/emulator-qa.md`). Nobody has passed the English image visually yet.
-  - A tour of all 65 scenes on an earlier English build ran clean (`regen.py --rom build/...`, shots were in
-    `work/qa/en/`): tour the present build again. `tools/debug/draws.py` names the code that draws a string.
-  - Set phase 8's `check` in `docs/status.json` to the real manifest and verdict paths.
-  - Confirm: the glyph lists hold 500 records (menus) and 680 (dialogue page), so look at the backlog and full pages
-    (`docs/re/text-engine.md`); the list at the end of `docs/re/graphics.md`.
-  - Fixes to wording go through `tools/batches.py fix`, then `python -X utf8 tools/review_round.py` (re-reads changed
-    text; `tools/polish.py` lists and ticks the Minor findings). The last round's 17 were declined as matters of taste.
-  - `story:308e98`, `3091d0`, `309538` say Aoyama was taken "to the hospital" near lines that call hers a clinic: check
-    against the Japanese in context.
+    (30,050 lines; 428 of 432 pictures redrawn, 4 kept; captioned opening movie), 7 insert/fit/check
+    (`python -X utf8 tools/fitted.py`: English image build, `scope.py`, `jp_scan.py`, `smoke.py`, `screens.py`).
+  - 8 QA in the emulator (`python -X utf8 tools/qa_phase8.py`): 27-job EN + JP cold-boot PPSSPP tour (`tools/tour.py`)
+    producing 78 paired contact sheets across menus (`--div 1`), 10-chapter dialogue/choices/SQ/logic (`--zoom 2`),
+    all 7 evaluation cards, all 7 game-over screens, both credit rolls, `OP01.PMF` captions/subs, 4 cold-booted stress
+    saves (max 8+8 Latin, max 8+8 kana, 1-char names, 0% empty) + 2x slot crops, and all 428 redrawn graphics
+    (signs, writings, props, 36 topic headers, stamps/ranks, 7 chapter logic boards, all 200 Occult File banners).
+    - Independent 2-pass visual QA (`vqa.py claude:claude-sonnet-5-6` against `docs/visual-qa-brief.md` + `tour_jp/`):
+      78/78 sheets `ok`, 0 `issue`, 0 stale, 0 unticked `docs/polish.md` lines.
+    - Alignment & coverage gates: `tools/check_inkbox.py` 8/8 passed; `boxes.py build/text.tsv docs/boxes.tsv` 0 problems
+      across 87,014 exported rows (`tools/qa_export.py`); `textcover.py work/qa/cover build/strings.tsv --waive
+      docs/text_unshown.tsv` 2,115/30,050 shown + 27,935 waived, 0 failing; `ocr_jp.py` 0 unexpected Japanese hits.
+    - Phase 8 fixes verified in-game and re-reviewed (`claude:claude-sonnet-5-6`): Sound Archive active timer patch
+      (`0x0887708C` in `tools/bootpatch.py`: `▶ 0:` -> `▶ 0:01`); unselected title menu palette-0->palette-8 mapping
+      (`dat_0006_s0_t9` crisp white contrast); credits same-row collision resolution and continuation-name column
+      alignment (`tools/english.py`); `[var:...]` space preservation (`tools/fit.py`); evaluation card spacing
+      (`MARK_AT = 236` in `tools/gfx_menus.py`); `dat_0432` `"1 sec."..`4 sec.` (`tools/gfx_screens.py`); single-line
+      `dat_0790` `"Doubts About the Crime"` (`tools/gfx_headlines.py`); clean `dat_0910` (`Welcome to the World of AIDS`)
+      and shifted `dat_0989` (`Horsehair Worms`) (`tools/gfx_terms.py`); clean Tokyo Bay shoreline on `dat_0611`
+      (`tools/gfx_props.py`); 24 story text fixes (Aoyama clinic `story:308e98`/`3091d0`/`309538`, Ep 0 simulated
+      Courage choice `story:013650`, Kagome quote `story:3aba7c`, balanced 3-line Prologue overlay `story:00d790`,
+      8 `Unofficial Metropolitan Police / Case File` cards without `[np]`, and DS-indent wrap fixes).
+- **Next:** phase 9 (Release: `tools/release.py`, project page screenshots in `docs/screenshots/`, patch/README/release
+  checklist; do not run `gh release create` without user approval).
 - **Open bugs:** none.
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`, default settings), because the run is unattended.
   Input through `emu.py` is proven. No check of the English image on PSP hardware.

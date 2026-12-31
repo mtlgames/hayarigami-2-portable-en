@@ -19,7 +19,7 @@ TITLES = [  # dat_0765 on; "|" is where a title breaks if it needs two lines
     "The White Mist|in the Photo", "The Truth of Rio|Igarashi's Death", "What the Spirit|Photo Means...",
     "Who Moved|the Naraku", "The Bloodstained|Hairbrush", "The Motive for|the Actor's Murder", "The Message|in the Photo",
     "Mail from the Dead", "The Source|of the Unease", "Sayaka Tsuji's|Proxy", "Who Took|the Organs...",
-    "The Culprit's|Identity", "What Feels Wrong|About the Crime", "The Return|of the Dead", "On Tani's Actions",
+    "The Culprit's|Identity", "Doubts About the Crime", "The Return|of the Dead", "On Tani's Actions",
     "The Girl of|Unknown Origin", "The Old|Woman's Ring", "The Bloodstained|Woman", "What I Can Do...",
     "Momoyo Hishida's|Cause of Death", "The Two|and Hosaka", "The Changing|Urban Legend", "The Pursuer's|Identity"]
 KEYS = [f"dat_{765 + i:04d}" for i in range(len(TITLES))]
@@ -35,8 +35,8 @@ def layout(title, room):
     factor = room / kit.measure(one, FONT, SIZE)
     if factor >= 1:
         return [one], SIZE, 1.0, [21]
-    if factor >= 0.62:  # one line: a little smaller and a little narrower, in equal parts
-        size = max(17.0, int(SIZE * factor ** 0.5 * 2) / 2)
+    if factor >= 0.54:  # one line: a little smaller and a little narrower, in equal parts (keeps all 36 single-line)
+        size = max(16.5, int(SIZE * factor ** 0.5 * 2) / 2)
         return [one], size, min(1.0, factor * SIZE / size), [21 if size > 19 else 20]
     lines = title.split("|")
     widest = max(kit.measure(s, FONT, 14) for s in lines)

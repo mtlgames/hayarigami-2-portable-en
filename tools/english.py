@@ -86,24 +86,65 @@ def special(row, source):
 
 def credits(src, rows):
     """The staff roll places each line with 057B (x, y, time, slot) after its text (0579: slot, colour, style, size
-    step). The x values are for the Japanese widths: a longer English line is moved left until it ends on screen."""
+    step). The x values are for the Japanese widths: move any line that overflows x 472 left, and separate any
+    same-row pair whose wider English left column would collide with its right-hand neighbour."""
     texts = {r["start"]: r for r in rows if r["box"] == "credit"}
     moved, done = 0, 0
     for start in sorted(texts):
         if start < done:
             continue
-        slots, at = {}, start
+        slots, slot_meta, placed, at = {}, {}, [], start
         while src[at] == 0xFF and u16(src, at + 2) in (0x579, 0x57A, 0x57B):
             op = u16(src, at + 2)
             if op == 0x579:
                 step = int.from_bytes(src[at+7:at+8], "little", signed=True)
-                slots[src[at+4]] = fit.width(texts[at]["en"], "A", int(75 + 7.5*step))
+                scale = int(75 + 7.5*step)
+                en = texts[at]["en"]
+                slots[src[at+4]] = fit.width(en, "A", scale)
+                slot_meta[src[at+4]] = (en, scale)
             elif op == 0x57B:
-                x, slot = u16(src, at + 4), u16(src, at + 12)
-                if x + slots.get(slot, 0) > 472:
-                    pack_into("<H", src, at + 4, max(8, 472 - slots[slot]))
-                    moved += 1
+                x, y, slot = u16(src, at + 4), u16(src, at + 6), u16(src, at + 12)
+                w = slots.get(slot, 0)
+                en, scale = slot_meta.get(slot, ("", 75))
+                placed.append([y, x, w, at, x, en, scale])
             at += align(src[at+1])
+        # Group placements sharing a row (within 8 px in y) and resolve collisions + right-edge overflow
+        placed.sort(key=lambda item: (item[0], item[1]))
+        groups = []
+        for item in placed:
+            if groups and abs(item[0] - groups[-1][0][0]) <= 8:
+                groups[-1].append(item)
+            else:
+                groups.append([item])
+        gap = 10
+        for g_idx, grp in enumerate(groups):
+            grp.sort(key=lambda item: item[1])
+            # Align a continuation name row under the value column of the preceding "Label: Name" row
+            if len(grp) == 1 and g_idx > 0 and len(groups[g_idx - 1]) == 1:
+                prev = groups[g_idx - 1][0]
+                cur = grp[0]
+                if 16 <= cur[0] - prev[0] <= 38 and ": " in prev[5] and ": " not in cur[5] and cur[4] > prev[4]:
+                    prefix = prev[5].split(": ", 1)[0] + ": "
+                    cur[1] = prev[1] + fit.width(prefix, "A", prev[6])
+            for i in range(1, len(grp)):
+                need = grp[i - 1][1] + grp[i - 1][2] + gap
+                if grp[i][1] < need:
+                    grp[i][1] = need
+            if grp[-1][1] + grp[-1][2] > 472:
+                shift = grp[-1][1] + grp[-1][2] - 472
+                # Pull the whole row left (keeping x >= 8 and preserving gap)
+                slack = min(shift, max(0, grp[0][1] - 8))
+                for item in grp:
+                    item[1] -= slack
+                # If still past 472, pack tightly from the right
+                if grp[-1][1] + grp[-1][2] > 472:
+                    grp[-1][1] = max(8, 472 - grp[-1][2])
+                    for i in range(len(grp) - 2, -1, -1):
+                        grp[i][1] = min(grp[i][1], max(8, grp[i + 1][1] - grp[i][2] - gap))
+            for item in grp:
+                if item[1] != item[4]:
+                    pack_into("<H", src, item[3] + 4, item[1])
+                    moved += 1
         done = at
     return moved
 
@@ -321,3 +362,5 @@ def image(output):
     replaced = {build.BOOT: bytes(elf), build.DATA: data, "/PSP_GAME/PARAM.SFO": sfo}
     replaced.update({path: movie.read_bytes() for path, movie in movies.files().items()})
     insert.write(output, bytes(elf), replaced)
+    import qa_export
+    qa_export.export(output.parent)

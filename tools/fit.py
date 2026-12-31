@@ -281,8 +281,6 @@ def wrap_message(text, words=None, line=LINE, lines=LINES, check_preview=None):
                 gap67 += advance(" ", "A", MESSAGE)
                 gapbytes += 1
             continue
-        if spaces == 1 and x and (piece.startswith("[var:") or shut):
-            gap = spaces = gap67 = gapbytes = 0  # a keyword stands between fullwidth brackets, which bring half a cell of space of their own
         shut = bool(KEYWORD_END.search(piece))
         if size + (0 if x else gap) > line:  # a line's first word and the spaces that centre it
             raise Fit(f"{size + (0 if x else gap)} px word in a {line} px line: {piece}")

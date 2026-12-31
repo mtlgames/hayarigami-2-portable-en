@@ -50,7 +50,7 @@ CARDS = {
     "dat_0813": ("Yuuka", ["The Manufactured", "Urban Legend"], None),
     "dat_0814": ("Kagome", ["Zashiki-warashi"], None),
 }
-MARK_AT = 246  # the game lays the class mark (dat_0824-0829) over the right of the lower band
+MARK_AT = 236  # the game lays the class mark (dat_0824-0829) over the right of the lower band (starts ~x 246)
 
 
 def line(a, string, size, x, baseline, font=SERIF, slope=0.0, squeeze=1.0):
@@ -132,15 +132,23 @@ def title_shift(sheet, dark, rect, column):
 
 
 def dat_0006_s0_t9():
+    """Unselected title menu labels (4 cells of 72x72). The game renders this texture with ANM palette 8
+    (indices 0=clear, 1..8=black shadow/outline, 9..15=grey-to-bright-white fill), while gfx.py decodes/encodes
+    against palette 0. Painting exact palette-0 ramp entries maps each pixel to the exact target index in 0..15."""
     a, sheet = kit.open("dat_0006_s0_t9"), kit.open("nis_SYS2")
-    paper = np.array((3.0, 1.0, 1.0))
-    ink_colour = np.array((14.0, 2.0, 2.0))
+    raw = gfx.files()["dat_0006"]
+    pal0 = gfx.texture(bytearray(raw), "dat_0006_s0_t9").palette()[:16]  # exact RGBs for indices 0..15
     ink = np.zeros(a.shape[:2])
     for rect, column, words, _ in TITLE:
         dx, dy = title_shift(sheet, a, rect, column)
         one = brush((72, 72), words, dx, dy)
-        ink[:, column * 72:column * 72 + 72] = np.maximum(ink[:, column * 72:column * 72 + 72], kit.grown(one, 0.4))
-    a[..., :3] = paper + (ink_colour - paper) * np.clip(ink * 1.1, 0, 1)[..., None]
+        ink[:, column * 72:column * 72 + 72] = np.maximum(ink[:, column * 72:column * 72 + 72], kit.grown(one, 0.35))
+    rim = kit.blurred(kit.grown(ink, 2.0), 0.7)
+    # Index 0 = clear background; 1..8 = black outline/shadow ramp; 9..15 = white letter body (15 = solid white)
+    idx = np.clip(np.rint(rim * 8.0), 0, 8).astype(int)
+    body = ink > 0.08
+    idx[body] = np.clip(np.rint(9.0 + np.clip(ink[body] * 1.15, 0, 1) * 6.0), 9, 15).astype(int)
+    a[...] = pal0[idx]
     return a
 
 
@@ -369,20 +377,27 @@ def card(key):
     size = 23.0
     widths = [kit.measure(t, SERIF, size) for t in title]
     seed = int(key[-4:])
+    squeeze = 1.0
     if len(title) == 1 and left + widths[0] <= MARK_AT:
         spots = [(left, 87)]
+    elif len(title) == 1 and left + widths[0] * 0.70 <= MARK_AT:
+        # Condense slightly so Spirit Photo / Hayarigami / Zashiki-warashi sit on the lower row with a clear gap before C Class
+        squeeze = (MARK_AT - left) / widths[0]
+        spots = [(left, 87)]
     elif len(title) == 1:
-        spots = [(116, 58)]  # no room beside the small line: the title takes the upper field
+        spots = [(116, 56)]  # no room beside the small line: the title takes the upper field
     else:
-        upper = max(116, min(left - 6, 340 - widths[0]))
-        spots = [(upper, 58), (min(left, MARK_AT - widths[1]), 87)]
+        size = 21.0
+        widths = [kit.measure(t, SERIF, size) for t in title]
+        upper = max(116, min(left - 2, 340 - widths[0]))
+        spots = [(upper, 56), (min(left + 2, MARK_AT - widths[1]), 87)]
     stone(a, line(a, small, small_size, small_x, 87), seed)
     for i, (string, (x, baseline)) in enumerate(zip(title, spots)):
         letter = None
         if red is not None and i == 0:
-            x0 = x + kit.measure(string[:red], SERIF, size)
-            letter = (round(x0), round(x0 + kit.measure(string[red], SERIF, size)) + 1)
-        stone(a, line(a, string, size, x, baseline), seed + 10 * i + 3, letter)
+            x0 = x + kit.measure(string[:red], SERIF, size) * squeeze
+            letter = (round(x0), round(x0 + kit.measure(string[red], SERIF, size) * squeeze) + 1)
+        stone(a, line(a, string, size, x, baseline, squeeze=squeeze), seed + 10 * i + 3, letter)
     return a
 
 

@@ -17,7 +17,7 @@ BOLD, REGULAR = "OldStandard-Bold.ttf", "OldStandard-Regular.ttf"
 WORDS = {
     "dat_0430": ["Total Read", "Select a scenario to play.", "Best Rating", "Read", "Sound Archive", "Main Menu"],
     "dat_0432": ["Options", "Sound:", "Music", "Volume", "Effects", "Volume", "Skip Unread Text:", "On", "Off",
-                 "Auto Play Wait:", "seconds", "Button Settings", "OK", "Cancel", "Reset"],
+                 "Auto Play Wait:", "sec.", "Button Settings", "OK", "Cancel", "Reset"],
     "dat_0434": "Adjust the brightness\nof your TV until you\ncan see up to here.",
     "dat_0435": ["Button Settings", "OK", "Cancel", "Reset"],
     "dat_0436": ["Sound Archive", "Found", "Title", "How to Unlock"],
@@ -168,9 +168,9 @@ def options(a):
     label(a, on, (b[7][0] + b[7][2]) / 2, 144.5, 16, grey, "center")
     label(a, off, (b[8][0] + b[8][2]) / 2, 144.5, 16, grey, "center")
     label(a, wait, b[9][0], 179.5, 17, grey)
-    # the game's number ends at x 345: the word keeps the centre of the Japanese character and is narrowed
-    centre = (b[10][0] + b[10][2]) / 2
-    room = 2 * (centre - 346.5)
+    # the game's number ends at x 345: "sec." works for both 1 and 2..4 with clean breathing room after the digit
+    centre = (b[10][0] + b[10][2]) / 2 + 2.0
+    room = 2 * (centre - 350.0)
     label(a, seconds, centre, 179.5, 16, grey, "center", squeeze=min(1.0, room / kit.measure(seconds, BOLD, 16)))
     label(a, keys, b[11][0], 214, 17, grey)
     for string, box in zip((ok, cancel, reset), b[12:]):

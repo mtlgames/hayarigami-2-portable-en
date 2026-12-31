@@ -27,14 +27,14 @@ WHITE, RED, DARK = (250, 250, 250), (139, 0, 19), (1, 0, 6)
 BAND = 56  # rows of the photo band; the reading stands below it
 FIRST = 833
 KEEP_TITLE = {1032}  # F.O.A.F.: the art's own Latin lettering is the title; only the reading comes off
-WRITING = {910}  # red writing in the photo that says the title too, and comes off with it
+WRITING = {910}  # dat_0910: erase red background "Welcome to the world of AIDS." cleanly so "DS." does not poke past the title
 PLATE = (361, 27, 409, 43)  # dat_1021: the door plate's lettering in the photo
 PLATE_TEXT = {1021: "Kogure"}
-MOVED = {1021: 196}  # title centre moved left, so the door plate stays readable
+MOVED = {1021: 196, 989: 175}  # title centre moved left, so the door plate (1021) and worm art (989) stay clear
 HALF = {906: 123, 1004: 134, 1005: 141}  # half widths of Japanese titles wider than the model expects
 # Healing where the default (whole-block mask, 9 px patches) leaves seams: (patch size, 0 = smooth fill; width of the
 # margin round the strokes, 0 = the whole block)
-RECIPE = {873: (13, 0), 906: (9, 9), 945: (9, 9), 955: (9, 9), 1005: (7, 9), 1009: (13, 0), 1019: (0, 9),
+RECIPE = {873: (13, 0), 906: (9, 9), 910: (0, 0), 945: (9, 9), 955: (9, 9), 1005: (7, 9), 1009: (13, 0), 1019: (0, 9),
           1031: (0, 9)}
 ASHTRAY = {962: ((315, 37), (76, 53))}  # ellipse (centre, axes): healed from itself, the table from the table
 NO_DARK = {910: 120}  # tiled wall: never copy from darker than this
@@ -266,8 +266,8 @@ def draw(n, jp, en, model):
         if is_photo(a):
             mask = lettering(a, half, RECIPE.get(n, (9, 0))[1])
             if n in WRITING:
-                rgb = a[:BAND, :, :3]
-                red = ((rgb[..., 0] - rgb[..., 1] > 25) & (a[:BAND, :, 3] > 0)).astype(np.uint8)
+                rgb = a[:BAND, :, :3].astype(int)
+                red = ((rgb[..., 0] - rgb[..., 1] > 14) & (rgb[..., 0] - rgb[..., 2] > 12) & (a[:BAND, :, 3] > 0)).astype(np.uint8)
                 mask |= cv2.dilate(red, np.ones((5, 5), np.uint8)) > 0
             heal(a, mask, n)
             if n in PLATE_TEXT:

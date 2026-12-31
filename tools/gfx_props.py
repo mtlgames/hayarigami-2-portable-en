@@ -378,13 +378,16 @@ def _sea(a, rect, dy):
 
 
 def dat_0611(a):
-    _sea(a, (196, 69, 264, 86), 19)    # ディスティニーランド
+    _sea(a, (186, 69, 264, 86), 19)    # ディスティニーランド (including ィ over water)
     _sea(a, (217, 54, 249, 69), -9)    # 東京 above it
     _sea(a, (158, 128, 200, 144), 16)  # 東京湾
     for rect in [(137, 8, 164, 21), (231, 11, 257, 24), (116, 123, 142, 136), (0, 224, 38, 241), (93, 263, 147, 278), (208, 361, 238, 377),
                  (227, 402, 264, 419), (27, 463, 56, 478), (11, 493, 52, 508), (187, 630, 227, 649)]:
         wipe(a, rect, _map_ink, grow=0)
-    wipe(a, (174, 69, 196, 85), _map_ink, grow=0)
+    # Restore road/coastline at (173..186, 69..85) without smearing blur: clone clean coast/road from just above/below
+    for y in range(69, 85):
+        src_y = 67 - (y - 69) // 3 if y < 77 else 86 + (y - 77) // 3
+        a[y, 173:186, :3] = a[src_y, 173:186, :3].copy()
     wipe(a, (0, 0, 64, 15), lambda c: c.sum(2) < 250, grow=1)
     wipe(a, (0, 145, 46, 170), lambda c: c.sum(2) < 260, grow=1)
     names = WORDS["prefectures"]

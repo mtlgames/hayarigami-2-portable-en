@@ -352,6 +352,9 @@ WIDTHS = [  # the measurements that centre or size the strings above: (address, 
     (0x08877644, "slti $at, $v0, 0x4d", "slti $at, $v0, 0x66"),
     (0x08877650, "addiu $v1, $zero, 0x4d", "addiu $v1, $zero, 0x66"),
     (0x08877694, "addiu $a0, $zero, 0x83", "addiu $a0, $zero, 0x9e"),
+    # Sound Archive active playback timer: boot:085678 is 1-byte ASCII ':' at sp+0x76 (NUL at sp+0x77),
+    # so seconds digits must start at sp+0x77 instead of sp+0x78 (else "0:01" terminates at "0:").
+    (0x0887708C, "addiu $a0, $sp, 0x78", "addiu $a0, $sp, 0x77"),
     # Name entry: eight letters fit where five were (first x, first underline x and both steps)
     (0x08845B1C, "addiu $s3, $zero, 0x1f", "addiu $s3, $zero, 0x1d"),
     (0x08845B24, "addiu $s1, $zero, 0x20", "addiu $s1, $zero, 0x1e"),

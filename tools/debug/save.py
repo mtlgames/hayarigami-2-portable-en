@@ -45,12 +45,26 @@ CHAPTER_BY_RANGE = [
     (90001, 99999, 10, "人見編　よみがえり"),
 ]
 
+CHAPTER_BY_RANGE_EN = [
+    (1, 99, 1, "Prologue"),
+    (10001, 19999, 2, "Episode 0"),
+    (20001, 29999, 3, "Episode 1"),
+    (30001, 39999, 4, "Episode 2"),
+    (40001, 49999, 5, "Final Episode"),
+    (50001, 59999, 7, "Kogure"),
+    (60001, 69999, 6, "Kagome"),
+    (70001, 79999, 8, "Yuuka"),
+    (80001, 89999, 9, "Epilogue"),
+    (90001, 99999, 10, "Hitomi"),
+]
 
-def chapter_for_label(label_id):
-    for lo, hi, cid, title in CHAPTER_BY_RANGE:
+
+def chapter_for_label(label_id, english=False):
+    tbl = CHAPTER_BY_RANGE_EN if english else CHAPTER_BY_RANGE
+    for lo, hi, cid, title in tbl:
         if lo <= label_id <= hi:
             return cid, title
-    return 2, "第零話　黒闇天"
+    return (2, "Episode 0") if english else (2, "第零話　黒闇天")
 
 
 def set_sys_flag(buf, flag_id, val):
@@ -109,11 +123,15 @@ def apply_common(buf, args):
     if args.sound_count is not None:
         for i in range(46):
             set_sys_flag(buf, 2440 + i, 1 if i < args.sound_count else 0)
+    en = getattr(args, "en", False)
     if args.name:
         sur, giv = args.name
-        write_cstr(buf, 0x12, 44, f"{sur}\u3000{giv}")
+        if en and sur.isascii() and giv.isascii():
+            write_cstr(buf, 0x12, 26, f"{giv} {sur}")
+        else:
+            write_cstr(buf, 0x12, 26, f"{sur}\u3000{giv}" if not en else giv)
     if args.label is not None:
-        cid, title = chapter_for_label(args.label)
+        cid, title = chapter_for_label(args.label, english=en)
         if args.chapter is not None:
             cid = args.chapter
         write_cstr(buf, 0x3E, 36, title)
@@ -291,6 +309,7 @@ def main(argv=None):
     ap.add_argument("--logic-enable", action="store_true", help="enable Reasoning Logic in-game menu bit")
     ap.add_argument("--flag", action="append", default=[], help="ID=0|1 (0..1999 story flag, 2000..3999 system flag)")
     ap.add_argument("--set", dest="set_bytes", action="append", default=[], help="HEXOFF=HEXBYTES in PLAYDATA00/DATA.DAT")
+    ap.add_argument("--en", action="store_true", help="write English chapter title and given-first name in save header")
     ap.add_argument("--show", action="store_true", help="print decoded save summary")
     a = ap.parse_args(argv)
 
