@@ -2058,7 +2058,7 @@
   "label": 70201,
   "msg": "40a50c",
   "jp": "メールが届いた。[n]友達からだ。[p]",
-  "en": "I got a mail. It was from a friend.[p]",
+  "en": "I got an email. It was from a friend.[p]",
   "status": "done",
   "notes": ""
  },
@@ -26703,7 +26703,7 @@
   "label": 80101,
   "msg": "45e3a0",
   "jp": "「……遅れて、すまない」[w]「遅刻やで、オッサン」[w]オバサンがいきなり失礼な挨拶を浴びせた男は、[n][name:0][name:1]らが配属される以前に[n]警察史編纂室の刑事として活躍した人物……[p]",
-  "en": "\"...Sorry I'm late.\"[w]\"Yer late, old man.\"[w]The guy who's just been hit with that rude hello from the old lady used to be a star detective in the Police History Compilation Office, back before [name:1] [name:0]'s bunch got assigned there...[p]",
+  "en": "\"...Sorry I'm late.\"[w]\"Yer late, old man.\"[w]The guy the old lady just greeted so rudely used to be a star detective in the Police History Compilation Office, back before [name:1] [name:0]'s bunch got assigned there...[p]",
   "status": "done",
   "notes": ""
  },

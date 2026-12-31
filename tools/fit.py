@@ -253,6 +253,8 @@ def wrap_message(text, words=None, line=LINE, lines=LINES, check_preview=None):
         """The message again with the page turned in front of piece at."""
         head = "".join(p for _, p in pieces[:at]).rstrip(" ")
         rest = "".join(p for _, p in pieces[at + (pieces[at][1] in ("[w]", "[n]")):]).lstrip(" ")
+        if rest.startswith("[pause:00000000]"):
+            rest = rest[len("[pause:00000000]"):].lstrip(" ")
         return wrap_message(f"{head}[np]{rest}", words, line, lines, check_preview)
 
     pieces = atoms(text, words)
@@ -312,7 +314,7 @@ def wrap_message(text, words=None, line=LINE, lines=LINES, check_preview=None):
         total = 0 if part in BREAKS else total + size
         if total > line or total > BACKLOG:
             raise Fit(f"a line of {total} px in a {min(line, BACKLOG)} px box: {part}")
-    result = "".join(out)
+    result = re.sub(r"\[np\]\[pause:00000000\]", "[np]", "".join(out))
     if check_preview:
         for page in result.split("[np]"):
             first = re.split(r"\[(?:n|w|p|e)\]", page, maxsplit=1)[0]

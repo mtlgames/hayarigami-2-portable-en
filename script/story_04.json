@@ -28745,7 +28745,7 @@
   "label": 40201,
   "msg": "270604",
   "jp": "ぼくは椅子から立ち上がると、力強く宣言した。[n][c:0066][choice:800c0100]「もう帰ります！」[/choice][choice:810c0000]「ここが我慢のしどころです！」[/choice][choice:820c0000]「エアコンを修理しましょう！」[/choice][c:0067]",
-  "en": "I rose from my chair and made a forceful declaration.[n][c:0066][choice:800c0100]\"I'm going home!\"[/choice][choice:810c0000]\"This is where we tough it out!\"[/choice][choice:820c0000]\"Let's fix the air conditioner!\"[/choice][c:0067]",
+  "en": "I stood up and made a forceful declaration.[n][c:0066][choice:800c0100]\"I'm going home!\"[/choice][choice:810c0000]\"This is where we tough it out!\"[/choice][choice:820c0000]\"Let's fix the air conditioner!\"[/choice][c:0067]",
   "status": "done",
   "notes": ""
  },

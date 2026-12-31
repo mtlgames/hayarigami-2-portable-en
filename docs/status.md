@@ -2,36 +2,39 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started. Phase 8 passed 2026-12-31.
+- **Phase:** 9. Release: done (v1.0 built and verified 2027-01-01; awaiting owner to publish if desired).
 - **Done** (each phase's command is in `docs/status.json`; notes in `docs/re/`):
   - 0 setup, 1 recon, 2 debug tool (`tools/debug/warp.py`, 65 scenes; plain-save editor; string viewer `view.py`),
     3 identity build, 4 extraction (30,967 rows), 5 engine spike and 50 measured boxes, 6 translation and graphics
     (30,050 lines; 428 of 432 pictures redrawn, 4 kept; captioned opening movie), 7 insert/fit/check
-    (`python -X utf8 tools/fitted.py`: English image build, `scope.py`, `jp_scan.py`, `smoke.py`, `screens.py`).
-  - 8 QA in the emulator (`python -X utf8 tools/qa_phase8.py`): 27-job EN + JP cold-boot PPSSPP tour (`tools/tour.py`)
-    producing 78 paired contact sheets across menus (`--div 1`), 10-chapter dialogue/choices/SQ/logic (`--zoom 2`),
-    all 7 evaluation cards, all 7 game-over screens, both credit rolls, `OP01.PMF` captions/subs, 4 cold-booted stress
-    saves (max 8+8 Latin, max 8+8 kana, 1-char names, 0% empty) + 2x slot crops, and all 428 redrawn graphics
-    (signs, writings, props, 36 topic headers, stamps/ranks, 7 chapter logic boards, all 200 Occult File banners).
-    - Independent 2-pass visual QA (`vqa.py claude:claude-sonnet-5-6` against `docs/visual-qa-brief.md` + `tour_jp/`):
-      78/78 sheets `ok`, 0 `issue`, 0 stale, 0 unticked `docs/polish.md` lines.
-    - Alignment & coverage gates: `tools/check_inkbox.py` 8/8 passed; `boxes.py build/text.tsv docs/boxes.tsv` 0 problems
-      across 87,014 exported rows (`tools/qa_export.py`); `textcover.py work/qa/cover build/strings.tsv --waive
-      docs/text_unshown.tsv` 2,115/30,050 shown + 27,935 waived, 0 failing; `ocr_jp.py` 0 unexpected Japanese hits.
-    - Phase 8 fixes verified in-game and re-reviewed (`claude:claude-sonnet-5-6`): Sound Archive active timer patch
-      (`0x0887708C` in `tools/bootpatch.py`: `▶ 0:` -> `▶ 0:01`); unselected title menu palette-0->palette-8 mapping
-      (`dat_0006_s0_t9` crisp white contrast); credits same-row collision resolution and continuation-name column
-      alignment (`tools/english.py`); `[var:...]` space preservation (`tools/fit.py`); evaluation card spacing
-      (`MARK_AT = 236` in `tools/gfx_menus.py`); `dat_0432` `"1 sec."..`4 sec.` (`tools/gfx_screens.py`); single-line
-      `dat_0790` `"Doubts About the Crime"` (`tools/gfx_headlines.py`); clean `dat_0910` (`Welcome to the World of AIDS`)
-      and shifted `dat_0989` (`Horsehair Worms`) (`tools/gfx_terms.py`); clean Tokyo Bay shoreline on `dat_0611`
-      (`tools/gfx_props.py`); 24 story text fixes (Aoyama clinic `story:308e98`/`3091d0`/`309538`, Ep 0 simulated
-      Courage choice `story:013650`, Kagome quote `story:3aba7c`, balanced 3-line Prologue overlay `story:00d790`,
-      8 `Unofficial Metropolitan Police / Case File` cards without `[np]`, and DS-indent wrap fixes).
-- **Next:** phase 9 (Release: `tools/release.py`, project page screenshots in `docs/screenshots/`, patch/README/release
-  checklist; do not run `gh release create` without user approval).
-- **Open bugs:** none.
+    (`python -X utf8 tools/fitted.py`: English image build, `scope.py`, `jp_scan.py`, `smoke.py`, `screens.py`),
+    8 QA in the emulator (`python -X utf8 tools/qa_phase8.py`: 78/78 paired EN+JP contact sheets `ok` under 2-pass
+    `claude:claude-sonnet-5-6` visual QA, 8/8 inkbox checks, 87,014 box checks, 2,115 shown + 27,935 waived coverage).
+  - 9 Release (`python -X utf8 tools/release.py --version 1.0 --force`):
+    - Agent playtests on the release candidate across all 10 chapters (cold-boot Prologue + Title/Options/Key Config/Name
+      Entry/Save/Database, Episodes 0–3, Kagome/Kogure/Yuuka/Hitomi side stories, and Epilogue/Domyouji Report); every
+      finding exported to `docs/bugs.md` and resolved (fixed or waived):
+      - Fixed all 34 `[np][pause:00000000]` empty-page wait bugs systematically in `tools/fit.py` (with regression test
+        in `tests/test_fit.py`).
+      - Fixed title card `[c:00cd:02ff]` size-code alignment on Episode 1 (`story:0cba20`, `Ya-2`), Episode 2
+        (`story:1b20e4`, `Sa-3`), and Kogure Side Story (`story:3654b4`, `Case File`).
+      - Fixed Episode 2 naraku centered line overflow (`story:1b2af8`), Indou quote page split (`story:1b31f0`),
+        Episode 3 choice header split (`story:270610`), Yuuka `"a mail"` -> `"an email"` (`story:40a518`), and
+        Domyouji Report mid-name split (`story:45e3ac`).
+      - Re-verified all fixes via `tools/debug/view.py`, re-reviewed the 6 changed story chapters (`claude:claude-sonnet-5-6`,
+        6/6 `ok`), re-toured all 27 QA jobs (`qa_gate.py scope`: 0 scenes to re-tour), and passed 2-pass visual QA on the
+        1 changed sheet (`menus/title_all`, `claude:claude-sonnet-5-6`: `ok`).
+    - Committed 4 verified full-frame page screenshots in `docs/screenshots/` (`01-title.png`, `02-dialogue.png`,
+      `03-play.png`, `04-menu.png`).
+    - Filled in `README.md` and `docs/patch/README.md` (base ROM hashes, translation status, known issues, cold-boot
+      note, PPSSPP-only note, credits/AI disclosure), and added `tools/release.py`.
+    - Release artifacts (local, gitignored):
+      - `build/hayarigami2_portable_en.iso`: 397,377,536 bytes, CRC32 `A4DD5E92`, SHA-1 `caa16f70eddd649a1654bc2ef884197472bd11d4`
+      - `release/Hayarigami2_Portable_EN_v1.0.xdelta`: 10,129,712 bytes (9.7 MB), SHA-1 `c1f320b16f877c8986e44d372d33bc04196ff1c1` (re-applied to clean original and compared byte-identical; `patchaudit.py`: 13.0 MB carried, 0 original data)
+      - `release/Hayarigami2_Portable_EN_v1.0.zip`: 10,132,962 bytes, SHA-1 `10fb3c9aeb65bca2d0db76704079217da89da962` (`Hayarigami2_Portable_EN_v1.0.xdelta` + `README.md`)
+- **Next:** Owner review and publishing (`gh release create` only when the user approves; never run unattended).
+- **Open bugs:** none (`docs/bugs.md` all ticked).
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`, default settings), because the run is unattended.
-  Input through `emu.py` is proven. No check of the English image on PSP hardware.
+  Input through `emu.py` is proven. No check of the English image on real PSP or PS Vita (Adrenaline) hardware.
 - **Waiting on the user:** nothing blocking. D22: a save slot shows only the given name when both names are long
-  full-width kana.
+  full-width kana (documented under Known Issues in both READMEs).

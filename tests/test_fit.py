@@ -72,3 +72,13 @@ def test_a_name_takes_eight_full_width_cells():
     line = "[name:0] [name:1], wait"
     assert fit.wrap_message(line).count("[n]") == 0
     assert fit.wrap_message("Now then, " + line + " a moment.").count("[n]") == 1
+
+
+def test_no_empty_pause_after_page_turn():
+    msg = (
+        "The source of the commotion, needless to say, was Lieutenant [var:c212]. "
+        "[pause:00000000]Whenever she had a moment to spare, she would bombard the "
+        "Inspector with questions, then lecture her endlessly on her slothful attitude to work.[p]"
+    )
+    laid = fit.wrap_message(msg, {"c212": "Kagome Kamoizumi"})
+    assert "[np]" in laid and "[np][pause:00000000]" not in laid

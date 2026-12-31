@@ -12,7 +12,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Emulator: `python -X utf8 tools/skill.py emu.py IMAGE --out work/qa/NAME --route-str "1400 -;6 circle" --sheet` (never pipe it: the exit code is the result)
 - Warp:     `python -X utf8 tools/debug/warp.py run <SCENE> --out work/qa/warp` (`tools/debug/scenes.tsv`; never ask the user to play to a scene)
 - All scenes: `python -X utf8 tools/debug/regen.py [--rom ISO] [--resume]` (65 states + proof shots in `work/states/`, 3 plain-save boot checks, 5 string-viewer messages); string viewer `tools/debug/view.py <HEX_ID>..`; save editor `tools/debug/save.py` (`docs/re/debug.md`)
-- Release:  `python -X utf8 tools/release.py --version X.Y` (not written yet: phase 9; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y` (never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`
 
