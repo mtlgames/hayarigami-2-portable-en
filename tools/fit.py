@@ -14,6 +14,7 @@ BEARINGS = json.loads((ROOT / "tbl/bearings.json").read_text(encoding="utf-8"))
 LINES = 4  # rows of the message window
 NAME_CELLS = 8  # letters of a surname or given name in the English build (tools/english.py)
 TOPIC = 45  # bytes of a logic topic's fixed slot in logic.dat
+PREVIEW_BYTES = 91  # bytes of a save slot's preview in SAVE_HDR + 0x64 (tools/bootpatch.py)
 CODE = re.compile(r"(\[[^\]]*\])")
 BREAKS = ("[n]", "[w]", "[p]", "[np]", "[e]")
 KEYWORD_END = re.compile(r"\[var:[^\]]*\](\[[^\]]*\])*$")
@@ -73,6 +74,7 @@ def width(text, face="A", scale=MESSAGE):
 
 
 LINE, CHOICE = boxes()["msg"][0], boxes()["choice"][0]
+BACKLOG, PREVIEW = boxes()["backlog"][0], boxes()["preview"][0]
 
 
 def percent(step):
@@ -206,17 +208,42 @@ def fit_choice(text, words):
     return "[np]".join(pages) + ("[n]" if CODE.sub("", pages[-1]) or "[name:" in pages[-1] else "") + tail[1] + rest
 
 
-def wrap_message(text, words=None, line=LINE, lines=LINES):
+def preview_metrics(piece, words):
+    """(pixels at 67%, CP932 bytes in SAVE_HDR+0x64) of a dialogue piece on the save preview."""
+    px, size = 0, 0
+    for part in CODE.split(piece):
+        if not part:
+            continue
+        if part.startswith("[") and part.endswith("]"):
+            if part.startswith("[name:"):
+                px += name_width(MESSAGE)
+                size += 2 * NAME_CELLS
+            elif part.startswith("[var:"):
+                word = words.get(part[5:-1], "        ")
+                px += keyword_width(part[5:-1], words, MESSAGE)
+                size += len(f"〔{word}〕".encode("cp932"))
+        else:
+            px += width(part, "A", MESSAGE)
+            size += len(part.encode("cp932"))
+    return px, size
+
+
+def wrap_message(text, words=None, line=LINE, lines=LINES, check_preview=None):
     """Break a message's lines and pages. Spaces that open a line the translator broke stay (they centre it)."""
+    words = words or {}
+    if check_preview is None:
+        check_preview = line == LINE
     out, sizes, x, row, gap, spaces = [], [], 0, 1, 0, 0  # sizes: the pixels of each part of out
+    px67, pbytes, gap67, gapbytes = 0, 0, 0, 0  # row 1 save-preview width (67%) and stored bytes
 
     def put(part, size=0):
         out.append(part)
         sizes.append(size)
 
     def newline(code):
-        nonlocal x, row, gap, spaces
+        nonlocal x, row, gap, spaces, px67, pbytes, gap67, gapbytes
         x, gap, spaces = 0, 0, 0
+        px67, pbytes, gap67, gapbytes = 0, 0, 0, 0
         if code in ("[n]", "[w]") and row == lines:
             code = "[np]"
         put(code)
@@ -226,9 +253,9 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
         """The message again with the page turned in front of piece at."""
         head = "".join(p for _, p in pieces[:at]).rstrip(" ")
         rest = "".join(p for _, p in pieces[at + (pieces[at][1] in ("[w]", "[n]")):]).lstrip(" ")
-        return wrap_message(f"{head}[np]{rest}", words, line, lines)
+        return wrap_message(f"{head}[np]{rest}", words, line, lines, check_preview)
 
-    pieces = atoms(text, words or {})
+    pieces = atoms(text, words)
     soft, shut = [], False  # where `out` breaks a line only for want of room; the last piece ended in a keyword
     turned = 0  # first piece of this page
     ended, opened = None, 0  # piece after the page's last full sentence (from its second line on); first of this line
@@ -250,13 +277,20 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
             continue
         if piece == " ":
             gap, spaces = gap + size, spaces + 1
+            if check_preview and row == 1:
+                gap67 += advance(" ", "A", MESSAGE)
+                gapbytes += 1
             continue
         if spaces == 1 and x and (piece.startswith("[var:") or shut):
-            gap = spaces = 0  # a keyword stands between fullwidth brackets, which bring half a cell of space of their own
+            gap = spaces = gap67 = gapbytes = 0  # a keyword stands between fullwidth brackets, which bring half a cell of space of their own
         shut = bool(KEYWORD_END.search(piece))
         if size + (0 if x else gap) > line:  # a line's first word and the spaces that centre it
             raise Fit(f"{size + (0 if x else gap)} px word in a {line} px line: {piece}")
-        if x and x + gap + size > line:
+        p_w, p_b = preview_metrics(piece, words) if check_preview and row == 1 else (0, 0)
+        too_wide_preview = check_preview and row == 1 and (
+            px67 + gap67 + p_w > PREVIEW or pbytes + gapbytes + p_b > PREVIEW_BYTES
+        )
+        if x and (x + gap + size > line or too_wide_preview):
             if row == lines:  # the page is full: turn it where it reads best
                 at = ended if ended is not None else opened if lines > 2 and short_rest(pieces[i:], line) else None
                 if at is not None and any(w for w, _ in pieces[turned:at]):
@@ -267,6 +301,10 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
             turned = i if row == 1 else turned
         put(" " * spaces, gap)
         x, gap, spaces = x + gap + size, 0, 0
+        if check_preview and row == 1:
+            px67 += gap67 + p_w
+            pbytes += gapbytes + p_b
+            gap67 = gapbytes = 0
         put(piece, size)
         if row >= 2 and sentence_end(piece) and after == " ":
             ended = i + 1
@@ -274,9 +312,18 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
     total = 0
     for part, size in zip(out, sizes):  # what is shown, whatever the steps above did
         total = 0 if part in BREAKS else total + size
-        if total > line:
-            raise Fit(f"a line of {total} px in a {line} px box: {part}")
-    return "".join(out)
+        if total > line or total > BACKLOG:
+            raise Fit(f"a line of {total} px in a {min(line, BACKLOG)} px box: {part}")
+    result = "".join(out)
+    if check_preview:
+        for page in result.split("[np]"):
+            first = re.split(r"\[(?:n|w|p|e)\]", page, maxsplit=1)[0]
+            w67, nb = preview_metrics(first, words)
+            if w67 > PREVIEW:
+                raise Fit(f"{w67} px first line in the {PREVIEW} px preview: {first}")
+            if nb > PREVIEW_BYTES:
+                raise Fit(f"{nb} bytes first line in the {PREVIEW_BYTES} B preview: {first}")
+    return result
 
 
 def company(out, sizes, soft, line):

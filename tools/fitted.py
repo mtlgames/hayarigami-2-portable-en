@@ -4,6 +4,7 @@
 
 translated: lint (every line clean, control codes kept, fits its box) and the reviews of the present text. tests:
 tools/check.py. build: the English image. scope: no write outside the allowed places, every redraw in the image.
+jp_scan: no reachable Japanese remains in BOOT.BIN, PARAM.SFO or the five text banks.
 smoke: it boots to the title menu. screens: in the emulator, the widest cases are drawn at the assumed sizes and stay
 inside. polish: docs/polish.md has no open line."""
 import re
@@ -12,7 +13,7 @@ import sys
 
 from paths import ROOT
 
-STEPS = ("translated", "check", "build", "scope", "smoke", "screens")
+STEPS = ("translated", "check", "build", "scope", "jp_scan", "smoke", "screens")
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")

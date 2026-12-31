@@ -8,7 +8,9 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import bootpatch  # noqa: E402
 import build  # noqa: E402
+import english  # noqa: E402
 import gfx  # noqa: E402
 import insert  # noqa: E402
 import scope  # noqa: E402
@@ -49,3 +51,31 @@ def test_a_boot_byte_needs_a_logged_write_over_the_originals():
     assert scope.boot_problems(original, built, log + log)
     far = original[:0x100] + bytes([original[0x100] ^ 1]) + original[0x101:]
     assert scope.boot_problems(original, far, [(0x100, original[0x100:0x101], far[0x100:0x101], "astray")])
+
+
+def test_overwriting_a_patch_inside_one_step_fails_scope():
+    original = FILES[build.BOOT]
+    writer = english.BootWriter(original)
+    bootpatch.engine(writer.elf, writer.write)
+    rows = json.loads((ROOT / "script/boot.json").read_text(encoding="utf-8"))
+    for row in rows:
+        row["start"] = int(row["id"].split(":")[1], 16)
+    english.boot(writer.elf, rows, writer.write)
+    english.grid(writer.elf, writer.write)
+    assert scope.boot_problems(original, bytes(writer.elf), writer.log) == []
+
+    # Overwriting a patched instruction within the same step — even restoring the original bytes — must fail.
+    off = 0x401AC  # 0x08844158 (topic size instruction)
+    clobbered = english.BootWriter(original)
+    bootpatch.engine(clobbered.elf, clobbered.write)
+    clobbered.write(off, original[off:off+4], "engine:revert")
+    problems = scope.boot_problems(original, bytes(clobbered.elf), clobbered.log)
+    assert any("overlaps" in p for p in problems), problems
+    assert any("overwritten" in p for p in problems), problems
+
+    # Restoring directly on the buffer without logging also fails against the call-site write log.
+    direct = english.BootWriter(original)
+    bootpatch.engine(direct.elf, direct.write)
+    direct.elf[off:off+4] = original[off:off+4]
+    problems = scope.boot_problems(original, bytes(direct.elf), direct.log)
+    assert any("overwritten" in p for p in problems), problems

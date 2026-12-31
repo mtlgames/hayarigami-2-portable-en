@@ -8,10 +8,11 @@ from keystone import KS_ARCH_MIPS, KS_MODE_LITTLE_ENDIAN, KS_MODE_MIPS32, Ks
 from system_text import BASE
 from textfmt import require
 
-# Two functions nothing references: no jal or j, lui pair or data pointer leads into them.
-CODE_CAVE, CODE_SIZE = 0x08855894, 464
+# Unreferenced libgum functions: no jal, j, branch, lui pair or data pointer leads into 08855894..08855BDC or SCRATCH.
+CODE_CAVE, CODE_SIZE = 0x08855894, 840
 SCRATCH, SCRATCH_SIZE = 0x08854CA4, 364
 QUEUE = 63  # one-byte letters of one string: the menu queue keeps 64 bytes (0883EAD0)
+PREVIEW_BYTES = 91  # one-byte letters in the 92-byte save preview (SAVE_HDR + 0x64) + NUL
 
 KS = Ks(KS_ARCH_MIPS, KS_MODE_MIPS32 | KS_MODE_LITTLE_ENDIAN)
 CS = capstone.Cs(capstone.CS_ARCH_MIPS, capstone.CS_MODE_MIPS32 | capstone.CS_MODE_LITTLE_ENDIAN)
@@ -54,13 +55,17 @@ def show(word, at):
 PATCHED = []  # addresses of the instructions replaced, for tools/scope.py
 
 
-def patch(elf, at, old, new):
+def patch(elf, at, old, new, write=None):
     """Replace one instruction, `old` as capstone prints it."""
     PATCHED.append(at)
     offset = at - BASE
     found = show(bytes(elf[offset:offset+4]), at)
     require(found == old, f"{at:08x} is {found!r}, not {old!r}")
-    elf[offset:offset+4] = assemble([new], at)
+    code = assemble([new], at)
+    if write is None:
+        elf[offset:offset+4] = code
+    else:
+        write(offset, code, f"engine:{at:08x}")
 
 
 # widen(to, from, bytes): in place of the draw routine's memcpy into its zeroed 1 KB stack buffer.
@@ -213,6 +218,97 @@ def slot_name():
     ]
 
 
+def pack_preview():
+    """In place of 0882B710($a0 dst, $a1 max bytes): copy the first dialogue line from 08952318 into the
+    92-byte save preview as 1-byte ASCII / 2-byte Shift-JIS (and 2-byte button icon [0x04, id])."""
+    return [
+        "lui $t3, 0x895",
+        "addiu $t3, $t3, 0x2318",
+        "addu $t5, $a0, $a1",       # exclusive byte limit (dst + 91; byte 91 stays NUL)
+        "move $t4, $zero",          # glyph index 0..0x2a7
+        "top:",
+        "slti $v1, $t4, 0x2a8",
+        "beqz $v1, done",
+        "lhu $t2, 4($t3)",
+        "beqz $t2, done",
+        "addiu $v1, $t2, -0x0a",
+        "beqz $v1, done",
+        "andi $v1, $t2, 0xff",
+        "addiu $t0, $v1, -2",
+        "beqz $t0, skip",
+        "addiu $t0, $v1, -3",
+        "beqz $t0, skip",
+        "sltiu $t0, $t2, 0x80",
+        "beqz $t0, two",
+        "addiu $t0, $v1, -4",
+        "beqz $t0, two",
+        "sltu $t0, $a0, $t5",
+        "beqz $t0, done",
+        "nop",
+        "sb $t2, 0($a0)",
+        "b skip",
+        "addiu $a0, $a0, 1",
+        "two:",
+        "addiu $t0, $a0, 1",
+        "sltu $t0, $t0, $t5",
+        "beqz $t0, done",
+        "srl $v1, $t2, 8",
+        "sb $t2, 0($a0)",
+        "sb $v1, 1($a0)",
+        "addiu $a0, $a0, 2",
+        "skip:",
+        "addiu $t4, $t4, 1",
+        "b top",
+        "addiu $t3, $t3, 0xa",
+        "done:",
+        "jr $ra",
+        "sb $zero, 0($a0)",
+    ]
+
+
+def widen_preview():
+    """In place of `jal 0x882b79c` at 0883922C: widen the 92-byte save preview ($a0) into SCRATCH as 2-byte
+    cells (1-byte ASCII -> b, 0; Shift-JIS and [0x04, id] -> b0, b1), then jump to 0882B79C. Keeps $a1..$t2."""
+    return address("$t4", SCRATCH) + [
+        "addiu $t5, $a0, 92",       # end of 92-byte SAVE_HDR + 0x64
+        "move $t6, $a0",
+        "move $a0, $t4",
+        "top:",
+        "sltu $v1, $t6, $t5",
+        "beqz $v1, done",
+        "nop",
+        "lbu $t3, 0($t6)",
+        "beqz $t3, done",
+        "addiu $t6, $t6, 1",
+        "sb $t3, 0($t4)",
+        "sltiu $v1, $t3, 0x80",
+        "bnez $v1, single",
+        "addiu $t4, $t4, 1",
+        "two:",
+        "sltu $v1, $t6, $t5",
+        "beqz $v1, pad_done",
+        "nop",
+        "lbu $t3, 0($t6)",
+        "addiu $t6, $t6, 1",
+        "sb $t3, 0($t4)",
+        "b top",
+        "addiu $t4, $t4, 1",
+        "single:",
+        "addiu $v1, $t3, -4",
+        "beqz $v1, two",
+        "sb $zero, 0($t4)",
+        "b top",
+        "addiu $t4, $t4, 1",
+        "pad_done:",
+        "sb $zero, 0($t4)",
+        "addiu $t4, $t4, 1",
+        "done:",
+        "sh $zero, 0($t4)",
+        "j 0x0882b79c",
+        "nop",
+    ]
+
+
 # Size steps and columns of single menu strings whose English is too wide at the game's size
 # (docs/boxes.tsv; tools/fit.py boxes() lists the size each box gets). Step 0 is 75%, each -1 takes 7.5% off.
 STEPS = [
@@ -224,6 +320,7 @@ STEPS = [
     (0x088776A4, "addiu $t1, $zero, -2", -4),   # Sound Archive: unlock column
     (0x08877340, "move $t1, $s1", -2),          # Sound Archive: now playing
     (0x08836408, "move $t1, $zero", -1),        # save dialog lines
+    (0x08839228, "move $t1, $zero", -1),        # save slot preview line
     (0x08847E3C, "move $t1, $zero", -2),        # the free-space warning's two lines, in a fixed panel
     (0x08847E68, "move $t1, $zero", -2),
     (0x08844158, "move $t1, $zero", -2),        # Reasoning Logic: the chosen topic's strip
@@ -233,6 +330,14 @@ WIDTHS = [  # the measurements that centre or size the strings above: (address, 
     (0x08877640, "addiu $a1, $zero, -2", "addiu $a1, $zero, -4"),
     (0x0887730C, "move $a1, $s1", "addiu $a1, $zero, -2"),
     (0x088362C8, "move $a1, $zero", "addiu $a1, $zero, -1"),
+    # Save completion dialog (boot:084b6c): align cross icon into the gap between "or" and "button" at 67%
+    (0x08836474, "addiu $a1, $v0, 0xc1", "addiu $a1, $v0, 0x48"),
+    # Dialogue reset (08829FFC, also used by backlog open/scroll): initialise the size step (08953DB9) to -1 (67%).
+    # At 0882A088, $v1 is already 0x08950000 and $a0 is already 0xFF (-1).
+    (0x0882A088, "lui $v1, 0x895", "sb $a0, 0x3db9($v1)"),
+    # Save preview capacity: store up to 91 bytes (1-byte ASCII / 2-byte SJIS) and draw up to 91 widened cells
+    (0x08847358, "addiu $a1, $zero, 0x2e", f"addiu $a1, $zero, {PREVIEW_BYTES:#x}"),
+    (0x08839204, "addiu $a1, $zero, 0x2e", f"addiu $a1, $zero, {PREVIEW_BYTES:#x}"),
     # The full name's confirmation: given name first (decision D1), and the question is the dialog's second line
     # ($t0 of 08833DD8) instead of being appended to the name
     (0x08848AE8, "move $a0, $zero", "addiu $a0, $zero, 1"),
@@ -266,28 +371,34 @@ WIDTHS = [  # the measurements that centre or size the strings above: (address, 
 ]
 
 
-def engine(elf):
-    """Patch the bytearray of BOOT.BIN in place."""
+def engine(elf, write=None):
+    """Patch the bytearray of BOOT.BIN in place, recording each write through `write(offset, data, by)` if given."""
     for at, old, step in STEPS:
-        patch(elf, at, old, f"addiu $t1, $zero, {step}")
+        patch(elf, at, old, f"addiu $t1, $zero, {step}", write)
     for at, old, new in WIDTHS:
-        patch(elf, at, old, new)
+        patch(elf, at, old, new, write)
     at, placed = CODE_CAVE, []
-    for source in (WIDEN, measured(), article(), smaller(), slot_name()):
+    for source in (WIDEN, measured(), article(), smaller(), slot_name(), pack_preview(), widen_preview()):
         code = assemble(source, at)
-        elf[at-BASE:at-BASE+len(code)] = code
+        if write is None:
+            elf[at-BASE:at-BASE+len(code)] = code
+        else:
+            write(at - BASE, code, f"engine:cave:{at:08x}")
         placed.append(at)
         at += len(code)
-    require(at <= CODE_CAVE + CODE_SIZE and 4*QUEUE + 4 <= SCRATCH_SIZE, "cave overflow")
-    _, measure, lines, size, name = placed
-    patch(elf, 0x0884729C, "jal 0x886b8d8", f"jal {name:#x}")
-    patch(elf, 0x0884CB90, "sw $a3, 0x38($sp)", f"jal {lines:#x}")
-    patch(elf, 0x0882AC80, "lui $v1, 0x895", f"j {size:#x}")
-    patch(elf, 0x0882AC84, "jr $ra", "nop")
-    patch(elf, 0x0883DEC4, "jal 0x8868fd0", f"jal {CODE_CAVE:#x}")
-    patch(elf, 0x0883ECB8, "move $s2, $a0", f"jal {measure:#x}")
-    patch(elf, 0x0883ED64, "slti $v0, $s5, 0x40", f"slti $v0, $s5, {2*QUEUE:#x}")
+    require(at <= CODE_CAVE + CODE_SIZE and 4*QUEUE + 4 <= SCRATCH_SIZE and 2*(PREVIEW_BYTES + 1) <= SCRATCH_SIZE,
+            "cave overflow")
+    _, measure, lines, size, name, pack_prev, widen_prev = placed
+    patch(elf, 0x0884729C, "jal 0x886b8d8", f"jal {name:#x}", write)
+    patch(elf, 0x08847354, "jal 0x882b710", f"jal {pack_prev:#x}", write)
+    patch(elf, 0x0883922C, "jal 0x882b79c", f"jal {widen_prev:#x}", write)
+    patch(elf, 0x0884CB90, "sw $a3, 0x38($sp)", f"jal {lines:#x}", write)
+    patch(elf, 0x0882AC80, "lui $v1, 0x895", f"j {size:#x}", write)
+    patch(elf, 0x0882AC84, "jr $ra", "nop", write)
+    patch(elf, 0x0883DEC4, "jal 0x8868fd0", f"jal {CODE_CAVE:#x}", write)
+    patch(elf, 0x0883ECB8, "move $s2, $a0", f"jal {measure:#x}", write)
+    patch(elf, 0x0883ED64, "slti $v0, $s5, 0x40", f"slti $v0, $s5, {2*QUEUE:#x}", write)
     # The ASCII space: 12 px at any size and no trims. Without the special case it scales like every letter.
-    patch(elf, 0x0883E138, "addiu $v0, $zero, 0x20", "addiu $v0, $zero, -1")
-    patch(elf, 0x0883E2FC, "addiu $v0, $zero, 0x20", "addiu $v0, $zero, -1")
-    patch(elf, 0x0883E3E4, "addiu $v0, $zero, 0x20", "addiu $v0, $zero, -1")
+    patch(elf, 0x0883E138, "addiu $v0, $zero, 0x20", "addiu $v0, $zero, -1", write)
+    patch(elf, 0x0883E2FC, "addiu $v0, $zero, 0x20", "addiu $v0, $zero, -1", write)
+    patch(elf, 0x0883E3E4, "addiu $v0, $zero, 0x20", "addiu $v0, $zero, -1", write)

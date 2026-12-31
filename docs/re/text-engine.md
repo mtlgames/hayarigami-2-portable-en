@@ -13,8 +13,8 @@ How the English build draws one byte per ASCII letter. Verified statically by di
 | Menu measure `0883EC88` | reads the string, steps 2, stops at 0x40 bytes | patched: widens into a scratch buffer, limit 0x80 |
 | Queue `0883EAD0` | copies at most 0x40 bytes | unchanged: 63 one-byte letters |
 
-`tools/bootpatch.py` holds the patch. Its code and scratch buffer lie in two functions nothing references
-(`08855894`, 464 bytes; `08854CA4`, 364 bytes): no `jal`/`j`, `lui` pair or data pointer leads into them.
+`tools/bootpatch.py` holds the patch. Its code and scratch buffer lie in unreferenced libgum functions
+(`08855894`, 840 bytes; `08854CA4`, 364 bytes): no `jal`/`j`, branch, `lui` pair or data pointer leads into them.
 
 The ASCII space was a hardcoded 12 px at every size (`0883E11C`, and no trims in `0883E2C8`/`0883E3B0`). The patch
 removes those three special cases, so a space scales with its bearings (10, 10), as `tools/fit.py` measures it.
@@ -31,6 +31,14 @@ Name-entry cells keep the two-byte aliases of `tools/insert.py` (CP932 row 85), 
 - A message changes its own size with `[c:00cd:SSxx]` (signed step SS, -10..10; else inherited) up to `[c:00ce]`.
   The build draws every step one lower: 00 = 67%, 01 = 75%, 02 = 90%, 03 = 105%, 05 = 135%, FF = 60%. Spans nest and
   each message (`0003`) starts afresh, so a page the fitter adds says the open codes again.
+- Backlog (`08829FFC`): clears the dialogue buffer including `08953DB9` without calling `0882AC80`; `0882A088` replaces
+  a redundant `lui $v1, 0x895` with `sb $a0, 0x3db9($v1)` (`$a0` is `0xFF`, step -1 = 67%) so backlog replays match the
+  story window.
+- Save slot preview (`SAVE_HDR + 0x64`, 92 bytes): `08847354` packs the first dialogue line as 1-byte ASCII / 2-byte
+  Shift-JIS up to 91 bytes + NUL (`pack_preview`, lifting the 46 two-byte cell limit), and `0883922C` widens it back
+  into `SCRATCH` before `0882B79C` (`widen_preview`), with `08839228` drawing at step -1 (67%).
+- Save completion dialog (`08836430`, `boot:084b6c`): `08836474` aligns the Cross button icon to `line1_x + 0x48`
+  between "or" and "button" at 67%.
 - Logic board: the chosen topic's strip is drawn at `08844154`, profile lines at `0884407C`. The keyword answer list
   and slots size themselves to the widest name.
 

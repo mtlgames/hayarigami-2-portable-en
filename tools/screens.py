@@ -12,6 +12,9 @@ import time
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+import numpy as np
+from PIL import Image
+
 import fit
 import insert
 from paths import BUILD, ROOT
@@ -161,12 +164,64 @@ def names(tour, out):
             route(tour, "menu circle +1100")  # the menu reopens on Save
             require(tour.mode() == 0xB, "save menu not open")
         route(tour, f"circle +60 left circle +700 @saved-{shot} circle +90 @{shot}")
+        if shot == "slot-latin":
+            check_saved_dialog(tour, out, f"saved-{shot}")
         records = [line.split("\t") for line in (out / f"{shot}.txt").read_text(encoding="utf-8").split("\n")]
         first = "".join(r[4].replace("\0", "")[:1] or "?" for r in records).rfind(shown)
         require(first >= 0, f"{shot}: {shown!r} is not shown")
         percent = int(records[first][5].strip("[]").split(",")[0])
         tour.drawn(out, shot, shown, percent)
         require(SURNAME[0] not in records[first + len(shown)][4], f"{shot}: more than the field holds")
+
+
+def check_saved_dialog(tour, out, name):
+    """Save completion dialog: 67% text, with both button icons inside their measured gaps."""
+    tour.drawn(out, name, "Saving is complete.", 67)
+    line = tour.drawn(out, name, "     or      button to continue.", 67)
+    # Gap 1: x[0]..x[5] ("     " before "or"); Gap 2: x[7]..x[13] ("      " between "or" and "button")
+    y = line[0][1]
+    im = np.array(Image.open(out / f"{name}.png").convert("RGB"))
+    # Background of the dark red dialog box just above the text line
+    bg = im[y - 4, line[0][0] + 4:line[5][0] - 4].mean(axis=0)
+    for label, x0, x1 in (("circle", line[0][0], line[5][0]), ("cross", line[7][0] + 10, line[13][0])):
+        patch = im[y:y + 22, x0:x1]
+        lit = np.where((np.abs(patch.astype(float) - bg).max(axis=2) > 25).any(axis=0))[0]
+        require(len(lit) >= 14, f"{name}: {label} icon missing from gap {x0}..{x1} (lit={len(lit)})")
+    print(f"ok {name}: button icons seated in gaps")
+
+
+def replay(tour, out):
+    """Backlog and save preview: full text, 67% size, and bounds on long first lines (story:00fa64, story:061e28)."""
+    line0 = "A certain truth is recorded in the scripture"
+    tour.load()
+    capture(tour, "story-long")
+    at = tour.drawn(out, "story-long", line0, 67)
+    require(at[0][0] >= 0 and at[-1][0] + 21 <= 16 + fit.LINE, f"story-long: {at[0][0]}..{at[-1][0]+21}")
+    # Backlog: advance one line, open backlog with R, confirm all three lines fit at 67%
+    route(tour, "circle +240 rtrigger +90 @backlog-long")
+    for text in (line0, "known as the Mahaparinirvana Sutra, and", "in Muju Dogyo's Zotanshu."):
+        at = tour.drawn(out, "backlog-long", text, 67)
+        require(at[0][0] >= 0 and at[-1][0] + 21 <= 16 + fit.BACKLOG,
+                f"backlog-long: {text!r} spans {at[0][0]}..{at[-1][0]+21}")
+    # Save preview on story:00fa64 (wide first line)
+    tour.load()
+    route(tour, "menu circle +1100")
+    require(tour.mode() == 0xB, "save menu not open for 00fa64")
+    route(tour, "circle +60 left circle +700 @saved-wide circle +90 @preview-wide")
+    check_saved_dialog(tour, out, "saved-wide")
+    at = tour.drawn(out, "preview-wide", line0, 67)
+    require(at[0][0] >= 0 and at[-1][0] + 21 <= 12 + fit.PREVIEW,
+            f"preview-wide: {at[0][0]}..{at[-1][0]+21}")
+    # Save preview on story:061e28 (49 characters: exceeds the original 46-cell limit)
+    long_line = "\"No, it's all right... Don't let it bother you...\""
+    tour.load()
+    tour.show(15021, "Don't let it bother")
+    route(tour, "menu circle +1100")
+    require(tour.mode() == 0xB, "save menu not open for 061e28")
+    route(tour, "down circle +60 left circle +700 circle +90 @preview-long")
+    at = tour.drawn(out, "preview-long", long_line, 67)
+    require(at[0][0] >= 0 and at[-1][0] + 21 <= 12 + fit.PREVIEW,
+            f"preview-long: {at[0][0]}..{at[-1][0]+21}")
 
 
 def main(out):
@@ -180,6 +235,7 @@ def main(out):
             tour = Screens(run, BUILD, tmp)
             logic(tour, out)
             title(tour, out)
+            replay(tour, out)
             names(tour, out)
         finally:
             run.close()

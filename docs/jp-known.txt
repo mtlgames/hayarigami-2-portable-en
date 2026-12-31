@@ -1,0 +1,6 @@
+# Documented non-text hits in BOOT.BIN whole-file Shift-JIS scan (tools/jp_scan.py).
+# Every entry is verified non-text binary data in the original executable; reachable
+# text pools, tables and every NISPACK text bank are scanned separately with --slots/--ranges
+# and allow zero exclusions.
+0x07B99B  # monotonic u16 lookup table (0x7B980..0x7BA20, +0x0F per step), not SJIS text (tools/system_text.py)
+0x07B9AF  # monotonic u16 lookup table (0x7B980..0x7BA20, +0x0F per step), not SJIS text (tools/system_text.py)

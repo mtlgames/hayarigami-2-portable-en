@@ -127,13 +127,32 @@ def own_high(elf, high, low):
     return True
 
 
-def references_to(elf, at, sites, address):
-    """Point every reference of the BOOT string at `at` to `address`. False: this address cannot be reached."""
-    writes = []
+class BootWriter:
+    """Apply and record every intended write to BOOT.BIN at its call site against the clean original bytes."""
+    def __init__(self, clean):
+        self.clean = bytes(clean)
+        self.elf = bytearray(clean)
+        self.log = []
+
+    def write(self, offset, data, by):
+        data = bytes(data)
+        end = offset + len(data)
+        self.log.append((offset, self.clean[offset:end], data, by))
+        self.elf[offset:end] = data
+
+    def lines(self):
+        return [f"{at:X} {old.hex()} {new.hex()} {by}\n" for at, old, new, by in self.log]
+
+
+def plan_references(elf, at, sites, address):
+    """Planned (offset, bytes) writes to point every reference of `at` to `address`, or None if unreachable."""
+    writes = {}
     for site in sites:
         kind, _, where = site.partition(":")
         if kind == "ptr":
-            writes.append(("<I", int(where, 16), address))
+            offset, raw = int(where, 16), pack("<I", address)
+            require(writes.get(offset, raw) == raw, f"{at:x}: conflicting pointer writes at {offset:x}")
+            writes[offset] = raw
             continue
         require(kind in ("pair", "low"), f"{at:x}: cannot move a string held by {site}")
         high, low = (int(x, 16) for x in where.split("/")) if kind == "pair" else (None, int(where, 16))
@@ -141,12 +160,14 @@ def references_to(elf, at, sites, address):
         upper = address + 0x8000 >> 16 if signed else address >> 16
         if upper != (u16(elf, high) if high is not None else (BASE + at + 0x8000) >> 16):
             if high is None or not own_high(elf, high, low):
-                return False
-            writes.append(("<H", high, upper))
-        writes.append(("<H", low, address & 0xFFFF))
-    for form, offset, value in writes:
-        pack_into(form, elf, offset, value)
-    return True
+                return None
+            raw = pack("<H", upper)
+            require(writes.get(high, raw) == raw, f"{at:x}: conflicting high writes at {high:x}")
+            writes[high] = raw
+        raw = pack("<H", address & 0xFFFF)
+        require(writes.get(low, raw) == raw, f"{at:x}: conflicting low writes at {low:x}")
+        writes[low] = raw
+    return list(writes.items())
 
 
 def check_references(elf, at, sites):
@@ -159,13 +180,17 @@ def check_references(elf, at, sites):
             require(u16(elf, int(where.split("/")[-1], 16)) == BASE + at & 0xFFFF, f"{site} does not hold {at:x}")
 
 
-def boot(elf, rows):
-    """The BOOT.BIN strings: in their slots, else in what shorter strings leave over."""
-    bank = system_text.boot(bytes(elf))
+def boot(elf, rows, write=None):
+    """Plan all BOOT.BIN string writes first, then emit disjoint writes through `write(offset, data, by)`."""
+    if write is None:
+        def write(offset, data, _by):
+            elf[offset:offset+len(data)] = data
+    clean = bytes(elf)
+    bank = system_text.boot(clean)
     by_start = {r["start"]: r for r in rows}
     entries = [e for e in bank.entries if not e.data and e.box != "savedata"]
-    sites = system_text.references(bytes(elf), entries)
-    free, homeless = [], []
+    sites = system_text.references(clean, entries)
+    planned, free, homeless = [], [], []
     for e in entries:
         row = by_start[e.start]
         require(re.findall("%[sd]", row["jp"]) == re.findall("%[sd]", row["en"]), row["id"])
@@ -176,13 +201,16 @@ def boot(elf, rows):
         else:
             data = plain(text)
         if e.box == "menu_item":  # a 16-byte field of a table
-            insert.fixed(elf, row, data)
+            require(len(data) < e.end - e.start, f"{row['id']} needs {len(data)+1} bytes in {e.end-e.start}")
+            planned.append((e.start, data.ljust(e.end - e.start, b"\0"), f"strings:{row['id']}"))
             continue
         if len(data) < e.end - e.start:
-            elf[e.start:e.end] = data.ljust(e.end - e.start, b"\0")
-            free.append((e.start + align(len(data) + 1), e.end))
+            used = align(len(data) + 1)
+            planned.append((e.start, data.ljust(used, b"\0"), f"strings:{row['id']}"))
+            if e.start + used < e.end:
+                free.append((e.start + used, e.end))
         else:
-            homeless.append((e, data))
+            homeless.append((e, row["id"], data))
             free.append((e.start, e.end))
     merged = []
     for a, b in sorted(free):
@@ -190,41 +218,52 @@ def boot(elf, rows):
             merged[-1][1] = max(b, merged[-1][1])
         elif a < b:
             merged.append([a, b])
-    for a, b in merged:
-        for e, _ in homeless:
-            if a <= e.start < b:
-                elf[e.start:e.end] = bytes(e.end - e.start)
+
     def pinned(site):  # the lui cannot be changed (shared, or unknown): only one 64 KB range is in reach
         kind, _, where = site.partition(":")
-        return kind == "low" or kind == "pair" and not own_high(elf, *(int(x, 16) for x in where.split("/")))
+        return kind == "low" or kind == "pair" and not own_high(clean, *(int(x, 16) for x in where.split("/")))
 
-    held = {e.start for e, _ in homeless if any(map(pinned, sites[e.start]))}
+    held = {e.start for e, _, _ in homeless if any(map(pinned, sites[e.start]))}
 
-    def order(pair):  # the pinned ones first, while their range still has room
-        return pair[0].start not in held, -len(pair[1])
+    def order(item):  # the pinned ones first, while their range still has room
+        return item[0].start not in held, -len(item[2])
 
-    for e, data in sorted(homeless, key=order):
-        check_references(elf, e.start, sites[e.start])
+    for e, row_id, data in sorted(homeless, key=order):
+        check_references(clean, e.start, sites[e.start])
         size = align(len(data) + 1)
         for gap in sorted((g for g in merged if g[1] - g[0] >= size), key=lambda g: g[1] - g[0]):
-            if references_to(elf, e.start, sites[e.start], BASE + gap[0]):
-                elf[gap[0]:gap[0]+size] = data.ljust(size, b"\0")
+            refs = plan_references(clean, e.start, sites[e.start], BASE + gap[0])
+            if refs is not None:
+                planned.append((gap[0], data.ljust(size, b"\0"), f"strings:{row_id}"))
+                for offset, raw in refs:
+                    planned.append((offset, raw, f"strings:ref:{row_id}"))
                 gap[0] += size
                 break
         else:
             raise ValueError(f"{e.box} boot:{e.start:06x}: no room for {size} bytes in BOOT.BIN")
+    for a, b in merged:
+        if a < b:
+            planned.append((a, bytes(b - a), "strings:pad"))
     for row in rows:
         if row["box"] == "savedata":
-            insert.fixed(elf, row, row["en"].replace("[lf]", "\n").encode())
+            a, b = row["start"], int(row["end"], 16)
+            data = row["en"].replace("[lf]", "\n").encode()
+            require(len(data) < b - a, f"{row['id']} needs {len(data)+1} bytes in {b-a}")
+            planned.append((a, data.ljust(b - a, b"\0"), f"strings:{row['id']}"))
+    for offset, data, by in planned:
+        write(offset, data, by)
     print(f"BOOT.BIN: {len(homeless)} strings moved")
 
 
-def grid(elf):
+def grid(elf, write=None):
     """The name entry's alphanumeric page types the proportional two-byte letters."""
+    if write is None:
+        def write(offset, data, _by):
+            elf[offset:offset+len(data)] = data
     for at in range(0x833D0, 0x833D0 + 80*3, 3):
         c = unicodedata.normalize("NFKC", bytes(elf[at:at+2]).decode("cp932"))
         if "!" <= c <= "~":
-            elf[at:at+2] = insert.LETTERS[c]
+            write(at, insert.LETTERS[c], "name-grid")
 
 
 def pictures(entries, members):
@@ -237,34 +276,13 @@ def pictures(entries, members):
             members[member].data = data
 
 
-def writes(clean, before, after, by):
-    """One line for each run of bytes a step changed: offset, the original disc's bytes there, the new ones, the step
-    (the form of tools/romdiff.py --writes; tools/scope.py checks the image against them)."""
-    out, at = [], 0
-    while at < len(after):
-        if before[at] == after[at]:
-            at += 1
-            continue
-        end = at
-        while end < len(after) and before[end] != after[end]:
-            end += 1
-        out.append(f"{at:X} {clean[at:end].hex()} {after[at:end].hex()} {by}\n")
-        at = end
-    return out
-
-
 def image(output):
     check_rom.check()
     rows = banks()
     files = build.unpack_iso(extract.ROM)
     source = extract.originals()[2]
-    clean, log = files[build.BOOT], []
-    elf = bytearray(clean)
-
-    def step(by, run):
-        before = bytes(elf)
-        run(elf)
-        log.extend(writes(clean, before, elf, by))
+    writer = BootWriter(files[build.BOOT])
+    elf = writer.elf
 
     sfo = bytearray(files["/PSP_GAME/PARAM.SFO"])
     entries = archives.unpack_data(elf, files.pop(build.DATA))
@@ -272,10 +290,10 @@ def image(output):
 
     pictures(entries, members)
     insert.aliases(members)
-    step("engine", bootpatch.engine)
-    step("strings", lambda e: boot(e, rows["boot"]))
-    step("name-grid", grid)  # after the strings: parsing them reads the Japanese grids
-    insert.system(elf, sfo, rows["sfo"])
+    bootpatch.engine(elf, writer.write)
+    boot(elf, rows["boot"], writer.write)
+    grid(elf, writer.write)  # after the strings: parsing them reads the Japanese grids
+    insert.system(bytearray(), sfo, rows["sfo"])
 
     select = bytearray(members["Selecter.dat"].data)
     for row in rows["chapter"]:
@@ -294,11 +312,12 @@ def image(output):
         lambda row, src: message(row, src) if row["box"] in ("msg", "choice") else special(row, src))
 
     entries[archives.NIS_INDEX] = insert.pack_resident(members)
-    before = bytes(elf)
-    elf, data = archives.pack_data(elf, entries)
-    log += writes(clean, before, elf, "data-index")
+    indexed, data = archives.pack_data(elf, entries)
+    table_end = archives.DATA_TABLE + archives.DATA_COUNT * archives.DATA_RECORD.size
+    writer.write(archives.DATA_TABLE, indexed[archives.DATA_TABLE:table_end], "data-index")
+    require(bytes(elf) == indexed, "DATA.DAT index wrote outside DATA_TABLE")
     output.parent.mkdir(parents=True, exist_ok=True)
-    (output.parent / "boot_writes.txt").write_text("".join(log), encoding="utf-8")
-    replaced = {build.BOOT: elf, build.DATA: data, "/PSP_GAME/PARAM.SFO": sfo}
+    (output.parent / "boot_writes.txt").write_text("".join(writer.lines()), encoding="utf-8")
+    replaced = {build.BOOT: bytes(elf), build.DATA: data, "/PSP_GAME/PARAM.SFO": sfo}
     replaced.update({path: movie.read_bytes() for path, movie in movies.files().items()})
-    insert.write(output, elf, replaced)
+    insert.write(output, bytes(elf), replaced)

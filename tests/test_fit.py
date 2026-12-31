@@ -11,11 +11,12 @@ import fit  # noqa: E402
 
 # the call that draws each box whose size the build changes (tools/bootpatch.py STEPS)
 DRAWS = {
-    "logic_topic": 0x08844158, "logic_profile": 0x08844080, "save_dialog": 0x08836408, "chapter": 0x0884C8D4,
-    "name_tab": 0x0884604C, "playing": 0x08877340, "sound_title": 0x08877680, "sound_unlock": 0x088776A4,
-    "system": 0x08847E3C, "menu_item": 0x08848E84,
+    "logic_topic": 0x08844158, "logic_profile": 0x08844080, "save_dialog": 0x08836408, "preview": 0x08839228,
+    "chapter": 0x0884C8D4, "name_tab": 0x0884604C, "playing": 0x08877340, "sound_title": 0x08877680,
+    "sound_unlock": 0x088776A4, "system": 0x08847E3C, "menu_item": 0x08848E84,
 }
-MESSAGES = {"msg", "choice", "opening", "backlog", "preview", "highlight", "inline_keyword"}  # bootpatch.smaller()
+MESSAGES = {"msg", "choice", "opening", "highlight", "inline_keyword"}  # bootpatch.smaller()
+BACKLOG_INIT = 0x0882A088  # bootpatch.WIDTHS: sets 08953DB9 = -1 on dialogue/backlog buffer reset (08829FFC)
 
 
 def japanese_percent(group):
@@ -27,13 +28,28 @@ def japanese_percent(group):
 
 def test_every_assumed_size_is_one_the_build_draws():
     steps = {at: step for at, _, step in bootpatch.STEPS}
+    widths = {at: new for at, _, new in bootpatch.WIDTHS}
     for group, (_, percent) in fit.ENGLISH.items():
         if group in MESSAGES:
+            assert percent == fit.percent(0), group
+        elif group == "backlog":
+            assert widths[BACKLOG_INIT] == "sb $a0, 0x3db9($v1)"
             assert percent == fit.percent(0), group
         elif group in DRAWS:
             assert percent == 75 * (100 + 10 * steps[DRAWS[group]]) // 100, group
         elif group != "credit":  # the staff roll's commands carry their own size
             assert percent == japanese_percent(group), f"{group}: no patch draws it at {percent}%"
+    assert fit.PREVIEW_BYTES == bootpatch.PREVIEW_BYTES
+
+
+def test_save_preview_limits_small_text_and_byte_capacity():
+    small = '[c:00cd:feff]"Act Two, Scene Three... The entrance is too quick. Try it again!"'
+    laid = fit.wrap_message(small)
+    first = laid.split("[n]", 1)[0]
+    px67, nbytes = fit.preview_metrics(first, {})
+    assert px67 <= fit.PREVIEW and nbytes <= fit.PREVIEW_BYTES
+    with pytest.raises(fit.Fit):
+        fit.wrap_message("." * (fit.PREVIEW_BYTES + 1))
 
 
 def test_a_message_is_measured_at_the_size_its_code_asks_for():
