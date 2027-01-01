@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: done (v1.0 built and verified 2027-01-01; awaiting owner to publish if desired).
+- **Phase:** 9. Release: v1.0 published 2027-01-01 (https://github.com/mtlgames/hayarigami-2-portable-en/releases/tag/v1.0).
 - **Done** (each phase's command is in `docs/status.json`; notes in `docs/re/`):
   - 0 setup, 1 recon, 2 debug tool (`tools/debug/warp.py`, 65 scenes; plain-save editor; string viewer `view.py`),
     3 identity build, 4 extraction (30,967 rows), 5 engine spike and 50 measured boxes, 6 translation and graphics
@@ -31,10 +31,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Release artifacts (local, gitignored):
       - `build/hayarigami2_portable_en.iso`: 397,377,536 bytes, CRC32 `A4DD5E92`, SHA-1 `caa16f70eddd649a1654bc2ef884197472bd11d4`
       - `release/Hayarigami2_Portable_EN_v1.0.xdelta`: 10,129,712 bytes (9.7 MB), SHA-1 `c1f320b16f877c8986e44d372d33bc04196ff1c1` (re-applied to clean original and compared byte-identical; `patchaudit.py`: 13.0 MB carried, 0 original data)
-      - `release/Hayarigami2_Portable_EN_v1.0.zip`: 10,132,962 bytes, SHA-1 `10fb3c9aeb65bca2d0db76704079217da89da962` (`Hayarigami2_Portable_EN_v1.0.xdelta` + `README.md`)
-- **Next:** Owner review and publishing (`gh release create` only when the user approves; never run unattended).
+      - `release/Hayarigami2_Portable_EN_v1.0.zip`: SHA-1 `dc8a2bd7fe081d051682f8fd05d6e857a5059bf6`, on the GitHub release (`Hayarigami2_Portable_EN_v1.0.xdelta` + `README.md`)
+- **Next:** player bug reports (`gh issue list --label bug`). A later release needs a new go-ahead (D25).
 - **Open bugs:** none (`docs/bugs.md` all ticked).
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`, default settings), because the run is unattended.
   Input through `emu.py` is proven. No check of the English image on real PSP or PS Vita (Adrenaline) hardware.
-- **Waiting on the user:** nothing blocking. D22: a save slot shows only the given name when both names are long
-  full-width kana (documented under Known Issues in both READMEs).
+- **Waiting on the user:** nothing. Known issues in both READMEs: save slot names (D22), popup titles (D23), page
+  breaks (D24).

@@ -47,6 +47,9 @@ The patch is an xdelta (VCDIFF) file.
 
 - A Save/Load slot holds 25 bytes for the player's name: if you enter two long full-width Japanese kana names, the slot
   displays only the given name. Latin names (up to 8+8 characters) always display in full.
+- The corner popup that announces a new F.O.A.F. File cuts long titles short ("Precognitive Dr..."). The full title shows
+  in the F.O.A.F. File Database.
+- Some long sentences turn the page partway through. No text is missing.
 
 ## Credits
 
