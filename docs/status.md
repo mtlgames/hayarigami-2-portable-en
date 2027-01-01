@@ -33,6 +33,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
       - `release/Hayarigami2_Portable_EN_v1.0.xdelta`: 10,129,712 bytes (9.7 MB), SHA-1 `c1f320b16f877c8986e44d372d33bc04196ff1c1` (re-applied to clean original and compared byte-identical; `patchaudit.py`: 13.0 MB carried, 0 original data)
       - `release/Hayarigami2_Portable_EN_v1.0.zip`: SHA-1 `dc8a2bd7fe081d051682f8fd05d6e857a5059bf6`, on the GitHub release (`Hayarigami2_Portable_EN_v1.0.xdelta` + `README.md`)
 - **Next:** player bug reports (`gh issue list --label bug`). A later release needs a new go-ahead (D25).
+- **After `clean.py`** (run 2027-01-01): `tests/test_scope.py` needs `work/iso/` (so does the pre-commit hook) and the QA
+  gate needs `build/`; both are restored. Still removed: `tools/ppsspp/` and `tools/xdelta3/` (`tools/skill.py
+  fetch_emu.py ppsspp` / `xdelta3`; `release.py` needs xdelta3).
 - **Open bugs:** none (`docs/bugs.md` all ticked).
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`, default settings), because the run is unattended.
   Input through `emu.py` is proven. No check of the English image on real PSP or PS Vita (Adrenaline) hardware.

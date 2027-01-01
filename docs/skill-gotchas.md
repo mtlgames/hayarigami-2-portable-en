@@ -25,3 +25,4 @@ One line each: the skill reference file it belongs in, then the fact.
 - translation.md (§Review): ticking `polish.md` never converges, since each edit's re-read adds new Minor lines. Apply errors only on the second round and decline the last round without edits.
 - translation.md (§Review): `batches.py fix` copies a fix to lines with identical Japanese; check each twin, another story branch may need the old English.
 - translation.md (§Review): `qa_gate.py verdict --polish` collects Minor findings for story chapters only. A reviewer pass over other text needs its own step into docs/polish.md, and a gate that fails while one is missing.
+- pipeline.md (§Release): `clean.py` deletes `work/iso/`, which a test run by the pre-commit hook may read, and `build/`, which `qa_gate.py check` needs. Run both after a clean; restore with `iso9660.py x` and the build.
